@@ -27,9 +27,9 @@ Config(string schema)
 === Reading Values ===
 
 {{{
-public variant Config::get(string name[, boolean noThrow = false]) [static, throws]
-public variant Config::get(string name, true) [static, nothrow]
-public variant Config::get(string name, true, variant defaultValue) [static, nothrow]
+variant Config::get(string name[, boolean noThrow = false]) [static, throws]
+variant Config::get(string name, true) [static, nothrow]
+variant Config::get(string name, true, variant defaultValue) [static, nothrow]
 }}}
 
 | **name** | the name of the key you need to read |
@@ -62,8 +62,8 @@ static public function set($name, $type, $value = null)
 New version:
 
 {{{
-public nulltype Config::set(string name, variant value, string type) [static]
-public nulltype Config::set(string name, variant value) [static]
+void Config::set(string name, variant value, string type) [static]
+void Config::set(string name, variant value) [static]
 }}}
 
 Converts the **value** to the specified **type** and stores it into the database (using the representation format specified by **type**).
@@ -89,47 +89,25 @@ Config::TYPE_OBJECT_JSON = 'json';
 The following methods are preferred especially when interfacing with a strong-typed language.
 
 {{{
-public void Config::setBoolean(string name, boolean value) [static]
-public void Config::setInteger(string name, integer value) [static]
-public void Config::setString(string name, string value) [static]
-public void Config::setFloat(string name, float value) [static]
-public void Config::setObject(string name, object value) [static]
+void Config::setBoolean(string name, boolean value) [static]
+void Config::setInteger(string name, integer value) [static]
+void Config::setString(string name, string value) [static]
+void Config::setFloat(string name, float value) [static]
+void Config::setObject(string name, object value) [static]
 }}}
 
-Not applicable for this project (move to another wiki):
-
-|| `Double` ||
-|| `Single` ||
-|| `String` ||
-|| `Boolean` || 
-|| `DoubleWaveform` ||
-|| `Int16Waveform` ||
-|| `Int8` ||
-|| `UInt8` ||
-|| `Int16` ||
-|| `UInt16` ||
-|| `Int32` ||
-|| `UInt32` ||
-|| `Int64` ||
-|| `UInt64` ||
-|| `Array<Boolean>` ||
-|| `Array<Int8>` ||
-|| `Array<Uint8>` ||
-|| `Array<Int16>` ||
-|| `Array<UInt16>` ||
-|| `Array<Int32>` ||
-|| `Array<UInt32>` ||
-|| `Array<Int64>` ||
-|| `Array<UInt64>` ||
-|| `Array<Single>` ||
-|| `Array<Double>` ||
-|| `Array<DoubleWaveform>` ||
-|| `Array<Int16Waveform>` ||
-|| `Variant` ||
+=== Multiple Writes at Once ===
 
 Set mupliple keys at once ... TODO: single insert.
 
+=== Export as String ===
+
+To generate an input for the well known **parse_ini_string()** function, or for **Smarty::configLoad()**.
+
+{{{
+string Config::export(string schema, list<string> sections) [static]
+}}}
 
 == Caching ==
 
-The `Config::get()` method result is cached internally.
+The **Config::get()** method result is cached internally.
