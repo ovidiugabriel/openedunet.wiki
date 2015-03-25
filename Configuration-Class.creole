@@ -79,11 +79,11 @@ Converts the **value** to the specified **type** and stores it into the database
 For the value of **type** you can pas one of the **Config::TYPE_<type>** constants.
 
 {{{
-Config::TYPE_BOOLEAN     = 'boolean';
-Config::TYPE_FLOAT       = 'float';
-Config::TYPE_INTEGER     = 'integer';
-Config::TYPE_STRING      = 'string';
-Config::TYPE_OBJECT_JSON = 'json';
+Config::TYPE_BOOLEAN     = 'boolean'
+Config::TYPE_FLOAT       = 'float'
+Config::TYPE_INTEGER     = 'integer'
+Config::TYPE_STRING      = 'string'
+Config::TYPE_OBJECT_JSON = 'json'
 }}}
 
 The following methods are preferred especially when interfacing with a strong-typed language.
