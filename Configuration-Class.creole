@@ -56,7 +56,7 @@ http://ro1.php.net/manual/en/class.serializable.php
 
 Old version:
 {{{
-static public function set($name, $type, $value = null)
+void Config::set(string name, string type, variant value = null)
 }}}
 
 New version:
