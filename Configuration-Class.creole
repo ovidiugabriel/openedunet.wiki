@@ -17,7 +17,7 @@ Another important feature is that object data is automatically serialized into a
 | Schema | Sometimes called //namespace// |
 | Summary | (actual comment) ... |
 | Description | ... |
-| Type | ... |
+| Type | the type of the stored value; you can pas one of the **Config::TYPE_<type>** constants. |
 | Default | ... |
 
 {{{
