@@ -112,6 +112,10 @@ string Config::export(string schema, list<string> sections) [static]
 
 === Restore Default Key Values  ===
 
+{{{
+void Config::restoreDefault(string name) [static]
+}}}
+
 == Caching ==
 
 The **Config::get()** method result is cached internally.
