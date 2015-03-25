@@ -110,7 +110,7 @@ To generate an input for the well known **parse_ini_string()** function, or for 
 string Config::export(string schema, list<string> sections) [static]
 }}}
 
-== Restore Key Values to Defaults ==
+=== Restore Default Key Values  ===
 
 == Caching ==
 
