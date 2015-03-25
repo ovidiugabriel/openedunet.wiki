@@ -46,7 +46,7 @@ Config::NOT_FOUND_THROW        =  false
 Config::NOT_FOUND_DO_NOT_THROW =  true
 }}}
 
-**IMPORTANT**: This function converts key name from //org.openedunet.keyname//, //org::openedunet::keyname//, //org\openedunet\keyname//, //org/openedunet/keyname// or //org:openedunet:keyname// to **org_openedunet_keyname** for some compatibility reasons. This is done for both **set()** and **get()** methods.
+**IMPORTANT**: An identifier **name** can be composed of letters (both uppercase and lowercase letters), digits and underscore '_' only. he first letter of identifier should be either a letter or an underscore. - This is done for both **Config::set()** and **Config::get()** methods.
 
 To use full namespace you must specify **schema** (See Extended Feature).
 
