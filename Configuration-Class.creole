@@ -37,7 +37,7 @@ variant Config::get(string name, true, variant defaultValue) [static, nothrow]
 | **name** | the name of the key you need to read |
 | **noThrow** | **[optional]** default is **false**; if set on **true**, the **defaultValue** is returned and exception is not thrown when the key is not found |
 | **defaultValue** | **[optional]** if **defaultValue** is not set, then **null** is returned when the key is not found, if **noThrow** is **true**  |
-| **returns** | the value of the key - a **variant** that can have one of the following supported types:  **boolean**, **float**, **integer**, **string**, **object**, **array** (for both **list** and **dictionary**).</div> |
+| **returns** | the value of the key - a **variant** that can have one of the following supported types:  **boolean**, **float**, **integer**, **string**, **object**, **array** (for both **list** and **dictionary**) |
 
 For **noThrow** parameter is recommended to use the following class constants for better readability:
 
