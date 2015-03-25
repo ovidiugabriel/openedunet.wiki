@@ -46,7 +46,7 @@ Config::NOT_FOUND_THROW        =  false
 Config::NOT_FOUND_DO_NOT_THROW =  true
 }}}
 
-**IMPORTANT**: An identifier **name** can be composed of letters (both uppercase and lowercase letters), digits and underscore '_' only. he first letter of identifier should be either a letter or an underscore. - This is done for both **Config::set()** and **Config::get()** methods.
+**IMPORTANT**: An identifier **name** can be composed of letters (both uppercase and lowercase letters), digits and underscore '_' only. The first letter of identifier should be either a letter or an underscore. - This is done for both **Config::set()** and **Config::get()** methods.
 
 To use full namespace you must specify **schema** (See Extended Feature).
 
