@@ -69,7 +69,7 @@ void Config::set(string name, variant value) [static]
 Converts the **value** to the specified **type** and stores it into the database (using the representation format specified by **type**).
 
 | **name** | the name of the key you want to write (or create) |
-| **value** | value to be stored into the database |
+| **value** | value to be stored into the database; Usage of **Config::TYPE_<type>** values is not allowed |
 | **type** | **[default]** If **type** is omitted, the current variable type is used for primitive types - requested with **gettype()**. For objects, the **'json'** serialization method is the default. |
 | | in case that **value** has primitive types: a long standard type name, like: **'boolean'**, **'float'**, **'integer'**, **'string'** ; | 
 | | in case that **value** is an object or an array: the serialization method must be specified, like: **'json'** (default), **'base64'**, **'hexdump'** (not implemented), **'serialize'** (not recommended, use **'json'** instead), **'yaml'** (proposal), **'xml'** (proposal) |
