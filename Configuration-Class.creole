@@ -14,11 +14,13 @@ In order to //avoid assuming the correct type//, this function converts the stor
 
 Another important feature is that object data is automatically serialized into a specific form in the database, and it is automatically unserialized when you are accessing the key.
 
+A key record is characterized by the following properties:
+
 | Schema | Sometimes called //namespace// |
 | Summary | (actual comment) ... |
 | Description | ... |
-| Type | the type of the stored value; you can pas one of the **Config::TYPE_<type>** constants. |
-| Default | ... |
+| Type | the **type** of the stored value; you can pas one of the **Config::TYPE_<type>** constants. |
+| Default | the value to be restored  |
 
 {{{
 Config(string schema)
@@ -107,6 +109,8 @@ To generate an input for the well known **parse_ini_string()** function, or for 
 {{{
 string Config::export(string schema, list<string> sections) [static]
 }}}
+
+== Restore Key Values to Defaults ==
 
 == Caching ==
 
