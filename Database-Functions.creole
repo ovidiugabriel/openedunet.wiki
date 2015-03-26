@@ -1,3 +1,11 @@
+Important Notes:
+* {{{mysqli::real_escape_string()}}} to be used inside {{{GetSQLValueString() }}}
+* Avertizare: Extensia php-mysql este dezaprobată începând cu PHP 5.5.0 și va fi eliminată în viitor. În locul ei trebuie utilizate extensiile MySQLi sau PDO_MySQL, ADODb, etc. 
+* CI DOES ESCAPE the variables you pass by when using the {{{$this->db->query()}}} method. But ONLY when you pass the variables as binds 
+* Always use **insert** and **update** functions instead of query because values are automatically escaped, producing safer queries. 
+* Although Active Record will try its best to properly quote any field and table names that you feed it, note that it is NOT designed to work with arbitrary user input. **DO NOT feed it with unsanitized user data.** 
+* In comparison: {{{db_column(q, field)}}} and {{{db_value(field, q)}}} please not the difference of parameters order, this must be fixed ASAP! 
+
 === load_database ( ) ===
 
 Loads the database connection using the configuration with given name.
