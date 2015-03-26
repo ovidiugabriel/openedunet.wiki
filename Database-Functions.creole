@@ -73,10 +73,10 @@ list db_result_objects(string type, string query)
 list db_result_objects(string type, string query, Database database)
 }}}
 
-| **type** | ... |
-| **query** | ... |
-| **database** | ... |
-| **returns** | ... |
+| {{{type}}} | ... |
+| {{{query}}} | ... |
+| {{{database}}} | ... |
+| returns | ... |
 
 === db_result_func ( ) ===
 
@@ -85,10 +85,10 @@ nulltype db_result_func(string query, callable func)
 nulltype db_result_func(string query, callable func, Database database)
 }}}
 
-| **query** | ... |
-| **func** | ... |
-| **database** | ... |
-| **returns** | ... |
+| {{{query}}} | ... |
+| {{{func}}} | ... |
+| {{{database}}} | ... |
+| returns | ... |
 
 
 === db_value ( ) ===
@@ -111,10 +111,10 @@ string db_value(string field, string query, Database database)
 nullable object db_value_object(string type, string field, string query [, Database database])
 }}}
 
-| **type** | ... |
-| **field** | ... |
-| **query** | ... |
-| **returns** | ... |
+| {{{type}}} | ... |
+| {{{field}}} | ... |
+| {{{query}}} | ... |
+| returns | ... |
 
 === db_column ( ) ===
 
@@ -122,10 +122,10 @@ nullable object db_value_object(string type, string field, string query [, Datab
 list<string> db_column(string query, string field [, Database database])
 }}}
 
-| **query** | ... |
-| **field** | ... |
-| **database** | ... |
-| **returns** | ... |
+| {{{query}}} | ... |
+| {{{field}}} | ... |
+| {{{database}}} | ... |
+| returns | ... |
 
 === db_result_assoc ( ) ===
 
@@ -133,10 +133,10 @@ list<string> db_column(string query, string field [, Database database])
 dictionary<string, dictionary> db_result_assoc(string query, string field [, Database database])
 }}}
 
-| **query** | ... |
-| **field** | ... |
-| **database** | ... |
-| **returns** | ... |
+| {{{query}}} | ... |
+| {{{field}}} | ... |
+| {{{database}}} | ... |
+| returns | ... |
 
 === db_result_assoc_func ( ) ===
 
@@ -144,11 +144,11 @@ dictionary<string, dictionary> db_result_assoc(string query, string field [, Dat
 nulltype db_result_assoc_func(string query, string field, callable func [, Database database])
 }}}
 
-| **query** | ... |
-| **field** | ... |
-| **func** | ... |
-| **database** | ... |
-| **returns** | ... |
+| {{{query}}} | ... |
+| {{{field}}} | ... |
+| {{{func}}} | ... |
+| {{{database}}} | ... |
+| returns | ... |
 
 === db_column_assoc ( ) ===
 
