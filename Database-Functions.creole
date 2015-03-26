@@ -131,7 +131,8 @@ list<string> db_column(string query, string field [, Database database])
 === db_result_assoc ( ) ===
 
 {{{
-dictionary<string, dictionary> db_result_assoc(string query, string field [, Database database])
+dictionary<string, dictionary> db_result_assoc(string query, string field 
+    [, Database database])
 }}}
 
 | {{{query}}} | ... |
