@@ -101,7 +101,7 @@ string db_value(string field, string query, Database database)
 }}}
 
 | {{{field}}} | The name of the field to be extracted from query execution output result |
-| {{{query}}} || The **query** command to be executed on the database server |
+| {{{query}}} | The **query** command to be executed on the database server |
 | {{{db}}} | **[optional]** **Database** connection. If not specified, the default connection is used.  |
 | returns | **string** ... |
 
