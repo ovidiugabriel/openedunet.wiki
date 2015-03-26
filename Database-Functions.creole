@@ -116,8 +116,10 @@ string db_value(string field, string query, Database database)
 === db_value_object ( ) ===
 
 {{{
-nullable object db_value_object(string type, string field, string query 
-    [, Database database])
+
+nullable object db_value_object(string type, string field, string query)
+nullable object db_value_object(string type, string field, string query, 
+    Database database)
 }}}
 
 | {{{type}}} | ... |
@@ -128,7 +130,9 @@ nullable object db_value_object(string type, string field, string query
 === db_column ( ) ===
 
 {{{
-list<string> db_column(string query, string field [, Database database])
+
+list<string> db_column(string query, string field)
+list<string> db_column(string query, string field, Database database)
 }}}
 
 | {{{query}}} | ... |
@@ -139,8 +143,10 @@ list<string> db_column(string query, string field [, Database database])
 === db_result_assoc ( ) ===
 
 {{{
-dictionary<string, dictionary> db_result_assoc(string query, string field 
-    [, Database database])
+
+dictionary<string, dictionary> db_result_assoc(string query, string field)
+dictionary<string, dictionary> db_result_assoc(string query, string field,
+    Database database)
 }}}
 
 | {{{query}}} | ... |
@@ -151,8 +157,9 @@ dictionary<string, dictionary> db_result_assoc(string query, string field
 === db_result_assoc_func ( ) ===
 
 {{{
-nulltype db_result_assoc_func(string query, string field, callable func 
-    [, Database database])
+nulltype db_result_assoc_func(string query, string field, callable func)
+nulltype db_result_assoc_func(string query, string field, callable func,
+    Database database)
 }}}
 
 | {{{query}}} | ... |
@@ -164,8 +171,9 @@ nulltype db_result_assoc_func(string query, string field, callable func
 === db_column_assoc ( ) ===
 
 {{{
-list db_column_assoc(string query, string keyfield, string field
-    [, Database database])
+list db_column_assoc(string query, string keyfield, string field)
+list db_column_assoc(string query, string keyfield, string field,
+    Database database)
 }}}
 
 === GetSQLValueString ( ) ===
