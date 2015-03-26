@@ -6,9 +6,11 @@ Loads the database connection using the configuration with given name.
 Database load_database(string config_name)
 }}}
 
-| **config_name** | the name of the configuration |
+| {{{config_name}}} | the name of the configuration |
 
 This function call is equivalent with the following code snippet:
+
+**FIXME: the snippet is incomplete!**
 
 {{{
 $db = Database::instance();
@@ -23,9 +25,9 @@ nullable dictionary db_row(string query)
 nullable dictionary db_row(string query, Databse database)
 }}}
 
-| **query** | The **query** to be executed on the server |
-| **database** | **[optional]** Database connection. If not specified, the default connection is used. |
-| **returns** | Returns a **dictionary** where keys are field names and values are field values in the selected record. If no result is found for the **query** then **null** is returned. |
+| {{{query}}} | The **query** to be executed on the server |
+| {{{database}}} | **[optional]** {{{Database}}} connection. If not specified, the default connection is used. |
+| returns | Returns a **dictionary** where keys are field names and values are field values in the selected record. If no result is found for the **query** then **null** is returned. |
 
 === db_row_object ( ) ===
 
@@ -36,10 +38,10 @@ nullable object db_row_object(string type, string query)
 nullable object db_row_object(string type, string query, Database database)
 }}}
 
-| **type** | the name of the **type** used to create the returned object |
-| **query** | the **query** to be send to the database |
-| **database** | **[optional]**  |
-| **returns** | ... |
+| {{{type}}} | the name of the **type** used to create the returned object |
+| {{{query}}} | the **query** to be send to the database |
+| {{{database}}} | **[optional]**  |
+| returns | ... |
 
 === db_row_num ( ) ===
 
@@ -60,9 +62,9 @@ list db_result(string query)
 list db_result(string query, Database database)
 }}}
 
-| **query** | The *query* to be executed on the server |
-| **database** | **[optional]** Database connection. If not specified, the default connection is used. |
-| **returns** | Each **dictionary** in this **list** is a record. If no result is found for the **query** then an **empty list** is returned.|
+| {{{query}}} | The *query* to be executed on the server |
+| {{{database}}} | **[optional]** Database connection. If not specified, the default connection is used. |
+| returns | Each **dictionary** in this **list** is a record. If no result is found for the **query** then an **empty list** is returned.|
 
 === db_result_objects ( ) ===
 
@@ -98,10 +100,10 @@ string db_value(string field, string query)
 string db_value(string field, string query, Database database)
 }}}
 
-| **field** | The name of the field to be extracted from query execution output result |
-| **query** || The **query** command to be executed on the database server |
-| **db** | **[optional]** **Database** connection. If not specified, the default connection is used.  |
-| **returns** | **string** ... |
+| {{{field}}} | The name of the field to be extracted from query execution output result |
+| {{{query}}} || The **query** command to be executed on the database server |
+| {{{db}}} | **[optional]** **Database** connection. If not specified, the default connection is used.  |
+| returns | **string** ... |
 
 === db_value_object ( ) ===
 
@@ -163,9 +165,9 @@ string GetSQLValueString( variant value, string type, ... )
 string db_escape_string( variant value, string type, ... )
 }}}
 
-| **value** | ... |
-| **type** | **'text'**, **'long'** or **'int'**, **'double'**, **'date'**, **'defined'**|
-| **returns** | **string** ... |
+| {{{value}}} | ... |
+| {{{type}}} | **'text'**, **'long'** or **'int'**, **'double'**, **'date'**, **'defined'**|
+| returns | **string** ... |
 
 It automatically calls {{{$db->real_escape_string( )}}}.
 
