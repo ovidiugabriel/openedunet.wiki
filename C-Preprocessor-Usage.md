@@ -1,5 +1,25 @@
-We are using the C preprocessor to process JavaScript files. The input is 
+We are using the C preprocessor to process JavaScript files. 
+
+The input is a **.js** file and the output is a **.jsi** file (which is according to the standard extension convention: A preprocessed *.i file is an output of the C or C++ preprocessor. It is usually this extension which is characteristic of files created as the preprocessor output. )
+
+The command used is:
 
 ```
 gcc -E -P -xc <filename>
+```
+
+Here it is an example:
+
+Let's say we have a file called **debug_test.js**
+```
+#include "debug_config.js"
+
+#if DEBUG
+    console.log('Debug is on');
+#endif
+```
+
+And configuration file is **debug_config.js**
+```
+#define DEBUG  0
 ```
