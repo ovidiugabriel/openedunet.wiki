@@ -1,6 +1,6 @@
 # Setting up a database connection #
 
-If you are not running on XAMPP, you have to create the CD Collection Demo table by running **sql/tables/cds.sql**.
+If you are not running on XAMPP, you have to create the CD Collection Demo table by running **sql/tables/cds.sql**. If you are running XAMPP this table is already there.
 
 ```
 CREATE TABLE `cds` (
