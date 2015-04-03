@@ -26,4 +26,4 @@ And configuration file is **debug_config.js**
 Running the preprocessor we will have an empty **debug_config.jsi**
 
 ##### CPP is not fun
-We are not using the C preprocessor for PHP files.
+We are not using the C preprocessor for PHP files. More than that I think that the C preprocessor is not suitable anymore even for C/C++. Meanwhile compiler designers found a more scalable means to solve the same problems.  [The C Preprocessor vs D](http://dlang.org/pretod.html)
