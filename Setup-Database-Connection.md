@@ -21,6 +21,10 @@ CREATE TABLE `cds` (
 
 ## If you are running XAMPP
 
+The example provided by "Apache Friends" use `titel`, `interpret` and `jahr` instead of `cd_title`, `cd_artist` and `cd_year`.
+
+## Configure, Ready, Go!
+
 Now you should setup a connection to a MySQL database. Set the following constants accordingly:
 
   * **\_DB\_USER** - the username
