@@ -21,7 +21,7 @@ CREATE TABLE `cds` (
 
 ## If you are running XAMPP
 
-The example provided by "Apache Friends" use `titel`, `interpret` and `jahr` instead of `cd_title`, `cd_artist` and `cd_year`.
+The example provided by "Apache Friends" (Kai Oswald Seidler, Kay Vogelgesang and Carsten Wiedmann) use `titel`, `interpret` and `jahr` instead of `cd_title`, `cd_artist` and `cd_year`.
 
 ## Configure, Ready, Go!
 
