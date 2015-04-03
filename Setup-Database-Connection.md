@@ -1,5 +1,7 @@
 # Setting up a database connection #
 
+## If you are not running on XAMPP
+
 If you are not running on XAMPP, you have to create the CD Collection Demo table by running **sql/tables/cds.sql**. If you are running XAMPP this table is already there.
 
 ```
@@ -16,6 +18,8 @@ CREATE TABLE `cds` (
 ) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=latin1
 
 ```
+
+## If you are running XAMPP
 
 Now you should setup a connection to a MySQL database. Set the following constants accordingly:
 
