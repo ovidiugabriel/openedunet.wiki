@@ -1,6 +1,6 @@
 We are using the C preprocessor to process JavaScript files. 
 
-The input is a **.js** file and the output is a **.jsi** file (which is according to the standard extension convention: A preprocessed *.i file is an output of the C or C++ preprocessor. It is usually this extension which is characteristic of files created as the preprocessor output. )
+The input is a **.js** file and the output is a **.jsi** file (which is according to the standard extension convention, that is: A preprocessed *.i file is an output of the C or C++ preprocessor. It is usually this extension which is characteristic of files created as the preprocessor output. )
 
 The command used is:
 
