@@ -5,7 +5,7 @@ The input is a **.js** file and the output is a **.jsi** file (which is accordin
 The command used is:
 
 ```
-gcc -E -P -xc <filename>
+gcc -E -P -xc filename.js > filename.jsi
 ```
 
 Here it is an example:
@@ -23,3 +23,4 @@ And configuration file is **debug_config.js**
 ```
 #define DEBUG  0
 ```
+Running the preprocessor we will have an empty **debug_config.jsi**
