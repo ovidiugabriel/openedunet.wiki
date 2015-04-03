@@ -176,7 +176,7 @@ list db_column_assoc(string query, string keyfield, string field,
     Database database)
 }}}
 
-=== GetSQLValueString ( ) ===
+=== GetSQLValueString ( ) / db_escape_string ( ) ===
 
 Executes proper escaping for the given input **value** and **type**.
 
