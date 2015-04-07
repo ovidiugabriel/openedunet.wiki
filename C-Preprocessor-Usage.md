@@ -21,5 +21,5 @@ And configuration file is **debug_config.jsi**
 ```
 #define DEBUG  0
 ```
-Running the preprocessor we will have an empty **debug_config.jsi**
+Running the preprocessor we will have an empty **debug_config.js**
 
