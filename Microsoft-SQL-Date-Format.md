@@ -1,0 +1,1 @@
+Examples at: http://linesofcode.net/snippets/45
