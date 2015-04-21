@@ -24,3 +24,5 @@ And configuration file is **debug_config.jsi**
 Running the preprocessor we will have an empty **debug_config.js**
 
 I would not recommend C preprocessor for CoffeeScript or PHP, since in those languages the hash symbol is used for comments and escaping it will just complicate the code.
+
+That being said I don't even recommend to use C preprocessor for C/C++ because it is an obsolete design and meanwhile, other languages provide a more scalable means to solve the same problems - for example: http://dlang.org/pretod.html . Of course, this doesn't mean that I recommend using M4 ...
