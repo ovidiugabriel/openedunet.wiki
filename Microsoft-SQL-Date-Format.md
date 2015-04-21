@@ -4,68 +4,26 @@ Examples at: http://linesofcode.net/snippets/45
 
 |   | Example | Format | Function |
 |---|---------|--------|----------|
-|**100**| `SELECT convert(datetime, 'Oct 23 2012 11:01AM', 100)` | `mon dd yyyy hh:mmAM (or PM)`       |              |
-|---| `SELECT convert(datetime, 'Oct 23 2012 11:01AM')` | `2012-10-23 11:01:00.000` | |
--- Without century (yy) string date conversion - convert string to datetime
-
-SELECT convert(datetime, 'Oct 23 12 11:01AM',     0) -- mon dd yy hh:mmAM (or PM)
-
-SELECT convert(datetime, 'Oct 23 12 11:01AM') -- 2012-10-23 11:01:00.000
- 
-
--- Convert string to datetime sql - convert string to date sql - sql dates format
-
--- T-SQL convert string to datetime - SQL Server convert string to date 
-
-SELECT convert(datetime, '10/23/2016',          101) -- mm/dd/yyyy
-
-SELECT convert(datetime, '2016.10.23',          102) -- yyyy.mm.dd
-
-SELECT convert(datetime, '23/10/2016',          103) -- dd/mm/yyyy
-
-SELECT convert(datetime, '23.10.2016',          104) -- dd.mm.yyyy
-
-SELECT convert(datetime, '23-10-2016',          105) -- dd-mm-yyyy
-
--- mon types are nondeterministic conversions, dependent on language setting
-
-SELECT convert(datetime, '23 OCT 2016',         106) -- dd mon yyyy
-
-SELECT convert(datetime, 'Oct 23, 2016',        107) -- mon dd, yyyy
-
--- 2016-10-23 00:00:00.000
-
-SELECT convert(datetime, '20:10:44',            108) -- hh:mm:ss
-
--- 1900-01-01 20:10:44.000
-
--- mon dd yyyy hh:mm:ss:mmmAM (or PM) - sql time format
-
-SELECT convert(datetime, 'Oct 23 2016 11:02:44:013AM', 109)
-
--- 2016-10-23 11:02:44.013
-
-SELECT convert(datetime, '10-23-2016',          110) -- mm-dd-yyyy
-
-SELECT convert(datetime, '2016/10/23',          111) -- yyyy/mm/dd
-
-SELECT convert(datetime, '20161023',            112) -- yyyymmdd
-
--- 2016-10-23 00:00:00.000
-
-SELECT convert(datetime, '23 Oct 2016 11:02:07:577', 113) -- dd mon yyyy hh:mm:ss:mmm
-
--- 2016-10-23 11:02:07.577
-
-SELECT convert(datetime, '20:10:25:300',             114) -- hh:mm:ss:mmm(24h)
-
--- 1900-01-01 20:10:25.300
-
-SELECT convert(datetime, '2016-10-23 20:44:11',      120) -- yyyy-mm-dd hh:mm:ss(24h)
-
--- 2016-10-23 20:44:11.000
-
-SELECT convert(datetime, '2016-10-23 20:44:11.500',  121) -- yyyy-mm-dd hh:mm:ss.mmm
+|**100**| `SELECT convert(datetime, 'Oct 23 2012 11:01AM', 100)` | mon dd yyyy hh:mmAM (or PM)       |              
+| - | `SELECT convert(datetime, 'Oct 23 2012 11:01AM')` | 2012-10-23 11:01:00.000 | |
+| **0** | `SELECT convert(datetime, 'Oct 23 12 11:01AM',     0)`| mon dd yy hh:mmAM (or PM) | |
+| - | `SELECT convert(datetime, 'Oct 23 12 11:01AM')` | 2012-10-23 11:01:00.000 | |
+| 101 | `SELECT convert(datetime, '10/23/2016',          101)` | mm/dd/yyyy | |
+| 102 | `SELECT convert(datetime, '2016.10.23',          102)` | yyyy.mm.dd | |
+| 103 | `SELECT convert(datetime, '23/10/2016',          103)` | dd/mm/yyyy | |
+| 104 | `SELECT convert(datetime, '23.10.2016',          104)` | dd.mm.yyyy | |
+| 105 | `SELECT convert(datetime, '23-10-2016',          105)` | dd-mm-yyyy | |
+| 106 | `SELECT convert(datetime, '23 OCT 2016',         106)` | dd mon yyyy | |
+| 107 | `SELECT convert(datetime, 'Oct 23, 2016',        107)` | mon dd, yyyy | |
+| 108 | `SELECT convert(datetime, '20:10:44',            108)` | hh:mm:ss | |
+| 109 | `SELECT convert(datetime, 'Oct 23 2016 11:02:44:013AM', 109)` | | |
+| 110 | `SELECT convert(datetime, '10-23-2016',          110)` | mm-dd-yyyy | |
+| 111 | `SELECT convert(datetime, '2016/10/23',          111)` | yyyy/mm/dd | |
+| 112 | `SELECT convert(datetime, '20161023',            112)` | yyyymmdd | |
+| 113 | `SELECT convert(datetime, '23 Oct 2016 11:02:07:577', 113)` | | |
+| 114 | `SELECT convert(datetime, '20:10:25:300',             114)` | | |
+| 120 | `SELECT convert(datetime, '2016-10-23 20:44:11',      120)` | | | 
+| 121 | `SELECT convert(datetime, '2016-10-23 20:44:11.500',  121)` | yyyy-mm-dd hh:mm:ss.mmm | |
 
 -- 2016-10-23 20:44:11.500
 
