@@ -4,9 +4,9 @@ Examples at: http://linesofcode.net/snippets/45
 
 |   | Example | Format | Function |
 |---|---------|--------|----------|
-|**100**| `SELECT convert(datetime, 'Oct 23 2012 11:01AM', 100)` | mon dd yyyy hh:mmAM (or PM)       |              
+| 100| `SELECT convert(datetime, 'Oct 23 2012 11:01AM', 100)` | mon dd yyyy hh:mmAM (or PM)       |              
 | - | `SELECT convert(datetime, 'Oct 23 2012 11:01AM')` | 2012-10-23 11:01:00.000 | |
-| **0** | `SELECT convert(datetime, 'Oct 23 12 11:01AM',     0)`| mon dd yy hh:mmAM (or PM) | |
+| 0 | `SELECT convert(datetime, 'Oct 23 12 11:01AM',     0)`| mon dd yy hh:mmAM (or PM) | |
 | - | `SELECT convert(datetime, 'Oct 23 12 11:01AM')` | 2012-10-23 11:01:00.000 | |
 | 101 | `SELECT convert(datetime, '10/23/2016',          101)` | mm/dd/yyyy | |
 | 102 | `SELECT convert(datetime, '2016.10.23',          102)` | yyyy.mm.dd | |
