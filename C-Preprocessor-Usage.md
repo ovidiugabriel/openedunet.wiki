@@ -23,3 +23,4 @@ And configuration file is **debug_config.jsi**
 ```
 Running the preprocessor we will have an empty **debug_config.js**
 
+I would not recommend C preprocessor for CoffeeScript or PHP, since in those languages the hash symbol is used for comments and escaping it will just complicate the code.
