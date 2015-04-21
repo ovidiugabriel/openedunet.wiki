@@ -24,50 +24,21 @@ Examples at: http://linesofcode.net/snippets/45
 | 114 | `SELECT convert(datetime, '20:10:25:300',             114)` | | |
 | 120 | `SELECT convert(datetime, '2016-10-23 20:44:11',      120)` | | | 
 | 121 | `SELECT convert(datetime, '2016-10-23 20:44:11.500',  121)` | yyyy-mm-dd hh:mm:ss.mmm | |
-
--- 2016-10-23 20:44:11.500
-
-SELECT convert(datetime, '2008-10-23T18:52:47.513',  126) -- yyyy-mm-ddThh:mm:ss.mmm
-
--- 2008-10-23 18:52:47.513
-
-
--- Convert DDMMYYYY format to datetime
-
-SELECT convert(datetime, STUFF(STUFF('31012016',3,0,'-'),6,0,'-'), 105)
-
--- 2016-01-31 00:00:00.000
-
--- SQL string to datetime conversion without century - some exceptions
-
-SELECT convert(datetime, '10/23/16',          1)                  -- mm/dd/yy
-
-SELECT convert(datetime, '16.10.23',          2)                  -- yy.mm.dd
-
-SELECT convert(datetime, '23/10/16',          3)                  -- dd/mm/yy
-
-SELECT convert(datetime, '23.10.16',          4)                  -- dd.mm.yy
-
-SELECT convert(datetime, '23-10-16',          5)                  -- dd-mm-yy
-
-SELECT convert(datetime, '23 OCT 16',         6)                  -- dd mon yy
-
-SELECT convert(datetime, 'Oct 23, 16',        7)                  -- mon dd, yy
-
-SELECT convert(datetime, '20:10:44',          8)                  -- hh:mm:ss
-
-SELECT convert(datetime, 'Oct 23 16 11:02:44:013AM', 9)
-
-SELECT convert(datetime, '10-23-16',          10)                 -- mm-dd-yy
-
-SELECT convert(datetime, '16/10/23',          11)                 -- yy/mm/dd
-
-SELECT convert(datetime, '161023',            12)                 -- yymmdd
-
-SELECT convert(datetime, '23 Oct 16 11:02:07:577', 13)        -- dd mon yy hh:mm:ss:mmm
-
-SELECT convert(datetime, '20:10:25:300',        14)           -- hh:mm:ss:mmm(24h)
-
-SELECT convert(datetime, '2016-10-23 20:44:11',20)            -- yyyy-mm-dd hh:mm:ss(24h)
-
-SELECT convert(datetime, '2016-10-23 20:44:11.500', 21)       -- yyyy-mm-dd hh:mm:ss.mm
+| 126 | `SELECT convert(datetime, '2008-10-23T18:52:47.513',  126)` | yyyy-mm-ddThh:mm:ss.mmm | |
+| 105 | `SELECT convert(datetime, STUFF(STUFF('31012016',3,0,'-'),6,0,'-'), 105)` | | |
+| 1 | `SELECT convert(datetime, '10/23/16',          1)` |  mm/dd/yy | |
+| 2 | `SELECT convert(datetime, '16.10.23',          2)` | yy.mm.dd | |
+| | SELECT convert(datetime, '23/10/16',          3)  |                -- dd/mm/yy  | |
+| | SELECT convert(datetime, '23.10.16',          4) |                 -- dd.mm.yy  | |
+| | SELECT convert(datetime, '23-10-16',          5)  |                -- dd-mm-yy  | |
+| | SELECT convert(datetime, '23 OCT 16',         6)   |               -- dd mon yy  | |
+| | SELECT convert(datetime, 'Oct 23, 16',        7)    |              -- mon dd, yy  | |
+| | SELECT convert(datetime, '20:10:44',          8)     |             -- hh:mm:ss  | |
+| | SELECT convert(datetime, 'Oct 23 16 11:02:44:013AM', 9)  | |
+| | SELECT convert(datetime, '10-23-16',          10)     |            -- mm-dd-yy  | |
+| | SELECT convert(datetime, '16/10/23',          11)      |           -- yy/mm/dd  | |
+| | SELECT convert(datetime, '161023',            12)       |          -- yymmdd  | |
+| | SELECT convert(datetime, '23 Oct 16 11:02:07:577', 13)   |     -- dd mon yy hh:mm:ss:mmm  | |
+| | SELECT convert(datetime, '20:10:25:300',        14)       |    -- hh:mm:ss:mmm(24h)  | |
+| | SELECT convert(datetime, '2016-10-23 20:44:11',20)         |   -- yyyy-mm-dd hh:mm:ss(24h)  | |
+| | SELECT convert(datetime, '2016-10-23 20:44:11.500', 21)     |  -- yyyy-mm-dd hh:mm:ss.mm  | |
