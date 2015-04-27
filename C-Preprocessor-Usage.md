@@ -3,21 +3,21 @@ We are using the C preprocessor (CPP for short) to process JavaScript files.
 The command used is:
 
 ```
-gcc -E -P -xc filename.jsi > filename.js
+gcc -E -P -xc filename.in.js > filename.js
 ```
 
 Here it is an example:
 
-Let's say we have a file called **debug_test.jsi**
+Let's say we have a file called **debug_test.in.js**
 ```
-#include "debug_config.jsi"
+#include "debug_config.in.js"
 
 #if DEBUG
     console.log('Debug is on');
 #endif
 ```
 
-And configuration file is **debug_config.jsi**
+And configuration file is **debug_config.in.js**
 ```
 #define DEBUG  0
 ```
