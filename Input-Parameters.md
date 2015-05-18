@@ -6,16 +6,28 @@ The **Parameters** module must satisfy the following design goals:
 For example, `php.Web.getParams()` works only on the PHP web target. Not only that `php.Web` class is not working for other technologies than PHP, but it is not even working for CLI (Command Line Interface) PHP scripts.
 
 ##### Legend
-| Doc Pseudo-Type | Strong Type                 |
-|-----------------|-----------------------------|
-| `list`          | `Array<String>`             |
-| `dict`          | `Map<String, String>`       |
+
+For this legend info, credits to: http://api.haxe.org/php/Web.html
+
+| Doc Pseudo-Type | Strong Type                 | Function      |
+|-----------------|-----------------------------|---------------|
+| `list`          | `Array<String>`             | `getParams()` |
+| `dict`          | `Map<String, String>`       |               |
+
+```
+getParams ():Map<String, String>
+```
+
 
 ##### Capabilities
 
 Here it is what **Input Parameters** module is able to extract:
 
-| Source         | Request URI     | Type   |
-|----------------|-----------------|--------|
-| `QUERY_STRING` | `?a=1&b=2&c=3`  | `dict` |
-| `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict` |
+| Source         | Request URI     | Type     | Comment                         |
+|----------------|-----------------|----------|---------------------------------|
+| `$_REQUEST`    |                 | `dict`   | GET, POST and COOKIE parameters |
+|                |                 | `dict`   | GET and POST parameters         |
+| `STDIN`        |                 | `string` | POST data as string             |
+| `$_COOKIE`     |                 | `dict`   | Cookies sent by the client      |
+| `QUERY_STRING` | `?a=1&b=2&c=3`  | `dict`   | |
+| `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict`   | |
