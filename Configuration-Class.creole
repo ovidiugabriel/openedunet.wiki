@@ -58,14 +58,26 @@ http://ro1.php.net/manual/en/class.serializable.php
 
 Old version:
 {{{
-void Config::set(string name, string type, variant value = null)
+void Config::set(string name, KeyType type, variant value = null)
 }}}
 
 New version:
 
 {{{
-void Config::set(string name, variant value, string type) [static]
+void Config::set(string name, variant value, KeyType type) [static]
 void Config::set(string name, variant value) [static]
+}}}
+
+{{{
+class KeyType {
+    private $type;
+    public function __construct($type) {
+        $this->type = $type;
+    }
+    public function __toString() {
+        return $type;
+    }
+}
 }}}
 
 Converts the **value** to the specified **type** and stores it into the database (using the representation format specified by **type**).
