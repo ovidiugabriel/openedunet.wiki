@@ -5,4 +5,8 @@ The **Parameters** module must satisfy the following design goals:
 
 For example, `php.Web.getParams()` works only on the PHP web target. Not only that `php.Web` class is not working for other technologies than PHP, but it is not even working for CLI (Command Line Interface) PHP scripts.
 
-
+### Legend
+| Doc Pseudo-Type | Strong Type |
+|------|-------|
+| list | Array&lt;String&gt; |
+| dict | Map&lt;String, String&gt; |
