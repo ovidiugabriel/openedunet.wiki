@@ -68,6 +68,9 @@ void Config::set(string name, variant value, KeyType type) [static]
 void Config::set(string name, variant value) [static]
 }}}
 
+If the second parameter is an instance of KeyType, the old version is called. 
+Otherwise, if the third parameter is an instance of KeyType, the new version is called.
+
 {{{
 class KeyType {
     private $type;
