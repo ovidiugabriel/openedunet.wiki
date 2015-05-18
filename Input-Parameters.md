@@ -13,7 +13,7 @@ For example, `php.Web.getParams()` works only on the PHP web target. Not only th
 
 ##### Capabilities
 
-Here is what Input Parameters module able to extract:
+Here is what **Input Parameters** module able to extract:
 
 | Source         | Request URI     | Type   |
 |----------------|-----------------|--------|
