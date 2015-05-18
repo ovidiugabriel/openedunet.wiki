@@ -31,3 +31,4 @@ Here it is what **Input Parameters** module is able to extract:
 | `$_COOKIE`     |                 | `dict`   | Cookies sent by the client      |
 | `QUERY_STRING` | `?a=1&b=2&c=3`  | `dict`   | |
 | `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict`   | |
+| `PATH_INFO`    | `'/{"a":"1","b":2","c":"3"}'|urlencode` | `dict` | |
