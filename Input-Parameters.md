@@ -18,4 +18,4 @@ Here it is what **Input Parameters** module is able to extract:
 | Source         | Request URI     | Type   |
 |----------------|-----------------|--------|
 | `QUERY_STRING` | `?a=1&b=2&c=3`  | `dict` |
-| `PATH_INFO`    | `/a/1/b/2/c/3`  | `list` |
+| `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict` |
