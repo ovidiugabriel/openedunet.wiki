@@ -29,6 +29,7 @@ Here it is what **Input Parameters** module is able to extract:
 |                |                 | `dict`   | GET and POST parameters         |
 | `STDIN`        |                 | `string` | POST data as string             |
 | `$_COOKIE`     |                 | `dict`   | Cookies sent by the client      |
-| `QUERY_STRING` | `?a=1&b=2&c=3`  | `dict`   | |
+| `QUERY_STRING` | `?a=1&b=2&c=3`  | `dict`   | `getParams()` must be used |
 | `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict`   | |
+| `PATH_INFO`    | `/1/2/3`  | `list`   | a separate function (or param) may be used to get a list |
 | `PATH_INFO`    | `/{"a":"1","b":2","c":"3"}` | `dict` | |
