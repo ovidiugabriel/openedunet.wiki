@@ -31,6 +31,7 @@ Here it is what **Input Parameters** module is able to extract:
 | `$_COOKIE`     |                 | `dict`   | Cookies sent by the client      |
 | `QUERY_STRING` or `$_GET` | `?a=1&b=2&c=3`  | `dict`   | `getParams()` must be used |
 | `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict`   | |
-| `PATH_INFO`    | `/1/2/3`  | `list`   | a separate function (or param) may be used to get a list |
-| `PATH_INFO`    | `/{"a":"1","b":2","c":"3"}` | `dict` | |
-| `PATH_INFO`    | `/a=1,b=2,c=3,d=4,e=5` | `dict` | |
+| `PATH_INFO`    | `/1/2/3`  | `list`   | needs explicit data type reuest to get a list (another function call or a parameter) |
+| `PATH_INFO`    | `/{"a":"1","b":2","c":"3"}` | `dict` | datatype is infered from the input |
+| `PATH_INFO`    | `/a=1,b=2,c=3,d=4,e=5` | `dict` | datatype is infered from the input |
+| `PATH_INFO`    | `/1,2,3,4,5` | `list` | datatype is infered from the input |
