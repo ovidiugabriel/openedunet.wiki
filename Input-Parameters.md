@@ -11,8 +11,8 @@ For this legend info, credits to: http://api.haxe.org/php/Web.html
 
 | Doc Pseudo-Type | Strong Type                 | Function      |
 |-----------------|-----------------------------|---------------|
-| `list`          | `Array<String>`             | `getParams()` |
-| `dict`          | `Map<String, String>`       |               |
+| `list`          | `Array<String>`             |  |
+| `dict`          | `Map<String, String>`       | `getParams()` |
 
 ```
 getParams ():Map<String, String>
