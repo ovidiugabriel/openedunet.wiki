@@ -44,5 +44,6 @@ Here it is what **Input Parameters** module is able to extract:
 
 | Source         | Request URI     | Type     | Comment                         |
 |----------------|-----------------|----------|---------------------------------|
+| `QUERY_STRING` | `?Welcome:About` | `list` | |
 | `PATH_INFO`    | `/1/2/3`  | `list`   | needs explicit data type request to get a list (another function call or a parameter) |
 | `PATH_INFO`    | `/1,2,3,4,5` | `list` | datatype is infered from the input |
