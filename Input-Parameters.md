@@ -23,15 +23,26 @@ getParams ():Map<String, String>
 
 Here it is what **Input Parameters** module is able to extract:
 
+###### string
+| Source         | Request URI     | Type     | Comment                         |
+|----------------|-----------------|----------|---------------------------------|
+| `STDIN`        |                 | `string` | POST data as string             |
+
+###### dict
+
 | Source         | Request URI     | Type     | Comment                         |
 |----------------|-----------------|----------|---------------------------------|
 | `$_REQUEST`    |                 | `dict`   | GET, POST and COOKIE parameters |
 |                |                 | `dict`   | GET and POST parameters         |
-| `STDIN`        |                 | `string` | POST data as string             |
 | `$_COOKIE`     |                 | `dict`   | Cookies sent by the client      |
 | `QUERY_STRING` or `$_GET` | `?a=1&b=2&c=3`  | `dict`   | `getParams()` must be used |
 | `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict`   | |
-| `PATH_INFO`    | `/1/2/3`  | `list`   | needs explicit data type request to get a list (another function call or a parameter) |
 | `PATH_INFO`    | `/{"a":"1","b":2","c":"3"}` | `dict` | datatype is infered from the input |
 | `PATH_INFO`    | `/a=1,b=2,c=3,d=4,e=5` | `dict` | datatype is infered from the input |
+
+###### list
+
+| Source         | Request URI     | Type     | Comment                         |
+|----------------|-----------------|----------|---------------------------------|
+| `PATH_INFO`    | `/1/2/3`  | `list`   | needs explicit data type request to get a list (another function call or a parameter) |
 | `PATH_INFO`    | `/1,2,3,4,5` | `list` | datatype is infered from the input |
