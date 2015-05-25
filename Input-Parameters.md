@@ -33,3 +33,4 @@ Here it is what **Input Parameters** module is able to extract:
 | `PATH_INFO`    | `/a/1/b/2/c/3`  | `dict`   | |
 | `PATH_INFO`    | `/1/2/3`  | `list`   | a separate function (or param) may be used to get a list |
 | `PATH_INFO`    | `/{"a":"1","b":2","c":"3"}` | `dict` | |
+| `PATH_INFO`    | `/a=1,b=2,c=3,d=4,e=5` | `dict` | |
