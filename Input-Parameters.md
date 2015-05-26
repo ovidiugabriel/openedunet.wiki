@@ -12,13 +12,14 @@ For this legend info, credits to: http://api.haxe.org/php/Web.html
 | Doc Pseudo-Type | Strong Type                 | Function            |
 |-----------------|-----------------------------|---------------------|
 | `list`          | `Array<String>`             | `GetArguments()`    |
-| `dict`          | `Map<String, String>`       | `GetParams()`       |
+| `dict`          | `Map<String, String>`       | `GetParameters()`   |
 
 ```
-GetParams():Map<String, String>
+GetParameters():Map<String, String>
 GetArguments():Array<String>
 ```
-
+We have two different functions, based on the return type.
+`GetParameters()` is basically used to get a dictionary, so a collection of named parameters. While `GetArguments()` is used to get a list of positional arguments, very similar with `$argv` or `func_get_args()`.
 
 ##### Capabilities
 
