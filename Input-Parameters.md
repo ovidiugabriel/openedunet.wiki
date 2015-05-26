@@ -21,7 +21,8 @@ GetArguments():Array<String>
 We have two different functions, based on the return type.
 
 `GetParameters()` is basically used to get a dictionary, so a collection of named parameters. 
-While `GetArguments()` is used to get a list of positional arguments, very similar with `$argv` or `func_get_args()`.
+
+While `GetArguments()` is used to get a list of positional arguments, very similar with the way `$argv` or `func_get_args()` gives you parameters values.
 
 ##### Capabilities
 
