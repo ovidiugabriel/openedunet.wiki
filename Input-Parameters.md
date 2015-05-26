@@ -18,11 +18,9 @@ For this legend info, credits to: http://api.haxe.org/php/Web.html
 GetParameters():Map<String, String>
 GetArguments():Array<String>
 ```
-We have two different functions, based on the return type.
-
-`GetParameters()` is basically used to get a dictionary, so a collection of named parameters. 
-
-While `GetArguments()` is used to get a list of positional arguments, very similar with the way `$argv` or `func_get_args()` gives you parameters values.
+We have two different functions, based on the return type. Don't get confused because of this naming.
+* `GetParameters()` - used to get  a collection of **named parameters**
+* `GetArguments()` - used to get a list of **positional arguments**
 
 ##### Capabilities
 
