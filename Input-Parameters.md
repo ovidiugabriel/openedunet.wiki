@@ -27,8 +27,9 @@ Sources are:
 * `STDIN` - The standard console input, the format is similar with that of `QUERY_STRING` but is is used for **POST** requests.
 * `argv` - Entry point arguments, as a vector of strings.
 * `getopts()` - More advanced command line parsing
-* `PATH_INFO` - An environment variable called `$PATH_INFO`
-* `QUERY_STRING` - An environment variable called `$QUERY_STRING`
+* `PATH_INFO` - An environment variable available as `$_ENV['PATH_INFO']` or `$_SERVER['PATH_INFO']`
+* `QUERY_STRING` - An environment variable available as `$_ENV['QUERY_STRING'] or $_SERVER['QUERY_STRING']`
+* `$_GET`, `$_POST`, `$_COOKIE`, `$_REQUEST`, `$_SERVER` - More advanced web request parsing
 
 ###### string
 | Source         | Request URI     | Type     | Comment                         |
