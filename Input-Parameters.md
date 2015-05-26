@@ -23,6 +23,13 @@ getParams ():Map<String, String>
 
 Here it is what **Input Parameters** module is able to extract:
 
+Sources are:
+* `STDIN` - The Standard Console Input
+* `argv` - Entry point arguments, as a vector of strings.
+* `getopts()` - More advanced command line parsing
+* `PATH_INFO` - An environment variable called `$PATH_INFO`
+* `QUERY_STRING` - An environment variable called `$QUERY_STRING`
+
 ###### string
 | Source         | Request URI     | Type     | Comment                         |
 |----------------|-----------------|----------|---------------------------------|
@@ -32,6 +39,8 @@ Here it is what **Input Parameters** module is able to extract:
 
 | Source         | Request URI     | Type     | Comment                         |
 |----------------|-----------------|----------|---------------------------------|
+| `STDIN`        |                 |          |                                 |
+| `getopts()`    |                 |          |                                 |
 | `$_REQUEST`    |                 | `dict`   | GET, POST and COOKIE parameters |
 |                |                 | `dict`   | GET and POST parameters         |
 | `$_COOKIE`     |                 | `dict`   | Cookies sent by the client      |
@@ -44,6 +53,8 @@ Here it is what **Input Parameters** module is able to extract:
 
 | Source         | Request URI     | Type     | Comment                         |
 |----------------|-----------------|----------|---------------------------------|
+| `STDIN`        |                 |          |                                 |
+| `argv`         |                 |          |                                 |
 | `QUERY_STRING` | `?Welcome/About` | `list` | |
 | `QUERY_STRING` | `?Welcome:About` | `list` | |
 | `PATH_INFO`    | `/1/2/3`  | `list`   | needs explicit data type request to get a list (another function call or a parameter) |
