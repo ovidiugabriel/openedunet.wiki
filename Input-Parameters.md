@@ -24,7 +24,7 @@ getParams ():Map<String, String>
 Here it is what **Input Parameters** module is able to extract:
 
 Sources are:
-* `STDIN` - The Standard Console Input
+* `STDIN` - The standard console input, the format is similar with that of `QUERY_STRING` but is is used for **POST** requests.
 * `argv` - Entry point arguments, as a vector of strings.
 * `getopts()` - More advanced command line parsing
 * `PATH_INFO` - An environment variable called `$PATH_INFO`
