@@ -34,6 +34,8 @@ Sources are:
 * `QUERY_STRING` - An environment variable available as `$_ENV['QUERY_STRING'] or $_SERVER['QUERY_STRING']`
 * `$_GET`, `$_POST`, `$_COOKIE`, `$_REQUEST`, `$_SERVER` - More advanced web request parsing
 
+**Notice**: The `getenv()` function works because it apparently searches both `$_ENV` and `$_SERVER`
+
 ###### string
 | Source         | Request URI     | Type     | Comment                         |
 |----------------|-----------------|----------|---------------------------------|
