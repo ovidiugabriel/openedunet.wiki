@@ -11,16 +11,16 @@ For this legend info, credits to: http://api.haxe.org/php/Web.html
 
 | Doc Pseudo-Type | Strong Type                 | Function            |
 |-----------------|-----------------------------|---------------------|
-| `list`          | `Array<String>`             | `GetPositionalArguments()` |
-| `dict`          | `Map<String, String>`       | `GetParameters()`   |
+| `list`          | `SplFixedArray`             | `getArguments()` |
+| `dict`          | `ArrayObject`               | `getParameters()`   |
 
 ```
-GetPositionalArguments():Array<String>
-GetParameters():Map<String, String>
+ArrayObject Console::getParameters();
+SplFixedArray Console::getArguments();
 ```
 We have two different functions, based on the return type. 
-* `GetPositionalArguments()` - used to get a list of **positional arguments**
-* `GetParameters()` - used to get  a collection of **named parameters**
+* `getArguments()` - used to get a list of **positional arguments**
+* `getParameters()` - used to get  a collection of **named parameters**
 
 ##### Capabilities
 
