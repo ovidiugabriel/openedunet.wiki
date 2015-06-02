@@ -9,8 +9,8 @@ For example, `php.Web.getParams()` works only on the PHP web target. Not only th
 
 | Doc Pseudo-Type | Strong Type                 | Function            |
 |-----------------|-----------------------------|---------------------|
-| `list`          | `SplFixedArray`             | `getArguments()` |
-| `dict`          | `ArrayObject`               | `getParameters()`   |
+| `list`          | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | `getArguments()` |
+| `dict`          | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | `getParameters()`   |
 
 ```
 ArrayObject Console::getParameters();
