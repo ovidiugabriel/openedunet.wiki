@@ -7,8 +7,6 @@ For example, `php.Web.getParams()` works only on the PHP web target. Not only th
 
 ##### Legend
 
-For this legend info, credits to: http://api.haxe.org/php/Web.html
-
 | Doc Pseudo-Type | Strong Type                 | Function            |
 |-----------------|-----------------------------|---------------------|
 | `list`          | `SplFixedArray`             | `getArguments()` |
