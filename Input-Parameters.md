@@ -27,9 +27,11 @@ Here it is what **Input Parameters** module is able to extract:
 Sources are:
 * `STDIN` - The standard console input, the format is similar with that of `QUERY_STRING` but is is used for **POST** requests.
 * `argv` - Entry point arguments, as a vector of strings.
-* `getopts()` - More advanced command line parsing
+* `getopts` - More advanced command line parsing
 * `PATH_INFO` - An environment variable
 * `QUERY_STRING` - An environment variable
+
+When `QUERY_STRING` or `STDIN` are in standard query string format, they are automatically parsed to extract `GET` and `POST` data.
 
 Formats are:
 
