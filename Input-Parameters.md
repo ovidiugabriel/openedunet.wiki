@@ -42,11 +42,8 @@ Formats are:
                   / "*" / "+" / "," / ";" / "="
 ```
 
-* [Query String](http://en.wikipedia.org/wiki/Query_string) - ampersand separated, used for `QUERY_STRING` and `STDIN` sources;
-* Semicolon separated query string (as W3C recommends); use for both `QUERY_STRING` and `STDIN` sources;
+* [Query string](http://en.wikipedia.org/wiki/Query_string) - ampersand (`&`) separated, used for `QUERY_STRING` and `STDIN` sources;
 * [argparse](https://docs.python.org/3.5/library/argparse.html#module-argparse) - generic name for what [getopts()](http://php.net/manual/en/function.getopt.php) actually does; `argv` used as source;
-* Slash separated `PATH_INFO`, (also available in `QUERY_STRING` and `STDIN` ??)
-* Colon separated `PATH_INFO` (Media Wiki style) and `QUERY_STRING`;
 
 ###### string
 
