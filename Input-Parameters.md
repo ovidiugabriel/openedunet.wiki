@@ -5,6 +5,35 @@ The **Parameters** module must satisfy the following design goals:
 
 For example, `php.Web.getParams()` works only on the PHP web target. Not only that `php.Web` class is not working for other technologies than PHP, but it is not even working for CLI (Command Line Interface) PHP scripts.
 
+###### Console Constructor
+
+```
+Console::Console([string shortopts[, array longopts]]) /* Constructor */
+```
+
+###### Console::getParameters()
+
+```
+ArrayObject Console::getParameters()
+```
+
+###### Console::getArguments()
+
+```
+SplFixedArray Console::getArguments()
+```
+
+###### Console::argsToAssoc()
+```
+ArrayObject Console::argsToAssoc(SplFixedArray args) [static]
+```
+
+###### Console::run()
+```
+int Console::run([callable $main = 'main'[, string argv0]])
+```
+
+
 ##### Legend
 
 | Doc Pseudo-Type | Strong Type                 | Function            |
