@@ -5,6 +5,21 @@ The **Parameters** module must satisfy the following design goals:
 
 For example, `php.Web.getParams()` works only on the PHP web target. Not only that `php.Web` class is not working for other technologies than PHP, but it is not even working for CLI (Command Line Interface) PHP scripts.
 
+
+| Doc Pseudo-Type | Strong Type                 | Function            |
+|-----------------|-----------------------------|---------------------|
+| `list`          | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | `getArguments()` |
+| `dict`          | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | `getParameters()`   |
+
+```
+ArrayObject Console::getParameters();
+SplFixedArray Console::getArguments();
+```
+Basically we have two different functions, based on the return type. 
+* `getArguments()` - used to get a list of **positional arguments**
+* `getParameters()` - used to get  a collection of **named parameters**
+
+
 ###### Console Constructor
 
 ```
@@ -32,23 +47,6 @@ ArrayObject Console::argsToAssoc(SplFixedArray args) [static]
 ```
 int Console::run([callable $main = 'main'[, string argv0]])
 ```
-
-
-##### Legend
-
-| Doc Pseudo-Type | Strong Type                 | Function            |
-|-----------------|-----------------------------|---------------------|
-| `list`          | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | `getArguments()` |
-| `dict`          | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | `getParameters()`   |
-
-```
-ArrayObject Console::getParameters();
-SplFixedArray Console::getArguments();
-```
-We have two different functions, based on the return type. 
-* `getArguments()` - used to get a list of **positional arguments**
-* `getParameters()` - used to get  a collection of **named parameters**
-
 ##### Capabilities
 
 Here it is what **Input Parameters** module is able to extract:
