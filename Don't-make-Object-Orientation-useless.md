@@ -19,7 +19,7 @@ After all it is a large world, and there are a lot of
 [choices](https://en.wikipedia.org/wiki/Programming_paradigm) out there.
 
 1. all your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a namespace
-2. all your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places
+2. all your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals via a wrapper function;
 3. all your static methods use **static** members variables just because they are static and cannot use this - this design is equivalent with the singleton pattern; don't make this any harder;
 4. all you need is **code reuse** and you don't need to access parent class properties or override parent behaviour
 5. when you must modify the state of objects **shared to multiple threads** - you may consider using [Functional Programmming](https://en.wikipedia.org/wiki/Functional_programming)
