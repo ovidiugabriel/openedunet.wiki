@@ -8,7 +8,8 @@ Generally it is a good idea to use an OOP design when:
 > You have a data structure with some properties and you need another type to use the same properties, at least some of them and add more properties to this structure - here you make use of **inheritance**
 
 ```php
-class Shape {
+class Shape {  
+    protected $image;
     protected $color;
     protected $left;
     protected $top;
@@ -33,15 +34,27 @@ class Rectangle extends Shape {
 class Shape {
     // ...
     public function draw() {
+        // The default behaviour here is to throw an exception ...
         throw Exception('Not implemented');
     }
 }
 
+class Circle {
+    // ...
+    public function draw() {
+        return imageellipse( $this->image , $this->left, $this->top, 
+            $this->width, $this->height, $this->color );
+    }
+}
+
 class Rectangle {
+    // ...
     public function draw() {
         return imagerectangle( $this->image , $this->left, $this->top, 
-            $this->left + $this->width, $this->top + $this->height, $this->color )
+            $this->left + $this->width, $this->top + $this->height, 
+            $this->color );
     }
+}
 ```
 
 3. you have some classes that have **multiple instances**
