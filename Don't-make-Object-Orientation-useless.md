@@ -89,7 +89,7 @@ class C {
     private function __construct() {}
 
     function getInstance() {
-        static $instance = null;
+        static $instance = null; // This is a local reference to a global state
         if (null == $instance) {
             $class = __CLASS__;
             $instance = new $class();
