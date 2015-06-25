@@ -2,6 +2,7 @@ First I must disclaim this article contents and remind you that in the fact [Nob
 
 ##### When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
+
 Generally it is a good idea to use an OOP design when:
 
 1. you have a data structure with some properties and you need another type to use the same properties, at least some of them and add more properties to this structure - here you make use of **inheritance**
@@ -10,6 +11,7 @@ Generally it is a good idea to use an OOP design when:
 4. you keep the usage of each object to a **single thread** or the object is **immutable**
 
 ##### When you probably should NOT to use OOP?
+Of course, this is absolutely nothing wrong if your design present these traits, but make sure that is not the primary reason for choosing to go for objects.
 
 1. all your methods in a class are **static** and the class is used only to package these static methods
 2. all your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places
