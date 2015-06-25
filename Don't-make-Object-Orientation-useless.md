@@ -121,8 +121,11 @@ function get_c_instance() {
 // Listing file 'C.class.php'
 require_once 'C.class.php';
 
-assert(get_c_instance() !== $GLOBALS['c_instance']); // Warning: assert(): Assertion failed
+assert(get_c_instance() !== $GLOBALS['c_instance']); 
+// Warning: assert(): Assertion failed
 ```
+
+Having used class keyword declaration is not object orientation. Data structures existed prior to object orientation.
 
 3. all your static methods use **static** members variables just because they are static and cannot use this - this design is equivalent with the singleton pattern; don't make this any harder;
 
