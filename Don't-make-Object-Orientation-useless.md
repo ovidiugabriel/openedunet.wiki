@@ -114,7 +114,7 @@ class C {
 }
 
 function get_c_instance() {
-    global $c_instance;
+    global $c_instance; // This is a local reference to a global state
     return $c_instance;
 }
 
