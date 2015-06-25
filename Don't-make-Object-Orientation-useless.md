@@ -57,8 +57,17 @@ class Rectangle {
 }
 ```
 
-3. you have some classes that have **multiple instances**
-4. you keep the usage of each object to a **single thread** or the object is **immutable**
+> You have some classes that have **multiple instances**
+
+```php
+$c1 = new Circle($x1, $y1, $r1);
+$c2 = new Circle($x2, $y2, $r2);
+assert($c1 !== $c2); // [Finished in 0.2s]
+```
+
+> You keep the usage of each object to a **single thread** or the object is **immutable**
+
+From this point of view PHP is safe because its Application Server Model provides that each request is served on a single different thread from the HTTP Server thread poll.
 
 ##### When you probably shouldn't be used OOP?
 Of course, this is absolutely nothing wrong if your design have these traits, but make sure that is not the primary reason for choosing to go for objects. 
@@ -69,9 +78,56 @@ After all it is a large world, and there are a lot of
 [choices](https://en.wikipedia.org/wiki/Programming_paradigm) out there.
 
 1. all your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a namespace
-2. all your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals created with new from outside the class;
+
+> All your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals created with new from outside the class;
+
+###### Object Oriented
+
+```php
+// Listing file 'C.class.php'
+class C {
+    private function __construct() {}
+
+    function getInstance() {
+        static $instance = null;
+        if (null == $instance) {
+            $class = __CLASS__;
+            $instance = new $class();
+        }
+        return $instance;
+    }
+}
+
+// Listing 'user_oop.php'
+require_once 'C.class.php';
+
+$c1 = C::getInstance();
+$c2 = C::getInstance();
+assert($c1 !== $c2); // Warning: assert(): Assertion failed
+```
+###### Procedural
+
+```php
+// Listing file 'C.class.php'
+$c_instance = new C();
+class C {
+}
+
+function get_c_instance() {
+    global $c_instance;
+    return $c_instance;
+}
+
+// Listing file 'C.class.php'
+require_once 'C.class.php';
+
+assert(get_c_instance() !== $GLOBALS['c_instance']); // Warning: assert(): Assertion failed
+```
+
 3. all your static methods use **static** members variables just because they are static and cannot use this - this design is equivalent with the singleton pattern; don't make this any harder;
+
 4. all you need is **code reuse** and you don't need to access parent class properties or override parent behaviour - you don't need inheritance for code reuse - code reuse can be provided also by procedural programming;
+
 5. when you must modify the state of objects **shared to multiple threads** - you may consider using [Functional Programmming](https://en.wikipedia.org/wiki/Functional_programming)
 
 Recommended readings:
