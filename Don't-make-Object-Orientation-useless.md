@@ -1,4 +1,4 @@
-First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). You don't have to agree, this is written as a guideline for the current project.
+First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). You don't have to agree, or to argue, this is written as a guideline for the current project.
 
 ##### When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
