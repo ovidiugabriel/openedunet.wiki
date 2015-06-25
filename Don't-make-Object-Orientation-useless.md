@@ -10,7 +10,7 @@ Generally it is a good idea to use an OOP design when:
 3. you have some classes that have **multiple instances**
 4. you keep the usage of each object to a **single thread** or the object is **immutable**
 
-##### When you probably should NOT to use OOP?
+##### When you probably shouldn't be used OOP?
 Of course, this is absolutely nothing wrong if your design present these traits, but make sure that is not the primary reason for choosing to go for objects.
 
 1. all your methods in a class are **static** and the class is used only to package these static methods
