@@ -9,23 +9,39 @@ Generally it is a good idea to use an OOP design when:
 
 ```php
 class Shape {
+    protected $color;
     protected $left;
     protected $top;
+    // ...
 }
 
 class Circle extends Shape {
     private $radius;
+    // ...
 }
 
 class Rectangle extends Shape {
     private $width;
     private $height;
+    // ...
 }
 ```
 
 > You have a basic default behaviour provided by base type and you need to override that behaviour and keep the same interface - of course, you need **polymorphism** here.
 
-```
+```php
+class Shape {
+    // ...
+    public function draw() {
+        throw Exception('Not implemented');
+    }
+}
+
+class Rectangle {
+    public function draw() {
+        return imagerectangle( $this->image , $this->left, $this->top, 
+            $this->left + $this->width, $this->top + $this->height, $this->color )
+    }
 ```
 
 3. you have some classes that have **multiple instances**
