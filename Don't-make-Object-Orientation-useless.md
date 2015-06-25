@@ -11,13 +11,18 @@ Generally it is a good idea to use an OOP design when:
 4. you keep the usage of each object to a **single thread** or the object is **immutable**
 
 ##### When you probably shouldn't be used OOP?
-Of course, this is absolutely nothing wrong if your design present these traits, but make sure that is not the primary reason for choosing to go for objects.
+Of course, this is absolutely nothing wrong if your design have these traits, but make sure that is not the primary reason for choosing to go for objects. 
 
-1. all your methods in a class are **static** and the class is used only to package these static methods
+> if all you have is a hammer, everything looks like a nail
+
+After all it is a large world, and there are a lot of 
+[choices](https://en.wikipedia.org/wiki/Programming_paradigm) out there.
+
+1. all your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a namespace
 2. all your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places
-3. all your static methods use **static** members variables just because they are static and cannot use this
+3. all your static methods use **static** members variables just because they are static and cannot use this - this design is equivalent with the singleton pattern; don't make this any harder;
 4. all you need is **code reuse** and you don't need to access parent class properties or override parent behaviour
-5. when you must modify the state of objects **shared to multiple threads**
+5. when you must modify the state of objects **shared to multiple threads** - you may consider using [Functional Programmming](https://en.wikipedia.org/wiki/Functional_programming)
 
 Recommended readings:
 * [Seven Virtues of a Good Object](http://www.yegor256.com/2014/11/20/seven-virtues-of-good-object.html)
