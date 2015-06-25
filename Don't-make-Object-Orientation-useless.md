@@ -5,7 +5,11 @@ In the following text, the words **type** and **data structure** are used with t
 
 Generally it is a good idea to use an OOP design when:
 
-1. you have a data structure with some properties and you need another type to use the same properties, at least some of them and add more properties to this structure - here you make use of **inheritance**
+You have a data structure with some properties and you need another type to use the same properties, at least some of them and add more properties to this structure - here you make use of **inheritance**
+
+```
+```
+
 2. you have a basic default behaviour provided by base type and you need to override that behaviour and keep the same interface - of course, you need **polymorphism** here.
 3. you have some classes that have **multiple instances**
 4. you keep the usage of each object to a **single thread** or the object is **immutable**
