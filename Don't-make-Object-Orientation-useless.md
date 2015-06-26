@@ -84,7 +84,7 @@ After all it is a large world, and there are a lot of choices out there.
 
 ***
 
-> All your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a namespace
+> All your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a file (name it a module);
 
 I am using this sometimes, but not with the hope to make my code object oriented. I can say it's exactly the other way around. PHP namespaces are broken, they are not compatible with existing legacy software, and class names prefix is widely supported instead of namespace (this includes [Haxe](http://haxe.org/), [PEAR](http://pear.php.net/) and a bunch of other tools ). So I am using this for practical, concrete reasons: to integrate well with other code which does not support namespaces.
 
