@@ -1,4 +1,4 @@
-First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, it is not a big deal.
+First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried.
 
 ##### When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
@@ -76,16 +76,45 @@ assert($c1 !== $c2); // This assertion does not fail
 From this point of view PHP is safe because its Application Server Model provides that each request is served on a single different thread from the HTTP Server thread poll.
 
 ##### When it could be solved without OOP?
-Of course, this is absolutely nothing wrong if your design have these traits, but having simply used the **class** keyword is not going to magically make your code object oriented.
+Of course, this is absolutely nothing wrong if your design have these traits. But having simply used the **class** keyword is not going to magically make your code object oriented.
 
 > if all you have is a hammer, everything looks like a nail
 
-After all it is a large world, and there are a lot of 
-[choices](https://en.wikipedia.org/wiki/Programming_paradigm) out there.
+After all it is a large world, and there are a lot of choices out there.
 
 ***
 
-> all your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a namespace
+> All your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a namespace
+
+I am using this sometimes, but not with the hope to make my code object oriented. I can say it's exactly the other way around. PHP namespaces are broken, they are not compatible with existing legacy software, and class names prefix is widely supported instead of namespace (this includes [Haxe](http://haxe.org/), [PEAR](http://pear.php.net/) and a bunch of other tools ). So I am using this for practical, concrete reasons: to integrate well with other code which does not support namespaces.
+
+###### Using namespaces
+
+The use of **namespace** keywork is not making your design object oriented.
+
+```php
+namespace your\namespace;
+
+function yourFunctionName() {
+}
+```
+
+###### Using classes
+
+The use of **class** keyword is not making your design object oriented.
+
+```php
+class your_namespace {
+    static public function yourFunctionName() {
+    }
+}
+```
+They are both equivalent with the following procedural style:
+
+```php
+function your_namespace_yourFunctionName() {
+}
+```
 
 ***
 
