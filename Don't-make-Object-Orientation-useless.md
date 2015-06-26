@@ -119,16 +119,16 @@ function your_namespace_yourFunctionName() {
 ```haxe
 package controller;
 
-class Welcome extends Controller {
-    public override function before(): Void {
+class Welcome {
+    public function before(): Void {
     }
-    static public function main() {
+    static public function main(): Int {
     }
 }
 ```
 
 ```php
-class controller_Welcome extends Kohana_Controller {
+class controller_Welcome {
     public function before() {
     }
 
