@@ -128,6 +128,7 @@ class Welcome {
 ```
 
 ```php
+// How it is the code generated
 class controller_Welcome {
     public function before() {
     }
@@ -136,9 +137,10 @@ class controller_Welcome {
     }
 }
 
+// How do I access these from other files
 import('controller.Welcome');
 
-$cntl = get_instance('controller.Welcome);
+$cntl = get_instance('controller.Welcome');
 $cntl->before();
 ```
 
