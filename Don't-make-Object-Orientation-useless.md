@@ -28,6 +28,8 @@ class Rectangle extends Shape {
 }
 ```
 
+***
+
 > You have a basic default behaviour provided by base type and you need to override that behaviour and keep the same interface - of course, you need **polymorphism** here.
 
 ```php
@@ -57,6 +59,8 @@ class Rectangle {
 }
 ```
 
+***
+
 > You have some classes that have **multiple instances**
 
 ```php
@@ -64,6 +68,8 @@ $c1 = new Circle($x1, $y1, $r1);
 $c2 = new Circle($x2, $y2, $r2);
 assert($c1 !== $c2); // This assertion does not fail
 ```
+
+***
 
 > You keep the usage of each object to a **single thread** or the object is **immutable**
 
