@@ -116,6 +116,27 @@ function your_namespace_yourFunctionName() {
 }
 ```
 
+```haxe
+package controller;
+
+class Welcome extends Controller {
+    public override function before(): Void {
+    }
+    static public function main() {
+    }
+}
+```
+
+```php
+class controller_Welcome extends Kohana_Controller {
+    public function before() {
+    }
+
+    static function main() {
+    }
+}
+```
+
 ***
 
 > All your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals created with new from outside the class;
