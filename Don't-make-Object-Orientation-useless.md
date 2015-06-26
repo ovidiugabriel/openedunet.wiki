@@ -62,7 +62,7 @@ class Rectangle {
 ```php
 $c1 = new Circle($x1, $y1, $r1);
 $c2 = new Circle($x2, $y2, $r2);
-assert($c1 !== $c2); // [Finished in 0.2s]
+assert($c1 !== $c2); // This assertion does not fail
 ```
 
 > You keep the usage of each object to a **single thread** or the object is **immutable**
