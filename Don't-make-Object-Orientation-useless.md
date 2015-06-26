@@ -135,6 +135,11 @@ class controller_Welcome {
     static function main() {
     }
 }
+
+import('controller.Welcome');
+
+$cntl = get_instance('controller.Welcome);
+$cntl->before();
 ```
 
 ***
