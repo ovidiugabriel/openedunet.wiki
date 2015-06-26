@@ -76,7 +76,7 @@ assert($c1 !== $c2); // This assertion does not fail
 From this point of view PHP is safe because its Application Server Model provides that each request is served on a single different thread from the HTTP Server thread poll.
 
 ##### When it could be solved without OOP?
-Of course, this is absolutely nothing wrong if your design have these traits, but make sure that is not the primary reason for choosing to go for objects. 
+Of course, this is absolutely nothing wrong if your design have these traits, but having simply used the **class** keyword is not going to magically make your code object oriented.
 
 > if all you have is a hammer, everything looks like a nail
 
