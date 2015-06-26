@@ -104,17 +104,29 @@ function yourFunctionName() {
 The use of **class** keyword is not making your design object oriented.
 
 ```php
+// Listing 'your_namespace.php'
 class your_namespace {
     static public function yourFunctionName() {
     }
 }
+
+// How do I access this class from other files
+require_once 'your_namespace.php';
+your_namespace::yourFunctionName();
 ```
 They are both equivalent with the following procedural style:
 
 ```php
+// Listing 'your_namespace.php'
 function your_namespace_yourFunctionName() {
 }
+
+// How do I access this class from other files
+require_once 'your_namespace.php';
+your_namespace_yourFunctionName();
 ```
+
+Now, why is this useful ...
 
 ```haxe
 package controller;
@@ -133,11 +145,11 @@ class controller_Welcome {
     public function before() {
     }
 
-    static function main() {
+    static public function main() {
     }
 }
 
-// How do I access these from other files
+// How do I access this class from other files
 import('controller.Welcome');
 
 $cntl = get_instance('controller.Welcome');
