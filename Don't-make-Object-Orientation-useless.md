@@ -101,8 +101,6 @@ function yourFunctionName() {
 // How do I access this class from other files
 require_once 'your/namespace.php';  
 
-use \your\namespace;                
-
 \your\namespace\yourFunctionName();
 
 ```
@@ -170,25 +168,14 @@ $cntl = get_instance('controller.Welcome');
 $cntl->before();  // This is so nice ...
 
 controller_Welcome::main(); // Here you still have to use the full name
-                            // more on this later
+                            // more on this later -> replace with singleton
 ```
 
 ###### More procedural style
 ```php
-// Using Barebone MVC here
-import('controller.Welcome');
-
-$cntl = get_instance('controller.Welcome'); // knows to call _new procedure here
-controller_Welcome_before($cntl);
-
-// import() and get_instance() function 
-// are provided by the Barebone MVC Framework.
-
-// This is finally equivalent with:
-
 require_once 'controller/Welcome.php';
 
-$cntl = controller_Welcome_new();   // Are you insane?
+$cntl = controller_Welcome_new();   // <- it's awful
 controller_Welcome_before($cntl);
 
 ```
