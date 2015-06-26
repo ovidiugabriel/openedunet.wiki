@@ -97,6 +97,13 @@ namespace your\namespace;
 
 function yourFunctionName() {
 }
+
+// How do I access this class from other files
+require_once 'your/namespace.php';
+use \your\namespace;
+
+\your\namespace\yourFunctionName();
+
 ```
 
 ###### Using classes
