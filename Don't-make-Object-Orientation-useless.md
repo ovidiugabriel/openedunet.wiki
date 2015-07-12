@@ -1,11 +1,17 @@
-First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried. I am an heretic when it comes to programming in general, not only to OOP.
+First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried. I am an heretic when it comes to programming in general, not only to OOP. And I quote Tony Marston sometimes, he is an heretic also.
 
-This article is intended to be used for **Barebone MVC project collaborators**. And requires good understanding of PHP, C, C++ and some software engineering experience.
+This article is intended to be used by **Barebone MVC project collaborators**. And requires good understanding of PHP, C, C++ and some software engineering experience.
+
+However, at the end of this article we came to the conclusion that OOP is most useful for polymorphism (also called [Dynamic Dispatch](https://en.wikipedia.org/wiki/Dynamic_dispatch)). It is not the subject of this article, but one of the main technical performance issue when using OOP comes also with the runtime polymorphism.
 
 ## When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
 
 Generally it is a good idea to use an OOP design when:
+* You need classification / inheritance
+* You need polymorphism
+* You have multiple instances of the same type
+* You have a single thread or immutable objects
 
 ### You need classification / inheritance
 
@@ -63,7 +69,7 @@ class Rectangle {
 }
 ```
 
-### You have multiple instances
+### You have multiple instances of the same type
 
 > You have some classes that have **multiple instances**
 
