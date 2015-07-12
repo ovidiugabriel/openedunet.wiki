@@ -1,6 +1,6 @@
-First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried.
+First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried. I am an heretic when it comes to programming in general, not only to OOP.
 
-This article requires good understanding of PHP, C, C++ and some software engineering experience.
+This article is intended to be used for **Barebone MVC project collaborators**. And requires good understanding of PHP, C, C++ and some software engineering experience.
 
 ##### When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
@@ -87,6 +87,9 @@ After all it is a large world, and there are a lot of choices out there.
 ***
 
 > All your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a file (name it a module);
+
+Tony Marston - [A minimalist approach to Object Oriented Programming with PHP](http://www.tonymarston.net/php-mysql/minimalist-approach-to-oop-with-php.html)
+>> Note that the use of static methods is not object-oriented programming for the simple reason that no classes are instantiated into objects.
 
 I am using this sometimes, but not with the hope to make my code object oriented. I can say it's exactly the other way around. PHP namespaces are broken, they are not compatible with existing legacy software, and class names prefix is widely supported instead of namespace (this includes [Haxe](http://haxe.org/), [PEAR](http://pear.php.net/) and a bunch of other tools ). So I am using this for practical, concrete reasons: to integrate well with other code which does not support namespaces.
 
