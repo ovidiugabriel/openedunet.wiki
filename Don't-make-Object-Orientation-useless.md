@@ -193,6 +193,8 @@ controller_Welcome_before($cntl);
 
 ```
 
+**Summary**: The use of namespace keyword won't make your code better. But remember to organize functions in files and files in folders. (these are kind of namespaces however) - And if you avoid namespaces you will fall into ugly prefixing. 
+
 ***
 
 > All your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals created with new from outside the class;
