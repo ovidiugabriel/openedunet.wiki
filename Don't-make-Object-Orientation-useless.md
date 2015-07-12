@@ -2,10 +2,12 @@ First I must disclaim this article contents and remind you that in the fact [Nob
 
 This article is intended to be used for **Barebone MVC project collaborators**. And requires good understanding of PHP, C, C++ and some software engineering experience.
 
-##### When it is a good idea to use OOP?
+## When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
 
 Generally it is a good idea to use an OOP design when:
+
+### You need classification / inheritance
 
 > You have a data structure with some properties and you need another type to use the same properties, at least some of them and add more properties to this structure - here you make use of **inheritance**
 
@@ -30,7 +32,7 @@ class Rectangle extends Shape {
 }
 ```
 
-***
+### You need polymorphism
 
 > You have a basic default behaviour provided by base type and you need to override that behaviour and keep the same interface - of course, you need **polymorphism** here.
 
@@ -61,7 +63,7 @@ class Rectangle {
 }
 ```
 
-***
+### You have multiple instances
 
 > You have some classes that have **multiple instances**
 
@@ -71,20 +73,20 @@ $c2 = new Circle($x2, $y2, $r2);
 assert($c1 !== $c2); // This assertion does not fail
 ```
 
-***
+### You have a single thread or immutable objects
 
 > You keep the usage of each object to a **single thread** or the object is **immutable**
 
 From this point of view PHP is safe because its Application Server Model provides that each request is served on a single different thread from the HTTP Server thread poll.
 
-##### When it could be solved without OOP?
+## When it can be solved without OOP?
 Of course, this is absolutely nothing wrong if your design have these traits. But having simply used the **class** keyword is not going to magically make your code object oriented.
 
 > if all you have is a hammer, everything looks like a nail
 
 After all it is a large world, and there are a lot of choices out there.
 
-***
+### All methods are static
 
 > All your methods in a class are **static** and the class is used only to package these static methods - this can be solved in a procedural style; pack function into a file (name it a module);
 
