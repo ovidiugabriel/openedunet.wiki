@@ -149,7 +149,7 @@ require_once 'your/namespace.php';
 your_namespace_yourFunctionName(); // <- very ugly !
 ```
 
-Now, why is this useful ...
+Now, why is this useful? Let's say we have the following Haxe code:
 
 ```haxe
 package controller;
