@@ -4,6 +4,9 @@ This article is intended to be used by **Barebone MVC project collaborators**. A
 
 However, at the end of this article we came to the conclusion that OOP is most useful for polymorphism (also called [Dynamic Dispatch](https://en.wikipedia.org/wiki/Dynamic_dispatch)). It is not the subject of this article, but one of the main technical performance issue when using OOP comes also with the runtime polymorphism.
 
+Other recommended readings:
+* [Seven Virtues of a Good Object](http://www.yegor256.com/2014/11/20/seven-virtues-of-good-object.html)
+
 ## When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
 
@@ -258,6 +261,3 @@ The fact that I simply used the **class** keyword not going to make my code obje
 ***
 
 5. when you must modify the state of objects **shared to multiple threads** - you may consider using [Functional Programmming](https://en.wikipedia.org/wiki/Functional_programming)
-
-Recommended readings:
-* [Seven Virtues of a Good Object](http://www.yegor256.com/2014/11/20/seven-virtues-of-good-object.html)
