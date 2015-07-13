@@ -6,6 +6,7 @@ However, at the end of this article we came to the conclusion that OOP is most u
 
 Other recommended readings:
 * [Seven Virtues of a Good Object](http://www.yegor256.com/2014/11/20/seven-virtues-of-good-object.html)
+* [A minimalist approach to Object Oriented Programming with PHP](http://www.tonymarston.net/php-mysql/minimalist-approach-to-oop-with-php.html)
 
 ## When it is a good idea to use OOP?
 In the following text, the words **type** and **data structure** are used with the meaning of **class**.
@@ -19,6 +20,8 @@ Generally it is a good idea to use an OOP design when:
 ### You need classification / inheritance
 
 > You have a data structure with some properties and you need another type to use the same properties, at least some of them and add more properties to this structure - here you make use of **inheritance**
+
+However, please have in mind that you can have data structures and separate functions that make processing on these data structure. These functions can be generic or specific.
 
 ```php
 class Shape {  
