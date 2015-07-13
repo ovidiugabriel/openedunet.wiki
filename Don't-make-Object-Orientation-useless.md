@@ -21,8 +21,6 @@ Generally it is a good idea to use an OOP design when:
 
 > You have a data structure with some properties and you need another type to use the same properties, at least some of them and add more properties to this structure - here you make use of **inheritance**
 
-However, please have in mind that you can have data structures and separate functions that make processing on these data structure. These functions can be generic or specific.
-
 ```php
 class Shape {  
     protected $image;
@@ -43,6 +41,8 @@ class Rectangle extends Shape {
     // ...
 }
 ```
+
+Note that you can have data structures without using OOP and write separate functions that make processing on these data structure. These functions can be generic or specific. 
 
 ### You need polymorphism
 
