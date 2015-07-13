@@ -1,6 +1,6 @@
-First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried. I am an heretic when it comes to programming in general, not only to OOP. And I quote Tony Marston sometimes, he is an heretic also.
+First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried. I am an heretic when it comes to programming in general, not only to OOP.
 
-This article is intended to be used by **Barebone MVC project collaborators**. And requires good understanding of PHP, C, C++ and some software engineering experience.
+This article is intended to be used by **Barebone MVC project collaborators**. And requires good understanding of PHP, (eventually C/C++ also) and some software engineering experience.
 
 However, at the end of this article we came to the conclusion that OOP is most useful for polymorphism (also called [Dynamic Dispatch](https://en.wikipedia.org/wiki/Dynamic_dispatch)). It is not the subject of this article, but one of the main technical performance issue when using OOP comes also with the runtime polymorphism.
 
@@ -86,7 +86,7 @@ assert($c1 !== $c2); // This assertion does not fail
 From this point of view PHP is safe because its Application Server Model provides that each request is served on a single different thread from the HTTP Server thread poll.
 
 ## When it can be solved without OOP?
-Of course, this is absolutely nothing wrong if your design have these traits. But having simply used the **class** keyword is not going to magically make your code object oriented.
+Of course, this is absolutely nothing wrong if your design have these traits - if that design solves a problem you have. But having simply used the **class** keyword is not going to magically make your code object oriented.
 
 > if all you have is a hammer, everything looks like a nail
 
@@ -193,7 +193,9 @@ controller_Welcome_before($cntl);
 
 ```
 
-**Summary**: The use of namespace keyword won't make your code better. But remember to organize functions in files and files in folders. (these are kind of namespaces however) - And if you avoid namespaces you will fall into ugly prefixing. 
+**Summary**: The use of namespace keyword won't make your code better. But remember to organize functions in files and files in folders. (you can think about this kind of organisation as namespacing); Maybe namespaces do not solve a particular problem for you, but avoiding namspaces at all costs, causes a problem for our project.
+
+That's why Barebone MVC class loader provides support for alternative namespaces, without forcing you to use native PHP namespaces.
 
 ***
 
