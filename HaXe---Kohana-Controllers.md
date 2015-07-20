@@ -1,3 +1,8 @@
+```haxe
+extern class NativeArray implements ArrayAccess<Dynamic>
+extern class NativeString implements ArrayAccess<String>
+```
+
 To write a Kohana style controller in HaXe:
 
 ```haxe
