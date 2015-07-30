@@ -1,6 +1,7 @@
 The goal of this page: To associate PHP functions to main datetime conversions in MicrosoftSQL.
 
 Examples at: http://linesofcode.net/snippets/45
+http://www.w3schools.com/sql/func_convert.asp
 
 |   | Example | Format | Function |
 |---|---------|--------|----------|
