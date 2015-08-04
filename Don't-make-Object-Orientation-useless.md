@@ -57,7 +57,7 @@ class Shape {
     }
 }
 
-class Circle {
+class Circle extends Shape {
     // ...
     public function draw() {
         return imageellipse( $this->image , $this->left, $this->top, 
@@ -65,7 +65,7 @@ class Circle {
     }
 }
 
-class Rectangle {
+class Rectangle extends Shape {
     // ...
     public function draw() {
         return imagerectangle( $this->image , $this->left, $this->top, 
@@ -74,6 +74,21 @@ class Rectangle {
     }
 }
 ```
+
+Of course this can be done in a procedural way:
+```
+function draw_shape(Shape $shape) {
+    switch (get_class($shape)) {
+        case 'Circle': return draw_circle($shape);
+        case 'Rectangle': return draw_rectangle($shape);
+    }
+    throw new Exception();
+}
+```
+
+In short term, we achieve the same result. But in the long term the approach is not the same because of the following reasons:
+* Scalability problem: each time when you create another class that derives from Shape, you must update the switch with another case
+
 
 ### You have multiple instances of the same type
 
