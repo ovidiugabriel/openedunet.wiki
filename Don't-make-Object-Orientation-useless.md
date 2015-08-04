@@ -90,9 +90,9 @@ function Shape_draw(Shape $shape) {
 }
 ```
 
-In short term, we achieve the same result. But in the long term the approach is not the same because of the following reason:
-**Scalability problem**: each time when you create another class that derives from Shape, you must update the switch with another case
-
+In short term, we achieve the same result. But in the long term the approach is not the same because of the following scalability issues:
+* each time when you create another class that derives from Shape, you must update the switch with another case
+* since the dispatch table (this switch) is in a single place, all people who work on Shape's children must modify this file concurrently.
 
 
 ### You have multiple instances of the same type
