@@ -84,9 +84,9 @@ function Shape_draw(Shape $shape) {
     switch (get_class($shape)) {
         case 'Circle': return Circle_draw($shape);
         case 'Rectangle': return Rectangle_draw($shape);
-        default: return Shape_draw($shape);
+        default: // do nothing 
     }
-    throw new Exception();
+    return Shape_draw($shape);
 }
 ```
 
