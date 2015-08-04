@@ -76,7 +76,7 @@ class Rectangle extends Shape {
 ```
 
 Of course this can be done in a procedural way:
-```
+```php
 function draw_shape(Shape $shape) {
     switch (get_class($shape)) {
         case 'Circle': return draw_circle($shape);
