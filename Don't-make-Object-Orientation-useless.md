@@ -1,6 +1,6 @@
-First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree, don't be worried. I am an heretic when it comes to programming in general, not only to OOP.
+First I must disclaim this article contents and remind you that in the fact [Nobody Agrees On What OOP Is](http://c2.com/cgi/wiki?NobodyAgreesOnWhatOoIs). So if you don't agree with this discussion, don't be worried. I am an heretic when it comes to programming in general, not only to OOP.
 
-This article is intended to be used by **Barebone MVC project collaborators**. And requires good understanding of PHP, (eventually C/C++ also) and some software engineering experience.
+This article requires good understanding of PHP, and some software engineering experience.
 
 However, at the end of this article we came to the conclusion that OOP is most useful for polymorphism (also called [Dynamic Dispatch](https://en.wikipedia.org/wiki/Dynamic_dispatch)). It is not the subject of this article, but one of the main technical performance issue when using OOP comes also with the runtime polymorphism.
 
