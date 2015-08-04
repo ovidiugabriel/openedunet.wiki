@@ -148,7 +148,7 @@ require_once 'your/namespace.php';
 The use of **class** keyword is not making your design object oriented.
 
 ```php
-// Listing 'your_namespace.php'
+// Listing 'your/namespace.php'
 class your_namespace {
     static public function yourFunctionName() {
     }
