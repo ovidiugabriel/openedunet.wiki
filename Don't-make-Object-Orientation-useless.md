@@ -77,17 +77,18 @@ class Rectangle extends Shape {
 
 Of course this can be done in a procedural way:
 ```php
-function draw_shape(Shape $shape) {
+function Shape_draw(Shape $shape) {
     switch (get_class($shape)) {
-        case 'Circle': return draw_circle($shape);
-        case 'Rectangle': return draw_rectangle($shape);
+        case 'Circle': return Circle_draw($shape);
+        case 'Rectangle': return Rectangle_draw($shape);
     }
     throw new Exception();
 }
 ```
 
 In short term, we achieve the same result. But in the long term the approach is not the same because of the following reasons:
-* Scalability problem: each time when you create another class that derives from Shape, you must update the switch with another case
+* **Scalability problem**: each time when you create another class that derives from Shape, you must update the switch with another case
+* **Type safety problem**: using this approach it is not possible to check the type of the shape instance until runtime calls get_class() function.
 
 
 ### You have multiple instances of the same type
