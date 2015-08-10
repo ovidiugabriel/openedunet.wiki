@@ -72,7 +72,7 @@ Config::set(name:String, value:Dynamic, ?type:KeyType):Void [static]
 If the second parameter is an instance of KeyType, the old version is called. 
 Otherwise, if the third parameter is an instance of KeyType, the new version is called.
 
-{{{
+```php
 class KeyType {
     private $type;
     public function __construct($type) {
@@ -82,7 +82,7 @@ class KeyType {
         return $type;
     }
 }
-}}}
+```
 
 Converts the **value** to the specified **type** and stores it into the database (using the representation format specified by **type**).
 
