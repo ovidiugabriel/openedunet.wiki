@@ -29,7 +29,9 @@ Config(schema:String)
 === Reading Values ===
 
 ```haxe
-public function get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
+public function get(name:String, 
+    ?noThrow:Bool, 
+    ?defaultValue:Dynamic):Dynamic
 
 // variant Config::get(string name[, boolean noThrow = false]) [static, throws]
 // variant Config::get(string name, true) [static, nothrow]
