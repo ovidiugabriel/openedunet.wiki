@@ -29,7 +29,7 @@ Config(schema:String)
 === Reading Values ===
 
 ```haxe
-get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
+Config::get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
 
 // Config::get(string name[, boolean noThrow = false]) [static, throws]
 // Config::get(string name, true) [static, nothrow]
@@ -59,16 +59,15 @@ New keys are automatically created when you are trying to set the value for a ke
 http://ro1.php.net/manual/en/class.serializable.php
 
 Old version:
-{{{
-void Config::set(string name, KeyType type, variant value = null)
-}}}
+```haxe
+static Config::set(name:String, type:KeyType, ?value:Dynamic):Void
+```
 
 New version:
 
-{{{
-void Config::set(string name, variant value, KeyType type) [static]
-void Config::set(string name, variant value) [static]
-}}}
+```haxe
+static Config::set(name:String, value:Dynamic, ?type:KeyType):Void
+```
 
 If the second parameter is an instance of KeyType, the old version is called. 
 Otherwise, if the third parameter is an instance of KeyType, the new version is called.
