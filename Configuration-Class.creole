@@ -28,11 +28,13 @@ Config(schema:String)
 
 === Reading Values ===
 
-{{{
-variant Config::get(string name[, boolean noThrow = false]) [static, throws]
-variant Config::get(string name, true) [static, nothrow]
-variant Config::get(string name, true, variant defaultValue) [static, nothrow]
-}}}
+```haxe
+public function get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
+
+// variant Config::get(string name[, boolean noThrow = false]) [static, throws]
+// variant Config::get(string name, true) [static, nothrow]
+// variant Config::get(string name, true, variant defaultValue) [static, nothrow]
+```
 
 | {{{name}}} | the name of the key you need to read |
 | {{{noThrow}}} | **[optional]** default is **false**; if set on **true**, the **defaultValue** is returned and exception is not thrown when the key is not found |
