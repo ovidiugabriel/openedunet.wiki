@@ -129,9 +129,9 @@ Config::export(schema:String, sections:Array<String>):String [static]
 
 === Restore Default Key Values  ===
 
-{{{
-void Config::restoreDefault(string name) [static]
-}}}
+```haxe
+Config::restoreDefault(name:String):Void [static]
+```
 
 == Caching ==
 
