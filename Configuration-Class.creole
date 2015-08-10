@@ -112,7 +112,7 @@ Config::setBoolean(name:String, value:Bool):Void [static]
 Config::setInteger(name:String, value:Int):Void [static]
 Config::setString(name:String, value:String):Void [static]
 Config::setFloat(name:String, value:Float):Void [static]
-Config::setObject(name:String, value:php.StdClass):Void [static]
+Config::setObject(name:String, value:Object):Void [static]
 ```
 
 === Multiple Writes at Once ===
