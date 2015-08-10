@@ -22,7 +22,7 @@ A key record is characterized by the following properties:
 | Type | the **type** of the stored value; you can pas one of the **Config::TYPE_<type>** constants. |
 | Default | the value to be restored by **Config::restoreDefault()**  |
 
-{{{
+{{{haxe
 Config(string schema)
 }}}
 
