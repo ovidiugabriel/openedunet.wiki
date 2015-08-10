@@ -60,13 +60,13 @@ http://ro1.php.net/manual/en/class.serializable.php
 
 Old version:
 ```haxe
-static Config::set(name:String, type:KeyType, ?value:Dynamic):Void
+Config::set(name:String, type:KeyType, ?value:Dynamic):Void [static]
 ```
 
 New version:
 
 ```haxe
-static Config::set(name:String, value:Dynamic, ?type:KeyType):Void
+Config::set(name:String, value:Dynamic, ?type:KeyType):Void [static]
 ```
 
 If the second parameter is an instance of KeyType, the old version is called. 
