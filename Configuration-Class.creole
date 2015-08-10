@@ -30,6 +30,7 @@ Config(schema:String)
 
 ```haxe
 Config::get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
+[static]
 
 // Config::get(string name[, boolean noThrow = false]) [static, throws]
 // Config::get(string name, true) [static, nothrow]
@@ -106,13 +107,13 @@ Config::TYPE_OBJECT_JSON = 'json'
 
 The following methods are preferred especially when interfacing with a strong-typed language.
 
-{{{
-void Config::setBoolean(string name, boolean value) [static]
-void Config::setInteger(string name, integer value) [static]
-void Config::setString(string name, string value) [static]
-void Config::setFloat(string name, float value) [static]
-void Config::setObject(string name, object value) [static]
-}}}
+```haxe
+Config::setBoolean(name:String, value:Bool):Void [static]
+Config::setInteger(name:String, value:Int):Void [static]
+Config::setString(name:String, value:String):Void [static]
+Config::setFloat(name:String, value:Float):Void [static]
+Config::setObject(name:String, value:php.StdClass):Void [static]
+```
 
 === Multiple Writes at Once ===
 
