@@ -29,13 +29,11 @@ Config(schema:String)
 === Reading Values ===
 
 ```haxe
-public function get(name:String, 
-    ?noThrow:Bool, 
-    ?defaultValue:Dynamic):Dynamic
+get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
 
-// variant Config::get(string name[, boolean noThrow = false]) [static, throws]
-// variant Config::get(string name, true) [static, nothrow]
-// variant Config::get(string name, true, variant defaultValue) [static, nothrow]
+// Config::get(string name[, boolean noThrow = false]) [static, throws]
+// Config::get(string name, true) [static, nothrow]
+// Config::get(string name, true, variant defaultValue) [static, nothrow]
 ```
 
 | {{{name}}} | the name of the key you need to read |
