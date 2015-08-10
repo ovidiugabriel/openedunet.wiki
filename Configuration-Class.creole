@@ -123,9 +123,9 @@ Set mupliple keys at once ... TODO: single insert.
 
 To generate an input for the well known **parse_ini_string()** function, or for **Smarty::configLoad()**.
 
-{{{
+```haxe
 Config::export(schema:String, sections:Array<String>):String [static]
-}}}
+```
 
 === Restore Default Key Values  ===
 
