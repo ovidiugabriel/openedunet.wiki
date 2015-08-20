@@ -16,7 +16,7 @@ ns_import('test.anamespace.Klass');
 // Now the class is imported and we can use it based on its full namespace
 $k = new \test\anamespace\Klass();
 ```
-**W**: You cannot use the **use** keyword when using **ns_import()**.
+**(W)**: You cannot use the **use** keyword when using **ns_import()**.
 
 In all versions (also before php 5.3):
 
@@ -30,4 +30,4 @@ $k = new Klass();
 
 However **import()** is recommended to be used instead of **ns_import()**. That is because Barebone MVC offers everything you need to use non-native namespaces. 
 
-**W**: Using **ns_import/2** may cause a name collision.
+**(W)**: Using **ns_import/2** may cause a name collision.
