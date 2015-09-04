@@ -1,6 +1,6 @@
 ###### ns_import ( )
 
-```
+```erlang
 ns_import/1(string name)
 ns_import/2(string name, callable fn)
 ```
