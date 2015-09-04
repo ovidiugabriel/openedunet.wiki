@@ -28,6 +28,6 @@ ns_import('test.anamespace.Klass', 'from_test_anamespace_import_Klass');
 $k = new Klass();
 ```
 
-However **import()** is recommended to be used instead of **ns_import()**. That is because Barebone MVC offers everything you need to use non-native namespaces. 
+However **import()** is recommended to be used instead of **ns_import()**. That is because Barebone MVC offers _everything you need to use non-native namespaces_. 
 
 **(W)**: Using **ns_import/2** may cause a name collision.
