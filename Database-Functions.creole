@@ -40,10 +40,9 @@ db_row(query:String, ?database:Database):Null<StringMap>
 
 Creates an object of given **type** from the output result of the given **query** executed on a **database** connection. 
 
-{{{
-nullable object db_row_object(string type, string query)
-nullable object db_row_object(string type, string query, Database database)
-}}}
+```haxe
+db_row_object(type:String, query:String, ?database:Database):Null<Object>
+```
 
 | {{{type}}} | the name of the **type** used to create the returned object |
 | {{{query}}} | the **query** to be send to the database |
