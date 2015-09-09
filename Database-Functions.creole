@@ -10,9 +10,9 @@ Important Notes:
 
 Loads the database connection using the configuration with given name.
 
-{{{
+```haxe
 load_database(configName:String):Database
-}}}
+```
 
 | {{{config_name}}} | the name of the configuration |
 
