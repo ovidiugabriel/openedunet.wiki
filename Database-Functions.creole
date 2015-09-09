@@ -41,7 +41,7 @@ db_row(query:String, ?database:Database):Null<StringMap>
 Creates an object of given **type** from the output result of the given **query** executed on a **database** connection. 
 
 ```haxe
-db_row_object(type:String, query:String, ?database:Database):Null<Object>
+db_row_object(type:String, query:String, ?database:Database):Null<Dynamic>
 ```
 
 | {{{type}}} | the name of the **type** used to create the returned object |
