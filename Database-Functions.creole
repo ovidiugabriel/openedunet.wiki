@@ -29,7 +29,7 @@ $db = Database::instance();
 Extract a record row from the given **query** output result executed on a **database** connection.
 
 ```haxe
-db_row(query:String, ?database:Database):Null<dict>
+db_row(query:String, ?database:Database):Null<StringMap>
 ```
 
 | {{{query}}} | The **query** to be executed on the server |
