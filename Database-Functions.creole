@@ -51,10 +51,9 @@ db_row_object(type:String, query:String, ?database:Database):Null<Object>
 
 === db_row_num ( ) ===
 
-{{{
-nullable list db_row_num(list fields, string query)
-nullable list db_row_num(list fields, string query, Databse database)
-}}}
+```haxe
+db_row_num(fields:list, query:String, database:Database):Null<list>
+```
 
 | {{{fields}}} | ... |
 | {{{query}}} | ... |
