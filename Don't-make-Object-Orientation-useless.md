@@ -187,6 +187,7 @@ class Welcome {
     public function before(): Void {
     }
     static public function main(): Int {
+        return 0;
     }
 }
 ```
