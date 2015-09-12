@@ -221,10 +221,11 @@ $cntl->main(); // while Haxe (better imho) prevents you from doing this
 
 ###### More procedural style
 ```php
-require_once 'controller/Welcome.php';
+require_once 'controller/Welcome.php'; // still acceptable
 
 $cntl = controller_Welcome_new();   // <- it's awful
 controller_Welcome_before($cntl);
+// that's a reason to switch to alternative namespaces
 
 ```
 
