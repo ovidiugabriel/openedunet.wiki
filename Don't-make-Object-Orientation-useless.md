@@ -270,9 +270,10 @@ class C {
 
 function get_c_instance() {
     static $c_instance; // This is a local reference to a global state
-                        // If I will use the global keyword instead of static, 
-                        // the difference will be that the instance is available outside this function
-                        // so in terms of visibility but not in terms of shared storage
+    // If I will use the global keyword instead of static, 
+    // the difference will be that the instance is available outside this function
+    // so in terms of visibility but not in terms of shared storage
+
     if (null == $c_instance) {
         $c_instance = new C();
     }
