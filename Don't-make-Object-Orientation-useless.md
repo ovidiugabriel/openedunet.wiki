@@ -44,7 +44,7 @@ class Rectangle extends Shape {
 
 Note that you can have data structures without using OOP and write separate functions that make processing on these data structure. These functions can be generic or specific. 
 
-That is because data structures are not necessary class instances. They can be also associative arrays, etc.
+That is because data structures are not necessary class instances. They can be also associative arrays, etc. This is usually called [Object Based Programming](https://en.wikipedia.org/wiki/Object-based_language)
 
 ### You need polymorphism
 
