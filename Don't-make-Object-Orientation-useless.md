@@ -215,6 +215,8 @@ $cntl->before();  // This is so nice ...
 
 controller_Welcome::main(); // Here you still have to use the full name
                             // more on this later -> replace with singleton
+// But php allows you to invoke a static function on an object
+$cntl->main(); // while Haxe (better imho) prevents you from doing this
 ```
 
 ###### More procedural style
