@@ -268,8 +268,8 @@ function get_c_instance() {
 // Listing file 'C.class.php'
 require_once 'C.class.php';
 
-assert(get_c_instance() !== $GLOBALS['c_instance']); 
-// Warning: assert(): Assertion failed
+assert(get_c_instance() !== get_c_instance()); 
+// Warning: assert(): Assertion failed (proven point)
 ```
 
 The fact that I simply used the **class** keyword not going to make my code object oriented. Data structures existed prior to object orientation.
