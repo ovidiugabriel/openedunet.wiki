@@ -244,7 +244,7 @@ That's why Barebone MVC class loader provides support for alternative namespaces
 class C {
     private function __construct() {}
 
-    function getInstance() {
+    public function getInstance() {
         static $instance = null; // This is a local reference to a global state
         if (null == $instance) {
             $class = __CLASS__;
@@ -254,7 +254,7 @@ class C {
     }
 }
 
-// Listing 'user_oop.php'
+// Listing of file where the class is used
 require_once 'C.class.php';
 
 $c1 = C::getInstance();
@@ -274,7 +274,7 @@ function get_c_instance() {
     return $c_instance;
 }
 
-// Listing file 'C.class.php'
+// Listing of file where the class is used
 require_once 'C.class.php';
 
 $c1 = get_c_instance();
