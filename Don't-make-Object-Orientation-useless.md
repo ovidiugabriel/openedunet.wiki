@@ -233,7 +233,7 @@ controller_Welcome_before($cntl);
 
 That's why Barebone MVC class loader provides support for alternative namespaces, without forcing you to use native PHP namespaces.
 
-***
+### All classes are singletons
 
 > All your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals created with new from outside the class;
 
