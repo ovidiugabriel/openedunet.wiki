@@ -291,7 +291,7 @@ assert($c1 !== $c2);
 // (proven point)
 ```
 
-The fact that I simply used the **class** keyword not going to make my code object oriented. Data structures existed prior to object orientation.
+The fact that I simply used the **class** keyword not going to make my code object oriented. Data structures existed prior to object orientation and local statics and globals were not introduced by OOP. So, keep in mind that we use the advantages of visibility attributes: _private_, _protected_, etc.
 
 ***
 
