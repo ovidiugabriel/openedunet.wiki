@@ -200,6 +200,7 @@ class controller_Welcome {
     }
 
     static public function main() {
+        return 0;
     }
 }
 ```
