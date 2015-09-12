@@ -235,7 +235,7 @@ That's why Barebone MVC class loader provides support for alternative namespaces
 
 ### All classes are singletons
 
-> All your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals created with new from outside the class;
+> All your classes are **singletons**, or simply said you have a single instance of each class accessed from multiple places - this is not far from accessing globals created with new from outside the class (except access levels, speaking in terms of threads and memory storage);
 
 ###### Object Oriented
 
