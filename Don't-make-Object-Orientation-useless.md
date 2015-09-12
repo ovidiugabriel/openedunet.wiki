@@ -86,7 +86,7 @@ function Shape_draw(Shape $shape) {
         case 'Rectangle': return Rectangle_draw($shape);
         default: // do nothing 
     }
-    return Shape_draw($shape);
+    throw Exception('Not implemented');
 }
 ```
 
