@@ -263,6 +263,8 @@ assert($c1 !== $c2); // Warning: assert(): Assertion failed
 ```
 ###### Procedural
 
+Ok, I am not advocating this style. Especially I don't recommend abusing globals, but it is just an illustration of the idea.
+
 ```php
 // Listing file 'C.class.php'
 class C {
