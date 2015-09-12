@@ -128,6 +128,8 @@ This can be solved in a procedural style: just pack function into a file (name i
 
 I am using this sometimes, but not with the hope to make my code object oriented. I can say it's exactly the other way around. PHP namespaces are broken, they are not compatible with existing legacy software, and class names prefix is widely supported instead of namespace (this includes [Haxe](http://haxe.org/), [PEAR](http://pear.php.net/) and a bunch of other tools ). So I am using this for practical, concrete reasons: to integrate well with other code which does not support namespaces.
 
+Eventually you will note that alternative namespaces is one of [Barebone MVC Features](Barebone-MVC-Features).
+
 ###### Using namespaces
 
 The use of **namespace** keywork is not making your design object oriented.
