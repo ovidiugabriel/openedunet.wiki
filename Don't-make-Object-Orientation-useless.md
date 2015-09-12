@@ -116,7 +116,9 @@ Of course, this is absolutely nothing wrong if your design have these traits - i
 
 > if all you have is a hammer, everything looks like a nail
 
-After all it is a large world, and there are a lot of choices out there.
+After all it is a large world, and there are a lot of choices out there. See:
+* [Functional Programming](http://www.smashingmagazine.com/2014/07/dont-be-scared-of-functional-programming/)
+* [Procedural Programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
 ### All methods are static
 
