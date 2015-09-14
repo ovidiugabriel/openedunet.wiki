@@ -132,6 +132,8 @@ list<string> db_column(string query, string field)
 list<string> db_column(string query, string field, Database database)
 }}}
 
+TODO: Add type parameter. (Or conversion callback).
+
 | {{{query}}} | ... |
 | {{{field}}} | ... |
 | {{{database}}} | ... |
