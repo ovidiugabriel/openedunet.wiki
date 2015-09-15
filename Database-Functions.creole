@@ -62,10 +62,9 @@ db_row_num(fields:list, query:String, database:Database):Null<list>
 
 === db_result ( ) ===
 
-{{{
-list db_result(string query)
-list db_result(string query, Database database)
-}}}
+```haxe
+db_result(query:String, ?database:Database):Null<list>
+```
 
 | {{{query}}} | The **query** to be executed on the server |
 | {{{database}}} | **[optional]** Database connection. If not specified, the default connection is used. |
