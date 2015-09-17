@@ -7,4 +7,8 @@
 
 Some developers think that a front controller consists in code which duplicates what the web server already does. This is not the case. They make a confusion between a **router** and a **dispatcher**, and they do not fully understand the concept of an **entry point**.
 
-Let me explain. DRY (Do not repeat yourself) principle states that: “Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.” [Wikipedia](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself). As a visibile consequence:  When the DRY principle is applied successfully, a modification of any single element of a system does not require a change in other logically unrelated elements.
+Let me explain. DRY (Do not repeat yourself) principle states that: “Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.” [- Wikipedia](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself). 
+
+As a visibile consequence:  When the DRY principle is applied successfully, a modification of any single element of a system does not require a change in other logically unrelated elements.
+
+> Each of my page controllers starts with the command initSession(), so the same copy of the standard initialisation code is always executed before the page controller does the rest of its stuff. 
