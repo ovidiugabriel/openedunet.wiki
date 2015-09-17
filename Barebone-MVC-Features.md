@@ -10,3 +10,5 @@ Some developers think that a front controller consists in code which duplicates 
 (1) runtime method invocation is provided by [call_user_func()](https://secure.php.net/manual/en/function.call-user-func.php) and this functionality cannot be provided by the webserver itself. 
 
 (2) the router functionality is not mandatory and it can be replaced with **mod_rewrite**. In fact this is how **Barebone MVC** started, with **RewriteRules** in **.htaccess** instead of having a router.
+
+(3) having a single entry point provides better security and maintenance, this comes from practical experience in building large systems. The practical result is confirmed by static code analysis:  quantitative measurements on the control flow graph;
