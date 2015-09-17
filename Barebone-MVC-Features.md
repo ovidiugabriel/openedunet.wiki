@@ -11,4 +11,7 @@ Let me explain. DRY (Do not repeat yourself) principle states that: “Every pie
 
 As a visibile consequence:  When the DRY principle is applied successfully, a modification of any single element of a system does not require a change in other logically unrelated elements.
 
+One can have this argument:
 > Each of my page controllers starts with the command initSession(), so the same copy of the standard initialisation code is always executed before the page controller does the rest of its stuff. 
+
+But this is not a valid argument because _if you need to modify the standard initialisation code sequence you will have to modify this code in all places where it occurs_. That mainly violates some basic principles of programming like: put repeatable statements into functions and use function.
