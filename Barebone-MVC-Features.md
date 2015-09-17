@@ -5,7 +5,7 @@
 
 #### Front Controller 
 
-Some developers think that a front controller consists in code which duplicates what the web server already does. This is not the case. It is just a matter of choice.
+Some developers think that a front controller consists in code which duplicates what the web server already does. This is not the case. I can rather say it is just a matter of choice.
 
 (1) php runtime method invocation is provided by [call_user_func()](https://secure.php.net/manual/en/function.call-user-func.php) and this functionality cannot be provided by the webserver itself. 
 
