@@ -19,7 +19,22 @@ But this is not a valid argument because _if you need to modify the standard ini
 Of course, it is just another option to implement this vice-versa. But it is not fine to argue that front controller pattern does not fit DRY principle.
 
 ```php
-<?php
 // This is a common header file
+// name it header.php
 initSession();
+```
+
+```php
+// page1.php
+// This is how front controller opponents propose to do it
+require 'header.php';
+// page 1 code
+```
+
+
+```php
+// page2.php
+// This is how front controller opponents propose to do it
+require 'header.php';
+// page 2 code
 ```
