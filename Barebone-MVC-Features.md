@@ -16,4 +16,10 @@ One can have this argument:
 
 But this is not a valid argument because _if you need to modify the standard initialisation code sequence you will have to modify this code in all places where it occurs_. That mainly violates some basic principles of programming like: put repeatable statements into functions and use that function further.
 
-Of course, it is just another option to implement this vice-versa. But it is just stupid to argue that front controller pattern does not fit DRY principle.
+Of course, it is just another option to implement this vice-versa. But it is not fine to argue that front controller pattern does not fit DRY principle.
+
+```php
+<?php
+// This is a common header file
+initSession();
+```
