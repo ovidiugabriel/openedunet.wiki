@@ -1,13 +1,13 @@
 ```
- ├───application                                 ; main applications folder
- │   └───CdCollection                            ; application called "CdCollection"
- │       ├───models                              ;
- │       │   └───CdCollection                    ;
+ ├───application                             ; main applications folder
+ │   └───CdCollection                        ; application called "CdCollection"
+ │       ├───models                          ;
+ │       │   └───CdCollection                ;
  │       ├───modules
  │       │   └───CdCollection
  │       └───templates
  │           └───CdCollection
- ├───bbmvc                                       ; this shall be a private folder
+ ├───bbmvc                                   ; this shall be a private folder
  │   ├───config
  │   ├───includes
  │   │   ├───classes
