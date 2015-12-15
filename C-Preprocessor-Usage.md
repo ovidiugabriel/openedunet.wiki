@@ -56,3 +56,29 @@ and it will be used instead of
 
 ###### Triple hash `###` comments are ignored by the GCC preprocessor
 And in this case there is no need for any workarounds.
+
+## C preprocessor for CSS
+
+```css
+
+#define TRANSITION(a, b, c) \
+    -webkit-transition: a b c; \
+    -moz-transition: a b c; \
+    -o-transition: a b c; \
+    transition: a b c
+
+.left-column, .expand-left {
+    TRANSITION( all, 0.5s, ease );
+}
+```
+
+And the output will be:
+
+```css
+.left-column, .expand-left {
+    -webkit-transition: all 0.5s ease; 
+    -moz-transition: all 0.5s ease; 
+    -o-transition: all 0.5s ease; 
+    transition: all 0.5s ease;
+}
+```
