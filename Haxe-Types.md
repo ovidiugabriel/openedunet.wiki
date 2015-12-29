@@ -1,5 +1,5 @@
 ![One does not simply code php](http://4.bp.blogspot.com/-m-sqq6t8ZTM/VivcucTWufI/AAAAAAAANLk/WZKyplOjs7w/s320/boromir.jpg)
 
-* _hx_lambda
-* _hx_anonymous
-* _hx_array
+* `_hx_lambda` - is a class of whose instances represents Haxe **lambda functions**
+* `_hx_anonymous` - is a class that extends `stdClass` and it is used to represent Haxe **anonymous structures**
+* `_hx_array` - is a class that implements ArrayAccess and IteratorAggregate, and it is used to represent a Haxe **array**
