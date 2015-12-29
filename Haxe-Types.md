@@ -1,4 +1,8 @@
+# Haxe, one language to rule them all
+
 ![One does not simply code php](http://4.bp.blogspot.com/-m-sqq6t8ZTM/VivcucTWufI/AAAAAAAANLk/WZKyplOjs7w/s320/boromir.jpg)
+
+## Haxe types in PHP
 
 * `_hx_lambda` - is a class of whose instances represents Haxe **lambda functions**
 * `_hx_anonymous` - is a class that extends `stdClass` and it is used to represent Haxe **anonymous structures**
