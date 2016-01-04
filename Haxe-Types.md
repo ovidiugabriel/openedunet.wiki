@@ -6,7 +6,7 @@
 
 * `_hx_lambda` - is a class of whose instances represents Haxe **lambda functions**
 * `_hx_anonymous` - is a class that extends `stdClass` and it is used to represent Haxe **anonymous structures**
-* `_hx_array` - is a class that implements ArrayAccess and IteratorAggregate, and it is used to represent a Haxe **array**
+* `_hx_array` - is a class that implements `ArrayAccess` and `IteratorAggregate`, and it is used to represent a Haxe **array**
 
 ## Inlining constants
 
@@ -14,5 +14,13 @@
 class Test {
     @:extern
     inline static var CONTANT_NAME = value;
+}
+```
+
+## Exposing JavaScript symbols
+
+```haxe
+@:expose('barebone')
+class Js {
 }
 ```
