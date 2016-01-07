@@ -1,14 +1,19 @@
 ###### Database::getInstance( )
 
 ```php
-static public function getInstance( array $config = null, $config_name = 'default' );
+Database getInstance( [array config[, string config_name]] ) [static] 
 ```
 
-This is equivalent with calling `Database::factory()` with `$driver = 'mysqli'`
+This is equivalent with calling `Database::factory()` with `driver = "mysqli"`
 
 ###### Database::factory( )
 
 ```php
-static public function factory( $driver, array $config = array(), 
-    $config_name = 'default' );
+Database factory( string driver[, array config[, string config_name]] ) [static]
 ```
+
+**config** contains the following:
+* **hostname** -
+* **database** -
+* **username** -
+* **password** -
