@@ -24,3 +24,20 @@ class Test {
 class Js {
 }
 ```
+
+### Dumping enum value
+```haxe
+enum Color {
+    Red;
+    Green;
+    Blue;
+}
+
+class EnumTest {
+    public static function main():Void {
+        var c:Color = Red;
+        trace(Type.enumConstructor(c));
+    }
+}
+
+```
