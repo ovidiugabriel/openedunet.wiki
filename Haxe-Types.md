@@ -25,7 +25,7 @@ class Js {
 }
 ```
 
-### Dumping enum value
+## Dumping enum value
 ```haxe
 enum Color {
     Red;
