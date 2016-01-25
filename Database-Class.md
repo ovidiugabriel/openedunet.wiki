@@ -1,7 +1,7 @@
 ###### Database::getInstance( )
 
 ```php
-Database getInstance( [array config[, string config_name]] ) [static] 
+Database getInstance( [string config_name [, array config]] ) [static] 
 ```
 
 This is equivalent with calling `Database::factory()` with `driver = "mysqli"`
@@ -9,7 +9,7 @@ This is equivalent with calling `Database::factory()` with `driver = "mysqli"`
 ###### Database::factory( )
 
 ```php
-Database factory( string driver[, array config[, string config_name]] ) [static]
+Database factory( string driver [, string config_name [, array config]] ) [static]
 ```
 
 **config** contains the following:
