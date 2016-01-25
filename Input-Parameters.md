@@ -11,7 +11,7 @@ For example, `php.Web.getParams()` works only on the PHP web target. Not only th
 | `list`          | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | `getArguments()` |
 | `dict`          | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | `getParameters()`   |
 
-```
+```php
 ArrayObject Console::getParameters();
 SplFixedArray Console::getArguments();
 ```
@@ -22,29 +22,29 @@ Basically we have two different functions, based on the return type.
 
 ###### Console Constructor
 
-```
+```php
 Console::Console([string shortopts[, array longopts]]) /* Constructor */
 ```
 
 ###### Console::getParameters()
 
-```
+```php
 ArrayObject Console::getParameters()
 ```
 
 ###### Console::getArguments()
 
-```
+```php
 SplFixedArray Console::getArguments()
 ```
 
 ###### Console::argsToAssoc()
-```
+```php
 ArrayObject Console::argsToAssoc(SplFixedArray args) [static]
 ```
 
 ###### Console::run()
-```
+```php
 int Console::run([callable $main = 'main'[, string argv0]])
 ```
 ##### Capabilities
