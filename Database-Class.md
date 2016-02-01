@@ -9,14 +9,14 @@ This is equivalent with calling `Database::factory()` with `driver = "mysqli"`
 ###### Database::factory( )
 
 ```php
-Database factory( string driver [, string config_name [, array config]] ) [static]
+Database factory( string driver [, string instance_name [, array config]] ) [static]
 ```
 
 **driver** is one of the following:
 * **mysqli** - native MySQLi support 
 * **mssql_odbc** - Transact SQL support over ODBC
 
-**config_name** - the name of this configuration that is used; default name is `default`, but you can use another name even if **config** is not specified.
+**instance_name** - the name of this configuration that is used; default name is `default`, but you can use another name even if **config** is not specified. In this case another instance will be created using the default configuration.
 
 **config** contains the following:
 * **hostname** -
