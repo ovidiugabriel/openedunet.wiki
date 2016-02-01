@@ -16,8 +16,12 @@ Database factory( string driver [, string config_name [, array config]] ) [stati
 * **mysqli** - native MySQLi support 
 * **mssql_odbc** - Transact SQL support over ODBC
 
+**config_name** - the name of this configuration that is used
+
 **config** contains the following:
 * **hostname** -
 * **database** -
 * **username** -
 * **password** -
+
+If **config** is not specified, then default global configuration is used.
