@@ -16,7 +16,7 @@ Database factory( string driver [, string instance_name [, array config]] ) [sta
 * **mysqli** - native MySQLi support 
 * **mssql_odbc** - Transact SQL support over ODBC
 
-**instance_name** - the name of this configuration that is used; default name is `default`, but you can use another name even if **config** is not specified. In this case another instance will be created using the default configuration.
+**instance_name** - the name of this instance that is created and used; default name is `default`, but you can use another name even if **config** is not specified. In this case another instance will be created using the default configuration.
 
 **config** contains the following:
 * **hostname** -
