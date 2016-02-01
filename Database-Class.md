@@ -12,6 +12,10 @@ This is equivalent with calling `Database::factory()` with `driver = "mysqli"`
 Database factory( string driver [, string config_name [, array config]] ) [static]
 ```
 
+**driver** is one of the following:
+* **mysqli** - native MySQLi support 
+* **mssql_odbc** - Transact SQL support over ODBC
+
 **config** contains the following:
 * **hostname** -
 * **database** -
