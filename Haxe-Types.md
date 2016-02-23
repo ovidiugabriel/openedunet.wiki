@@ -43,11 +43,15 @@ class EnumTest {
 ```
 
 ## Server Side Web Dev. Methods
+
+##### getParams()
 ```haxe
 haxe.web.Request.getParams ():Map<String, String>
 // alias of: php.Web.getParams()
 ```
 Returns the current page GET and POST parameters (only GET parameters for Javascript)
+
+##### getURI()
 
 ```haxe
 haxe.web.Request.getURI ():String
