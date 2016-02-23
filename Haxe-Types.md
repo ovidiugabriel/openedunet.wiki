@@ -78,4 +78,12 @@ php.Web.getParams(): Map<String,String>
 ```
 Returns the GET and POST parameters.
 
+##### Web.getParamValues(param)
+
+```haxe
+php.Web.getParamValues( param : String ) : Array<String>
+```
+Returns an Array of Strings built using GET / POST values.
+If you have in your URL the parameters `a[]=foo;a[]=hello;a[5]=bar;a[3]=baz` then
+`php.Web.getParamValues("a")` will return `["foo","hello",null,"baz",null,"bar"]`.
 
