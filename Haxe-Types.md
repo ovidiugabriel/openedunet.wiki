@@ -48,3 +48,9 @@ haxe.web.Request.getParams ():Map<String, String>
 // alias of: php.Web.getParams()
 ```
 Returns the current page GET and POST parameters (only GET parameters for Javascript)
+
+```haxe
+haxe.web.Request.getURI ():String
+// alias of: php.Web.getURI()
+```
+Returns the original request URL (before any server internal redirections)
