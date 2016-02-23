@@ -69,6 +69,8 @@ haxe.web.Request.getHostName ():String
 ```
 Returns the local server host name
 
+http://api.haxe.org/php/Web.html
+
 ##### Web.getParams()
 
 ```haxe
