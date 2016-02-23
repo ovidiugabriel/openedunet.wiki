@@ -58,3 +58,13 @@ haxe.web.Request.getURI ():String
 // alias of: php.Web.getURI()
 ```
 Returns the original request URL (before any server internal redirections)
+
+##### getHostName()
+
+```haxe
+haxe.web.Request.getHostName ():String
+// alias of: php.Web.getHostName();
+```
+Returns the local server host name
+
+
