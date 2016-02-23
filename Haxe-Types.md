@@ -44,14 +44,14 @@ class EnumTest {
 
 ## Server Side Web Dev. Methods
 
-##### getParams()
+##### Request.getParams()
 ```haxe
 haxe.web.Request.getParams ():Map<String, String>
 // alias of: php.Web.getParams()
 ```
 Returns the current page GET and POST parameters (only GET parameters for Javascript)
 
-##### getURI()
+##### Request.getURI()
 
 ```haxe
 haxe.web.Request.getURI ():String
@@ -59,12 +59,19 @@ haxe.web.Request.getURI ():String
 ```
 Returns the original request URL (before any server internal redirections)
 
-##### getHostName()
+##### Request.getHostName()
 
 ```haxe
 haxe.web.Request.getHostName ():String
 // alias of: php.Web.getHostName();
 ```
 Returns the local server host name
+
+##### Web.getParams()
+
+```haxe
+php.Web.getParams(): Map<String,String> 
+```
+Returns the GET and POST parameters.
 
 
