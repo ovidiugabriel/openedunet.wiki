@@ -44,6 +44,8 @@ class EnumTest {
 
 ## Server Side Web Dev. Methods
 
+http://api.haxe.org/haxe/web/Request.html
+
 ##### Request.getParams()
 ```haxe
 haxe.web.Request.getParams ():Map<String, String>
