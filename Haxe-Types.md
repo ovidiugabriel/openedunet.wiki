@@ -98,3 +98,10 @@ Returns the local server host name
 php.Web.getClientIP() : String 
 ```
 Surprisingly returns the client IP address.
+
+##### Web.getURI()
+
+```haxe
+php.Web.getURI() : String
+```
+Returns the original request URL (before any server internal redirections).
