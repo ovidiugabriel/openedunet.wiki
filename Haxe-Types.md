@@ -118,3 +118,10 @@ php.Web.setHeader( h : String, v : String ) : Void
 ```
 Set an output header value. If some data have been printed, the headers have
 already been sent so this will raise an exception.
+
+##### Web.setReturnCode(code)
+```haxe
+php.Web.setReturnCode( r : Int ) : Void
+```
+Set the HTTP return code. Same remark as `php.Web.setHeader()`.
+See status code explanation here: http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
