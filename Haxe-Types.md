@@ -92,3 +92,9 @@ If you have in your URL the parameters `a[]=foo;a[]=hello;a[5]=bar;a[3]=baz` the
 php.Web.getHostName() : String
 ```
 Returns the local server host name
+
+##### Web.getClientIP()
+```haxe
+php.Web.getClientIP() : String 
+```
+Surprisingly returns the client IP address.
