@@ -105,3 +105,9 @@ Surprisingly returns the client IP address.
 php.Web.getURI() : String
 ```
 Returns the original request URL (before any server internal redirections).
+
+##### Web.redirect()
+```haxe
+php.Web.redirect( url : String ) : Void
+```
+Tell the client to redirect to the given url ("Location" header).
