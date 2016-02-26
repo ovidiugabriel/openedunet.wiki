@@ -111,3 +111,10 @@ Returns the original request URL (before any server internal redirections).
 php.Web.redirect( url : String ) : Void
 ```
 Tell the client to redirect to the given url ("Location" header).
+
+##### Web.setHeader()
+```haxe
+php.Web.setHeader( h : String, v : String ) : Void
+```
+Set an output header value. If some data have been printed, the headers have
+already been sent so this will raise an exception.
