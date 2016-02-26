@@ -125,3 +125,15 @@ php.Web.setReturnCode( r : Int ) : Void
 ```
 Set the HTTP return code. Same remark as `php.Web.setHeader()`.
 See status code explanation here: http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
+
+##### Web.getClientHeader(name)
+
+```haxe
+php.Web.getClientHeader( k : String ) : String 
+```
+Retrieve a client header value sent with the request.
+Remark: this function is using `getClientHeaders()` which is using `$_SERVER`
+instead of `getallheaders()`. `getallheaders` is more accurate in terms of headers
+Than `$_SERVER`, since `$_SERVER` does not contain only headers and does not contain
+all the received headers.
+## However, headers are prefixed with HTTP_ in $_SERVER
