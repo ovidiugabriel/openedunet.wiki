@@ -136,4 +136,4 @@ Retrieve a client header value sent with the request.
 Remark: this function is using `getClientHeaders()` which is using `$_SERVER`
 instead of `getallheaders()`. `getallheaders` is more accurate in terms of headers
 Than `$_SERVER`, since `$_SERVER` does not contain only headers and does not contain
-all the received headers. However, headers are prefixed with HTTP_ in $_SERVER
+all the received headers. However, headers are prefixed with `HTTP_` in `$_SERVER`
