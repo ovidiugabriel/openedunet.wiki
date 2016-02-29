@@ -164,3 +164,11 @@ unless the content type is `multipart/form-data`. In that
 case, you will have to use `php.Web.getMultipart()` or
 `php.Web.parseMultipart()` methods.
 
+##### Web.getCookies()
+
+```haxe
+php.Web.getCookies():Map<String,String>
+```
+Returns an hashtable of all Cookies sent by the client.
+Modifying the hashtable will not modify the cookie, use `php.Web.setCookie()` 
+instead.
