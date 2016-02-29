@@ -137,3 +137,30 @@ Remark: this function is using `getClientHeaders()` which is using `$_SERVER`
 instead of `getallheaders()`. `getallheaders` is more accurate in terms of headers
 Than `$_SERVER`, since `$_SERVER` does not contain only headers and does not contain
 all the received headers. However, headers are prefixed with `HTTP_` in `$_SERVER`
+
+##### Web.getClientHeaders()
+```haxe
+php.Web.getClientHeaders() : List
+```
+Retrieve all the client headers.
+
+##### Web.getParamsString()
+
+```haxe
+php.Web.getParamsString() : String
+```
+Returns all the GET parameters `String`
+which is actually `$_SERVER['QUERY_STRING']` ... nothing else
+
+##### Web.getPostData()
+
+```haxe
+php.Web.getPostData():String
+```
+Returns all the POST data. POST Data is always parsed as
+being `application/x-www-form-urlencoded` and is stored into
+the getParams hashtable. POST Data is maximimized to 256K
+unless the content type is `multipart/form-data`. In that
+case, you will have to use `php.Web.getMultipart()` or
+`php.Web.parseMultipart()` methods.
+
