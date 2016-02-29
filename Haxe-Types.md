@@ -172,3 +172,18 @@ php.Web.getCookies():Map<String,String>
 Returns an hashtable of all Cookies sent by the client.
 Modifying the hashtable will not modify the cookie, use `php.Web.setCookie()` 
 instead.
+
+##### Web.getAuthorization()
+
+```haxe
+php.Web.getAuthorization() : { user : String, pass : String }
+```
+Returns an object with the authorization sent by the client (Basic scheme only).
+
+##### Web.getCwd()
+
+```haxe
+php.Web.getCwd() : String
+```
+Get the current script directory in the local filesystem.
+Basically `dirname($_SERVER['SCRIPT_FILENAME'])`
