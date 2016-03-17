@@ -25,7 +25,14 @@ class Js {
 }
 ```
 
-## Dumping instantiated enum member name
+## Using extern JavaScript symbols
+```haxe
+@:native('$.jStorage')
+extern class JStorage {
+}
+```
+
+## Getting enum member name
 ```haxe
 enum Color {
     Red;
@@ -42,7 +49,7 @@ class EnumTest {
 
 ```
 
-## Server Side Web Dev. Methods
+## Server Side Web Methods
 
 http://api.haxe.org/haxe/web/Request.html
 
