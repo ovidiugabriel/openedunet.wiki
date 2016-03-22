@@ -44,10 +44,10 @@ Config::get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
 
 For **noThrow** parameter is recommended to use the following class constants for better readability:
 
-{{{
+```haxe
 Config::NOT_FOUND_THROW        =  false
 Config::NOT_FOUND_DO_NOT_THROW =  true
-}}}
+```
 
 **IMPORTANT**: An identifier **name** can be composed of letters (both uppercase and lowercase letters), digits and underscore '_' only. The first letter of identifier should be either a letter or an underscore. - This shall be done for both **Config::set()** and **Config::get()** methods.
 
