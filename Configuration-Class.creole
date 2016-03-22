@@ -35,6 +35,12 @@ Config::get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
 // Config::get(string name[, boolean noThrow = false]) [static, throws]
 // Config::get(string name, true) [static, nothrow]
 // Config::get(string name, true, variant defaultValue) [static, nothrow]
+
+Config::getBoolean(name:String):Bool [static]
+Config::getInteger(name:String):Int [static]
+Config::getString(name:String):String [static]
+Config::getFloat(name:String):Float [static]
+Config::getObject(name:String, type:String):Object [static]
 ```
 
 | {{{name}}} | the name of the key you need to read |
