@@ -9,7 +9,8 @@ This is equivalent with calling `Database::factory()` with `driver = "mysqli"`
 ###### Database::factory( )
 
 ```php
-Database factory( string driver [, string instance_name [, array config]] ) [static]
+[static]
+Database factory( string driver [, string instance_name [, array config]] )
 ```
 
 **driver** is one of the following:
