@@ -10,7 +10,7 @@ Important Notes:
 
 Loads the database connection using the configuration with given name.
 
-```haxe
+```
 load_database(string configName):Database
 ```
 
