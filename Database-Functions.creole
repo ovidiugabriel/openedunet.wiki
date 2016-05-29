@@ -10,8 +10,8 @@ Important Notes:
 
 Loads the database connection using the configuration with given name.
 
-```
-load_database(string configName):Database
+```php
+Database load_database(string configName)
 ```
 
 | {{{config_name}}} | the name of the configuration |
