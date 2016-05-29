@@ -11,7 +11,7 @@ Important Notes:
 Loads the database connection using the configuration with given name.
 
 ```haxe
-load_database(configName:String):Database
+load_database(string configName):Database
 ```
 
 | {{{config_name}}} | the name of the configuration |
