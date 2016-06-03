@@ -1,10 +1,17 @@
 [Collections](https://docs.hhvm.com/hack/collections/introduction#hack-collections__type-of-collections)
-* [Vector](https://docs.hhvm.com/hack/reference/class/HH.Vector/), [ImmVector](https://docs.hhvm.com/hack/reference/class/HH.ImmVector/)
-* [Map](https://docs.hhvm.com/hack/reference/class/HH.Map/), [ImmMap](https://docs.hhvm.com/hack/reference/class/HH.ImmMap/)
-* [Set](https://docs.hhvm.com/hack/reference/class/HH.Set/), [ImmSet](https://docs.hhvm.com/hack/reference/class/HH.ImmSet/)
-* [Pair](https://docs.hhvm.com/hack/reference/class/HH.Pair/)
 
-[Interfaces](https://docs.hhvm.com/hack/collections/interfaces)
+[Collections - Classes](https://docs.hhvm.com/hack/collections/classes)
+* Mutable Collections
+  * [Vector](https://docs.hhvm.com/hack/reference/class/HH.Vector/)
+  * [Map](https://docs.hhvm.com/hack/reference/class/HH.Map/)
+  * [Set](https://docs.hhvm.com/hack/reference/class/HH.Set/)
+* Immutable Collections
+  * [ImmVector](https://docs.hhvm.com/hack/reference/class/HH.ImmVector/)
+  * [ImmMap](https://docs.hhvm.com/hack/reference/class/HH.ImmMap/)
+  * [ImmSet](https://docs.hhvm.com/hack/reference/class/HH.ImmSet/)
+  * [Pair](https://docs.hhvm.com/hack/reference/class/HH.Pair/)
+
+[Collections - Interfaces](https://docs.hhvm.com/hack/collections/interfaces)
 * [Core Interfaces](https://docs.hhvm.com/hack/collections/interfaces#core-interfaces)
   * Traversable
   * KeyedTraversable
