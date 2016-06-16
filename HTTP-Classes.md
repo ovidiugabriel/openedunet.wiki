@@ -35,7 +35,8 @@ Request::getTotalBytes():int
 * [Response](https://github.com/ovidiugabriel/openedunet/blob/master/bbmvc/includes/Response.class.php)
 ```php
 Response::addCookie(Cookie cookie [, bool http_only = false] ):bool
-Response::addHeader(string name, string value [, bool replace = false [, int http_response_code = 0]] ):void
+Response::addHeader(string name, string value [, bool replace = false 
+    [, int http_response_code = 0]] ):void
 Response::flush():void
 Response::getBuffer():bool
 Response::getCacheControl():string
