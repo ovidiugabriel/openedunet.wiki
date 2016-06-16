@@ -1,3 +1,5 @@
+IDE: https://nuclide.io/docs/languages/hack/
+
 # Collections
 https://docs.hhvm.com/hack/collections/introduction#hack-collections__type-of-collections
 
