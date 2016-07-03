@@ -1,11 +1,11 @@
 ### pecl spl_types
 
 * [SplType](https://secure.php.net/manual/en/class.spltype.php) - Parent class for all SPL types.
-* [SplFloat](https://secure.php.net/manual/en/class.splfloat.php) is used to enforce strong typing of the float type.
-* [SplEnum](https://secure.php.net/manual/en/class.splenum.php) gives the ability to emulate and create enumeration objects natively in PHP.
-* [SplBool](https://secure.php.net/manual/en/class.splbool.php) is used to enforce strong typing of the bool type
-* [SplString](https://secure.php.net/manual/en/class.splstring.php) is used to enforce strong typing of the string type.
-* [SplInt](https://secure.php.net/manual/en/class.splint.php) is used to enforce strong typing of the integer type.
+* [SplFloat](https://secure.php.net/manual/en/class.splfloat.php) - is used to enforce strong typing of the float type.
+* [SplEnum](https://secure.php.net/manual/en/class.splenum.php) - gives the ability to emulate and create enumeration objects natively in PHP.
+* [SplBool](https://secure.php.net/manual/en/class.splbool.php) - is used to enforce strong typing of the bool type
+* [SplString](https://secure.php.net/manual/en/class.splstring.php) - is used to enforce strong typing of the string type.
+* [SplInt](https://secure.php.net/manual/en/class.splint.php) - is used to enforce strong typing of the integer type.
 
 ### SPL Data structures
 
@@ -22,6 +22,9 @@
 ### SPL Interfaces
 
 * [Countable](https://secure.php.net/manual/en/class.countable.php)
+* [OuterIterator](https://secure.php.net/manual/en/class.outeriterator.php)
+* [RecursiveIterator](https://secure.php.net/manual/en/class.recursiveiterator.php)
+* [SeekableIterator](https://secure.php.net/manual/en/class.seekableiterator.php)
 
 ### Predefined Interfaces and classes
 * [Iterator](https://secure.php.net/manual/en/class.iterator.php)
@@ -42,30 +45,28 @@
 
 ### SPL Iterators
 
-* AppendIterator
-* ArrayIterator
-* CachingIterator
-* CallbackFilterIterator
-* DirectoryIterator
-* EmptyIterator
-* FileSystemIterator
-* FilterIterator
-* GlobIterator
-* InfiniteIterator
-* IteratorIterator
-* LimitIterator
-* MultipleIterator
-* NoRewindIterator
-* ParentIterator
-* RecursiveArrayIterator
-* RecursiveCachingIterator
-* RecursiveCallbackFilterIterator
-* RecursiveDirectoryIterator
-* RecursiveFilterIterator
-* RecursiveIteratorIterator
-* RecursiveRegexIterator
-* RecursiveTreeIterator
-* RegexIterator
-* OuterIterator
-* RecursiveIterator
-* SeekableIterator
+* [AppendIterator](https://secure.php.net/manual/en/class.appenditerator.php)
+* [ArrayIterator](https://secure.php.net/manual/en/class.arrayiterator.php)
+* [CachingIterator](https://secure.php.net/manual/en/class.cachingiterator.php)
+* [CallbackFilterIterator](https://secure.php.net/manual/en/class.callbackfilteriterator.php)
+* [DirectoryIterator](https://secure.php.net/manual/en/class.directoryiterator.php)
+* [EmptyIterator](https://secure.php.net/manual/en/class.emptyiterator.php)
+* [FileSystemIterator](https://secure.php.net/manual/en/class.filesystemiterator.php)
+* [FilterIterator](https://secure.php.net/manual/en/class.filteriterator.php)
+* [GlobIterator](https://secure.php.net/manual/en/class.globiterator.php)
+* [InfiniteIterator](https://secure.php.net/manual/en/class.infiniteiterator.php)
+* [IteratorIterator](https://secure.php.net/manual/en/class.iteratoriterator.php)
+* [LimitIterator](https://secure.php.net/manual/en/class.limititerator.php)
+* [MultipleIterator](https://secure.php.net/manual/en/class.multipleiterator.php)
+* [NoRewindIterator](https://secure.php.net/manual/en/class.norewinditerator.php)
+* [ParentIterator](https://secure.php.net/manual/en/class.parentiterator.php)
+* [RecursiveArrayIterator](https://secure.php.net/manual/en/class.recursivearrayiterator.php)
+* [RecursiveCachingIterator](https://secure.php.net/manual/en/class.recursivecachingiterator.php)
+* [RecursiveCallbackFilterIterator](https://secure.php.net/manual/en/class.recursivecallbackfilteriterator.php)
+* [RecursiveDirectoryIterator](https://secure.php.net/manual/en/class.recursivedirectoryiterator.php)
+* [RecursiveFilterIterator](https://secure.php.net/manual/en/class.recursivefilteriterator.php)
+* [RecursiveIteratorIterator](https://secure.php.net/manual/en/class.recursiveiteratoriterator.php)
+* [RecursiveRegexIterator](https://secure.php.net/manual/en/class.recursiveregexiterator.php)
+* [RecursiveTreeIterator](https://secure.php.net/manual/en/class.recursivetreeiterator.php)
+* [RegexIterator](https://secure.php.net/manual/en/class.regexiterator.php)
+
