@@ -82,3 +82,5 @@ And the output will be:
     transition: all 0.5s ease;
 }
 ```
+
+Or you can use [SCSS](http://sass-lang.com/guide) instead; [scssphp](http://leafo.net/scssphp/)
