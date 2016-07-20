@@ -20,6 +20,8 @@ class Test {
 ## Typeof macro
 
 ```haxe
+import haxe.macro.Expr;
+
 macro static public function typeof(e:ExprOf<String>) {
     return macro untyped __typeof__($e);
 }
