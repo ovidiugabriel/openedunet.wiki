@@ -17,6 +17,14 @@ class Test {
 }
 ```
 
+## Typeof macro
+
+```haxe
+macro static public function typeof(e:ExprOf<String>) {
+    return macro untyped __typeof__($e);
+}
+```
+
 ## Exposing JavaScript symbols
 
 ```haxe
