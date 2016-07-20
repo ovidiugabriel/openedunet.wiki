@@ -22,6 +22,10 @@ class Test {
 ```haxe
 import haxe.macro.Expr;
 
+/** 
+    Using this will cause a compilation error:
+    'Invalid field access : Boot'
+**/
 macro static public function typeof(e:ExprOf<String>) {
     return macro untyped __typeof__($e);
 }
