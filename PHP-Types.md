@@ -70,3 +70,18 @@
 * [RecursiveTreeIterator](https://secure.php.net/manual/en/class.recursivetreeiterator.php)
 * [RegexIterator](https://secure.php.net/manual/en/class.regexiterator.php)
 
+### Exceptions
+
+* [BadFunctionCallException](https://secure.php.net/manual/en/class.badfunctioncallexception.php)
+* [BadMethodCallException](https://secure.php.net/manual/en/class.badmethodcallexception.php)
+* [DomainException](https://secure.php.net/manual/en/class.domainexception.php)
+* [InvalidArgumentException](https://secure.php.net/manual/en/class.invalidargumentexception.php)
+* [LengthException](https://secure.php.net/manual/en/class.lengthexception.php)
+* [LogicException](https://secure.php.net/manual/en/class.logicexception.php)
+* [OutOfBoundsException](https://secure.php.net/manual/en/class.outofboundsexception.php)
+* [OutOfRangeException](https://secure.php.net/manual/en/class.outofrangeexception.php)
+* [OverflowException](https://secure.php.net/manual/en/class.overflowexception.php)
+* [RangeException](https://secure.php.net/manual/en/class.rangeexception.php)
+* [RuntimeException](https://secure.php.net/manual/en/class.runtimeexception.php)
+* [UnderflowException](https://secure.php.net/manual/en/class.underflowexception.php)
+* [UnexpectedValueException](https://secure.php.net/manual/en/class.unexpectedvalueexception.php)
