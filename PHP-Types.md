@@ -7,6 +7,16 @@
 * [SplString](https://secure.php.net/manual/en/class.splstring.php) - is used to enforce strong typing of the string type.
 * [SplInt](https://secure.php.net/manual/en/class.splint.php) - is used to enforce strong typing of the integer type.
 
+```
+SplType
+├── SplEnum
+│   └── SplBool
+├── SplFloat
+├── SplInt
+└── SplString
+
+```
+
 ### SPL Data structures
 
 * [SplDoublyLinkedList](https://secure.php.net/manual/en/class.spldoublylinkedlist.php)
