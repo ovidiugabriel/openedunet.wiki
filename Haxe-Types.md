@@ -48,7 +48,7 @@ extern class NativeObject {
 }
 
 class MyObject {
-    private nativeObject:NativeObject;
+    private var nativeObject:NativeObject;
     public function new() {
         this.nativeObject = new NativeObject();
     }
