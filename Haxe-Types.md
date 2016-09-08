@@ -48,10 +48,12 @@ extern class NativeObject {
 }
 
 class MyObject {
-    private var nativeObject:NativeObject;
+    private var nativeObject : NativeObject;
+
     public function new() {
         this.nativeObject = new NativeObject();
     }
+
     public function aPrettyFunction<T>( values : Array<T> ) : Array<T> {
         // Called function requires a PHP array
         var p1 : php.NativeArray      = php.Lib.toPhpArray(values);
