@@ -43,14 +43,32 @@ This acts as a **factory**, creating a new `_hx_array` instance.
 ### Example
 
 ```haxe
-public function aPrettyFunction( hash : StringMap<Dynamic> ) : StringMap<Dynamic> {
-    // Called function requires a PHP array
-    var p1 : php.NativeArray      = php.Lib.associativeArrayOfHash(hash);
-    
-    var result : php.NativeArray = this.nativeObject.aPrettyFunction(p1);
+extern class NativeObject {
+    public function aPrettyFunction( php.NativeArray values ) : php.NativeArray;
+}
 
-    // Called function returns a PHP array
-    return php.Lib.hashOfAssociativeArray<Dynamic>(result);
+class MyObject {
+    private nativeObject:NativeObject;
+    public function new() {
+        this.nativeObject = new NativeObject();
+    }
+    public function aPrettyFunction( values : Array<Int> ) : Array<Int> {
+        // Called function requires a PHP array
+        var p1 : php.NativeArray      = php.Lib.toPhpArray(values);
+
+        var result : php.NativeArray = this.nativeObject.aPrettyFunction(p1);
+
+        // Called function returns a PHP array
+        return php.Lib.toHaxeArray<Dynamic>(result);
+    }
+}
+```
+
+```php
+class NativeObject {
+    public function aPrettyFunction(array $values) {
+        return array_map(function($x) { return $x + 1; }, $values);
+    }
 }
 ```
 
