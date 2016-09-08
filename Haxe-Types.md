@@ -52,14 +52,14 @@ class MyObject {
     public function new() {
         this.nativeObject = new NativeObject();
     }
-    public function aPrettyFunction( values : Array<Int> ) : Array<Int> {
+    public function aPrettyFunction<T>( values : Array<T> ) : Array<T> {
         // Called function requires a PHP array
         var p1 : php.NativeArray      = php.Lib.toPhpArray(values);
 
         var result : php.NativeArray = this.nativeObject.aPrettyFunction(p1);
 
         // Called function returns a PHP array
-        return php.Lib.toHaxeArray<Dynamic>(result);
+        return php.Lib.toHaxeArray<T>(result);
     }
 }
 ```
