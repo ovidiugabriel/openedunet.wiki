@@ -2,6 +2,44 @@
 
 ![One does not simply code php](http://4.bp.blogspot.com/-m-sqq6t8ZTM/VivcucTWufI/AAAAAAAANLk/WZKyplOjs7w/s320/boromir.jpg)
 
+## PHP types in Haxe
+
+### associativeArrayOfHash( )
+```haxe
+associativeArrayOfHash(hash : haxe.ds.StringMap<Dynamic>) : NativeArray
+```
+This acts as a **getter**, reading the value of the `array` inside `haxe.ds.StringMap<Dynamic>`.
+
+### hashOfAssociativeArray( )
+```haxe
+hashOfAssociativeArray<T>(arr : NativeArray) : Map<String,T>
+```
+This acts as a **setter**, writing the value of the `array` inside `haxe.ds.StringMap<T>`.
+
+### objectOfAssociativeArray( )
+```haxe
+objectOfAssociativeArray(arr : NativeArray) : Dynamic
+```
+This acts as a **factory**, creating a new `_hx_anonymous` instance.
+
+### associativeArrayOfObject( )
+```haxe
+associativeArrayOfObject(ob : Dynamic) : NativeArray
+```
+This actually **casts** any object to an `array`.
+
+### toPhpArray( )
+```haxe
+toPhpArray(a : Array<Dynamic>) : NativeArray
+```
+This acts as a **getter**, reading the value of `array` inside a `_hx_array`
+
+### toHaxeArray( )
+```haxe
+toHaxeArray(a : NativeArray) : Array<Dynamic>
+```
+This acts as a **factory**, creating a new `_hx_array` instance.
+
 ## Haxe types in PHP
 
 * `_hx_lambda` - is a class of whose instances represents Haxe **lambda functions**
@@ -154,7 +192,7 @@ php.Web.getClientHeader( k : String ) : String
 ```
 Retrieve a client header value sent with the request.
 
-Remark: this function is using `getClientHeaders()` which is using `$_SERVER`
+**Remark**: this function is using `getClientHeaders()` which is using `$_SERVER`
 instead of `getallheaders()`. `getallheaders` is more accurate in terms of headers
 Than `$_SERVER`, since `$_SERVER` does not contain only headers and does not contain
 all the received headers. However, headers are prefixed with `HTTP_` in `$_SERVER`
