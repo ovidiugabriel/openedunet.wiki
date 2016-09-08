@@ -80,6 +80,24 @@ class NativeObject {
 * `_hx_anonymous` - is a class that extends `stdClass` and it is used to represent Haxe **anonymous structures**
 * `_hx_array` - is a class that implements `ArrayAccess` and `IteratorAggregate`, and it is used to represent a Haxe **array**
 
+### Example
+
+```haxe
+extern class NativeObject {
+    public function aPrettyFunction<T>( values : Array<T> ) : Array<T> ;
+}
+```
+
+```php
+class NativeObject {
+    public function aPrettyFunction(_hx_array $values) {
+        $p1 = $values->a;
+        $result = array_map(function($x) { return $x + 1; }, $values);
+        return new _hx_array($result);
+    }
+}
+```
+
 ## Inlining constants
 
 ```haxe
