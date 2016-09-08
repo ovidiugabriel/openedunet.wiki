@@ -92,6 +92,7 @@ class NativeObject {
 The other approach is to create a PHP wrapper class (`MyObject.php`) around the native PHP implementation (`NativeObject.php`).
 This wrapper will convert Haxe types to PHP types and back. 
 Then, Haxe externs (`MyObject.hx`) must be declared for this wrapper.
+
 Implementation of `NativeObject::aPrettyFunction()` is the same for both Haxe wrapper and PHP wrapper case.
 
 ```haxe
