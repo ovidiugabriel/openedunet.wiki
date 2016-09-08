@@ -40,6 +40,20 @@ toHaxeArray(a : NativeArray) : Array<Dynamic>
 ```
 This acts as a **factory**, creating a new `_hx_array` instance.
 
+### Example
+
+```haxe
+public function aPrettyFunction( hash : StringMap<Dynamic> ) : StringMap<Dynamic> {
+    // Called function requires a PHP array
+    var p1 : php.NativeArray      = php.Lib.associativeArrayOfHash(hash);
+    
+    var result : php.NativeArray = nativeObject.aPrettyFunction(p1);
+
+    // Called function returns a PHP array
+    return php.Lib.hashOfAssociativeArray<Dynamic>(result);
+}
+```
+
 ## Haxe types in PHP
 
 * `_hx_lambda` - is a class of whose instances represents Haxe **lambda functions**
