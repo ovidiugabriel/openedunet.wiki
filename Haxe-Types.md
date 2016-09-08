@@ -42,6 +42,13 @@ This acts as a **factory**, creating a new `_hx_array` instance.
 
 ### Example
 
+
+One approach is to define Haxe externs (`NativeObject.hx`) for the native PHP implementation class (`NativeObject.php`), 
+and then create a Haxe wrapper class around this extern class (`MyObject.hx`), 
+to convert Haxe types to PHP types and back.
+
+Implementation of `NativeObject::aPrettyFunction()` is the same for both Haxe wrapper and PHP wrapper case.
+
 ```haxe
 extern class NativeObject {
     public function aPrettyFunction( php.NativeArray values ) : php.NativeArray;
@@ -82,18 +89,35 @@ class NativeObject {
 
 ### Example
 
+The other approach is to create a PHP wrapper class (`MyObject.php`) around the native PHP implementation (`NativeObject.php`).
+This wrapper will convert Haxe types to PHP types and back. 
+Then, Haxe externs (`MyObject.hx`) must be declared for this wrapper.
+Implementation of `NativeObject::aPrettyFunction()` is the same for both Haxe wrapper and PHP wrapper case.
+
 ```haxe
-extern class NativeObject {
+extern class MyObject {
     public function aPrettyFunction<T>( values : Array<T> ) : Array<T> ;
 }
 ```
 
 ```php
-class NativeObject {
+
+class MyObject {
     public function aPrettyFunction(_hx_array $values) {
+        // Called function requires a PHP array
         $p1 = $values->a;
-        $result = array_map(function($x) { return $x + 1; }, $values);
+        $obj = new NativeObject();
+        
+        $result = $obj->aPrettyFunction($p1);
+        
+        // Called function returns a PHP array
         return new _hx_array($result);
+    }
+}
+
+class NativeObject {
+    public function aPrettyFunction(array $values) {
+        return array_map(function($x) { return $x + 1; }, $values);
     }
 }
 ```
