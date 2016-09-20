@@ -1,3 +1,26 @@
+In plain vanilla PHP you usually have the following:
+
+Let definition of **test.anamespace.Klass** be in file **test/anamespace/Klass.php**:
+```php
+<?php 
+
+namespace test\anamespace;
+
+class Klass {
+}
+
+```
+
+To make use of **test.anamespace.Klass** we are usually taking the following approach:
+
+```php
+require_once __DIR__ . '/test/anamespace/Klass.php';
+
+use \test\anamespace\Klass;
+
+$k = new Klass();
+```
+
 ### ns_import ( )
 
 ```php
