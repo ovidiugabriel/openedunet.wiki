@@ -87,7 +87,6 @@ class Main {
     };
 
     static public function main() {
-        // If you want to benefit from type checking and use Klass extern declaration      
         var k = new Klass();
     }
 }
