@@ -21,40 +21,9 @@ use \test\anamespace\Klass;
 $k = new Klass();
 ```
 
-### ns_import ( )
-
-```php
-void ns_import(string name [, callable fn])
-```
-
-On PHP 5.3 or later:
-
-This is _optional_. You don't have to use PHP's native namespaces if you don't want to.
-
-```php
-// a call to native namespace import function offered by Barebone MVC
-ns_import('test.anamespace.Klass');
-
-// Now the class is imported and we can use it based on its full namespace
-$k = new \test\anamespace\Klass();
-```
-**Important**: You cannot use the **use** keyword when using **ns_import()**.
-
-In all versions (also before PHP 5.3):
-
-```php
-ns_import('test.anamespace.Klass', 'from_test_anamespace_import_Klass');
-// This delegates the declaration of Klass class to the func:
-// from_test_anamespace_import_Klass()
-
-$k = new Klass();
-```
-
-However **import()** is recommended to be used instead of **ns_import()**. That is because Barebone MVC offers _everything you need to use non-native namespaces_. 
-
-**Important**: Using **ns_import()** in PHP versions before 5.3 may cause a name collision.
-
 ### In Haxe code
+
+While using Haxe, it is not possible to import PHP native namespaces. For this reason you can use BareboneMVC dispatcher to load desired class and also create an alias for it.
 
 ```haxe
 // ClassLoader.hx
