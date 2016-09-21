@@ -40,6 +40,8 @@ extern class Klass {
 }
 ```
 
+Here the class **test.anamespace.Klass** is loaded using a static initialization block. The external symbol `test.anamespace.Klass` is declared at compile time using Haxe `import` keyword. The PHP class is loaded at runtime using `ClassLoader._import()` and an alias `Klass` is created using the anonymous function given as the second parameter. Now `Klass` is available in the main() method and any other methods.
+
 ```haxe
 import test.anamespace.Klass;
 
@@ -50,7 +52,7 @@ class Main {
                 untyped __php__('class Klass extends test\\anamespace\\Klass {}');
             }
         });
-        null;
+        null; // assign a value to the "loader" static member
     };
 
     static public function main() {
