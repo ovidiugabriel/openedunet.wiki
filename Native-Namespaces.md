@@ -56,4 +56,40 @@ However **import()** is recommended to be used instead of **ns_import()**. That 
 
 ### In Haxe code
 
-In Haxe code, the `ns_import()` function is not available.
+```haxe
+// ClassLoader.hx
+extern class ClassLoader {
+    static public function _import(name:String, ?callback:Dynamic):Void;
+    static public function createInstance(name:String):Dynamic;
+}
+```
+
+```haxe
+// Klass.hx
+package test.anamespace;
+
+extern class Klass {
+    public function new();
+}
+```
+
+```haxe
+import test.anamespace.Klass;
+
+class Main {
+    private static var loader = {
+        ClassLoader._import('test.anamespace.Klass', function() {
+            if (!untyped __php__('class_exists("Klass")')) {
+                untyped __php__('class Klass extends test\\anamespace\\Klass {}');
+            }
+        });
+        null;
+    };
+
+    static public function main() {
+        // If you want to benefit from type checking and use Klass extern declaration      
+        var k = new Klass();
+    }
+}
+
+```
