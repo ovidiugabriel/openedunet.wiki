@@ -49,6 +49,7 @@ class Main {
     private static var loader = {
         ClassLoader._import('test.anamespace.Klass', function() {
             if (!untyped __php__('class_exists("Klass")')) {
+                // Create Klass as an alias for test.anamespace.Klass
                 untyped __php__('class Klass extends test\\anamespace\\Klass {}');
             }
         });
