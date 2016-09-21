@@ -2,8 +2,6 @@ In plain vanilla PHP you usually have the following:
 
 Let definition of **test.anamespace.Klass** be in file **test/anamespace/Klass.php**:
 ```php
-<?php 
-
 namespace test\anamespace;
 
 class Klass {
