@@ -26,6 +26,7 @@ While using Haxe, it is not possible to import PHP native namespaces. For this r
 ```haxe
 // ClassLoader.hx
 extern class ClassLoader {
+    public function new();
     static public function _import(name:String, ?callback:Dynamic):Void;
     static public function createInstance(name:String):Dynamic;
 }
@@ -46,14 +47,14 @@ Here the class **test.anamespace.Klass** is loaded using a static initialization
 import test.anamespace.Klass;
 
 class Main {
-    private static var loader = {
+    private static var loader:ClassLoader = {
         ClassLoader._import('test.anamespace.Klass', function() {
             if (!untyped __php__('class_exists("Klass")')) {
                 // Create Klass as an alias for test.anamespace.Klass
                 untyped __php__('class Klass extends test\\anamespace\\Klass {}');
             }
         });
-        null; // assign a value to the "loader" static member
+        new ClassLoader(); // assign a value to the "loader" static member
     };
 
     static public function main() {
