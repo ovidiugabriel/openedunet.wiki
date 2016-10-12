@@ -6,6 +6,10 @@ Important Notes:
 * Although Active Record will try its best to properly quote any field and table names that you feed it, note that it is NOT designed to work with arbitrary user input. **DO NOT feed it with unsanitized user data.** 
 * In comparison: {{{db_column(q, field)}}} and {{{db_value(field, q)}}} please not the difference of parameters order, this must be fixed ASAP! 
 
+This is the functional style, later added functions were introduced for Pharen-Racket compatibility 
+Read: https://docs.racket-lang.org/db/query-api.html ; For object oriented style please see: Database Class.
+
+
 === load_database ( ) ===
 
 Loads the database connection using the configuration with given name.
