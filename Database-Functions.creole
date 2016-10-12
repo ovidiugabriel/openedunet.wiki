@@ -24,12 +24,21 @@ This function call is equivalent with the following code snippet:
 $db = Database::instance();
 ```
 
+=== query( ) ===
+
+```php
+$db = Database::instance();
+$db->query("sql");
+// query_exec($db, "sql" [, args ...])
+```
+
 === db_row ( ) ===
 
 Extract a record row from the given **query** output result executed on a **database** connection.
 
 ```haxe
 db_row(query:String, ?database:Database):Null<StringMap>
+// query_list(database, query [, args ...])
 ```
 
 | {{{query}}} | The **query** to be executed on the server |
@@ -64,6 +73,7 @@ db_row_num(fields:list, query:String, database:Database):Null<list>
 
 ```haxe
 db_result(query:String, ?database:Database):Null<list>
+// query_rows(database, query [, args ...])
 ```
 
 | {{{query}}} | The **query** to be executed on the server |
@@ -98,10 +108,11 @@ nulltype db_result_func(string query, callable func, Database database)
 
 Extracts the value of the **field** after running the `query` command on a `database` connection.
 
-{{{
+```php
 string db_value(string field, string query)
 string db_value(string field, string query, Database database)
-}}}
+// query_value(database, query [, arg ...])
+```
 
 | {{{field}}} | The name of the field to be extracted from query execution output result |
 | {{{query}}} | The **query** command to be executed on the database server |
