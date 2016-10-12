@@ -7,7 +7,7 @@ Important Notes:
 * In comparison: {{{db_column(q, field)}}} and {{{db_value(field, q)}}} please not the difference of parameters order, this must be fixed ASAP! 
 
 This is the functional style, later added functions were introduced for Pharen-Racket compatibility 
-Read: https://docs.racket-lang.org/db/query-api.html ; For object oriented style please see: Database Class.
+Read: https://docs.racket-lang.org/db/query-api.html ; For object oriented style please see: [[Database Class|Database-Class]]
 
 
 === load_database ( ) ===
