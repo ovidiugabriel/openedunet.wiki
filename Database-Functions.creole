@@ -38,6 +38,13 @@ $statement->execute(); // -> bool
 
 $statement->get_result(); // -> mysqli_result
 
+/* bind variables to prepared statement */
+$statement->bind_result($col1, $col2);
+
+/* fetch values */
+while ($statement->fetch()) {
+    printf("%s %s\n", $col1, $col2);
+}
 
 ```
 
