@@ -39,7 +39,7 @@ $statement->execute(); // -> bool
 $statement->get_result(); // -> mysqli_result
 
 /* bind variables to prepared statement */
-$statement->bind_result($col1, $col2);
+$statement->bind_result($col1, $col2); // -> bool
 
 /* fetch values */
 while ($statement->fetch()) {
