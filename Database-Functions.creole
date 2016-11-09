@@ -34,6 +34,11 @@ $db = Database::instance();
 $db = Database::instance();
 $statement = $db->prepare("SELECT District FROM City WHERE Name = ?");
 $statement->bind_param("s", $city);
+$statement->execute(); // -> bool
+
+$statement->get_result(); // -> mysqli_result
+
+
 ```
 
 
