@@ -28,6 +28,16 @@ This function call is equivalent with the following code snippet:
 $db = Database::instance();
 ```
 
+== Important consideration ==
+=== Prepared statements ===
+```php
+$db = Database::instance();
+$statement = $db->prepare("SELECT District FROM City WHERE Name = ?");
+$statement->bind_param("s", $city);
+```
+
+
+
 === query( ) ===
 
 ```php
