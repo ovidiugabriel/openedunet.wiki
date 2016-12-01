@@ -117,6 +117,12 @@ db_result_objects(type:String, query:String, ?database:Database):list<type>
 | {{{database}}} | ... |
 | returns | ... |
 
+```cpp
+// The C++ signature
+template<class T>
+std::vector<T> db_result_objects(const std::string& sqlquery)
+```
+
 === db_result_func ( ) ===
 
 {{{
