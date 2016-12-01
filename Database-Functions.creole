@@ -117,10 +117,12 @@ db_result_objects(type:String, query:String, ?database:Database):list<type>
 | {{{database}}} | ... |
 | returns | ... |
 
+The C++ signature for the same function is based on C++ templates.
+
 ```cpp
 // The C++ signature
 template<class T>
-std::vector<T> db_result_objects(const std::string& sqlquery)
+std::vector<T> db_result_objects(const std::string& query)
 ```
 
 === db_result_func ( ) ===
