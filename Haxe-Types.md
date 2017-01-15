@@ -132,7 +132,7 @@ class Test {
 }
 ```
 
-## Enums you are used with
+## Enums you may be used with
 
 ```haxe
 @:enum
