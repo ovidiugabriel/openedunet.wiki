@@ -132,6 +132,16 @@ class Test {
 }
 ```
 
+## Enums you are used with
+
+```haxe
+@:enum
+abstract HttpStatus(Int) {
+  var NotFound = 404;
+  var MethodNotAllowed = 405;
+}
+```
+
 ## Typeof macro
 
 ```haxe
