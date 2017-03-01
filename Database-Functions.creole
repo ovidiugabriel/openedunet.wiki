@@ -106,6 +106,8 @@ db_result(query:String, ?database:Database):Null<list>
 | {{{database}}} | **[optional]** Database connection. If not specified, the default connection is used. |
 | returns | Each **dictionary** in this **list** is a record. If no result is found for the **query** then an **empty list** is returned.|
 
+Joomla has {{{loadRowList()}}} but that is stateful (takes no arguments because the query is stored into the object before the call).
+
 Racket has {{{query-rows}}} but that returns a list of vectors instead of a list of dictionaries.
 
 === db_result_objects ( ) ===
