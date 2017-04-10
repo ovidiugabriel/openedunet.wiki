@@ -1,5 +1,11 @@
 The **Parameters** module must satisfy the following design goals:
-* have **the same interface to access input parameters** for all kind of applications (native applications, mobile applications, command-line scripts and both server-side and client-side scripts for web applications, as well as browser extensions);
+* have **the same interface to access input parameters** for all kind of applications: 
+  * native applications
+  * mobile applications
+  * command-line scripts 
+  * server-side web application
+  * client-side scripts for web applications (includes mobile hybrid apps)
+  * browser extensions
 * allows  to use a cross-platform technology to recompile the same code and use it on any platform;
 * works to get parameters in environments where you don't have **GET** / **POST** methods or **cookies**, and you cannot make calls to get such input;
 
