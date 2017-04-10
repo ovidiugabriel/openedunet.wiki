@@ -59,6 +59,7 @@ Here it is what **Input Parameters** module is able to extract:
 
 Sources are:
 * `STDIN` - The standard console input, the format is similar with that of `QUERY_STRING` but is is used for **POST** requests.
+* `php://input` (or `$HTTP_RAW_POST_DATA` in older versions)
 * `argv` - Entry point arguments, as a vector of strings.
 * `getopts` - More advanced command line parsing
 * `PATH_INFO` - An environment variable
