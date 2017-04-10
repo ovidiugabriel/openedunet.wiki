@@ -17,6 +17,8 @@ For example, `php.Web.getParams()` works only on the PHP web target. Not only th
 | `list`          | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | `getArguments()` |
 | `dict`          | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | `getParameters()`   |
 
+Conversion is done using a helper similar to `Arr::toAssoc()` (see: https://fuelphp.com/docs/classes/arr.html)
+
 ```php
 ArrayObject Console::getParameters();
 SplFixedArray Console::getArguments();
@@ -58,12 +60,11 @@ int Console::run([callable $main = 'main'[, string argv0]])
 Here it is what **Input Parameters** module is able to extract:
 
 Sources are:
-* `STDIN` - The standard console input, the format is similar with that of `QUERY_STRING` but is is used for **POST** requests.
-* `php://input` (or `$HTTP_RAW_POST_DATA` in older versions)
+* `STDIN` - The standard console input, the format is similar with that of `QUERY_STRING` but is is used for **POST** requests. (`php://input` or `$HTTP_RAW_POST_DATA` in older versions)
 * `argv` - Entry point arguments, as a vector of strings.
 * `getopts` - More advanced command line parsing
-* `PATH_INFO` - An environment variable
-* `QUERY_STRING` - An environment variable
+* `PATH_INFO` - An environment variable (available also as `$_SERVER['PATH_INFO']`)
+* `QUERY_STRING` - An environment variable (available also as `$_SERVER['QUERY_STRING']`)
 
 When `QUERY_STRING` or `STDIN` are in standard query string format, they are automatically parsed to extract `GET` and `POST` data.
 
