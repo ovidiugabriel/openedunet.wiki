@@ -120,3 +120,13 @@ Source: https://docs.racket-lang.org/db/query-api.html
     (or/c field/c (vectorof field/c)))
   value-mode : (listof (or/c 'list 'preserve-null)) = null
 ```
+
+## Prepared Statements
+
+### prepare
+
+```
+(prepare connection stmt) → prepared-statement?
+  connection : connection?
+  stmt : (or/c string? virtual-statement?)
+```
