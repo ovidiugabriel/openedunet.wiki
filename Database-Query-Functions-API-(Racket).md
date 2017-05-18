@@ -1,5 +1,7 @@
 Source: https://docs.racket-lang.org/db/query-api.html
 
+## Simple Queries
+
 ### query-exec
 
 ```
@@ -78,5 +80,29 @@ Source: https://docs.racket-lang.org/db/query-api.html
   groupings : (let* ([field/c (or/c string? exact-nonnegative-integer?)]
        [grouping/c (or/c field/c (vectorof field/c))])
   (or/c grouping/c (listof grouping/c))) = null
+  group-mode : (listof (or/c 'preserve-null 'list)) = null
+```
+
+## General Query Support
+
+### query
+
+```
+(query connection stmt arg ...)
+ → (or/c simple-result? rows-result?)
+  connection : connection?
+  stmt : statement?
+  arg : any/c
+```
+### group-rows
+
+```
+(group-rows result
+  #:group groupings	 	 	 	 
+  [ #:group-mode group-mode]) → rows-result?
+  result : rows-result?
+  groupings : (let* ([field/c (or/c string? exact-nonnegative-integer?)]
+       [grouping/c (or/c field/c (vectorof field/c))])
+  (or/c grouping/c (listof grouping/c)))
   group-mode : (listof (or/c 'preserve-null 'list)) = null
 ```
