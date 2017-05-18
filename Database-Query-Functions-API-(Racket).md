@@ -27,3 +27,56 @@ Source: https://docs.racket-lang.org/db/query-api.html
   stmt : statement?
   arg : any/c
 ```
+
+### query-row
+
+```
+(query-row connection stmt arg ...) → vector?
+  connection : connection?
+  stmt : statement?
+  arg : any/c
+```
+
+### query-maybe-row
+
+```
+(query-maybe-row connection stmt arg ...) → (or/c vector? #f)
+  connection : connection?
+  stmt : statement?
+  arg : any/c
+```
+### query-value
+
+```
+(query-value connection stmt arg ...) → any/c
+  connection : connection?
+  stmt : statement?
+  arg : any/c
+```
+### query-maybe-value
+
+```
+(query-maybe-value connection stmt arg ...) → (or/c any/c #f)
+  connection : connection?
+  stmt : statement?
+  arg : any/c
+```
+
+### in-query
+
+```
+(in-query connection
+  stmt	 	 	 	 
+  arg ...
+  [ #:fetch fetch-size	 	 	 	 
+    #:group groupings	 	 	 	 
+    #:group-mode group-mode] ) → sequence?
+  connection : connection?
+  stmt : statement?
+  arg : any/c
+  fetch-size : (or/c exact-positive-integer? +inf.0) = +inf.0
+  groupings : (let* ([field/c (or/c string? exact-nonnegative-integer?)]
+       [grouping/c (or/c field/c (vectorof field/c))])
+  (or/c grouping/c (listof grouping/c))) = null
+  group-mode : (listof (or/c 'preserve-null 'list)) = null
+```
