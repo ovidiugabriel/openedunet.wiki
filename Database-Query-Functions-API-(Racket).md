@@ -106,3 +106,17 @@ Source: https://docs.racket-lang.org/db/query-api.html
   (or/c grouping/c (listof grouping/c)))
   group-mode : (listof (or/c 'preserve-null 'list)) = null
 ```
+### rows->dict
+
+```
+(rows->dict result
+  #:key key-field/s	 	 	 	 
+  #:value value-field/s	 	 	 	 
+  [ #:value-mode value-mode]) → dict?
+  result : rows-result?
+  key-field/s :	(let ([field/c (or/c string? exact-nonnegative-integer?)])
+    (or/c field/c (vectorof field/c)))
+  value-field/s : (let ([field/c (or/c string? exact-nonnegative-integer?)])
+    (or/c field/c (vectorof field/c)))
+  value-mode : (listof (or/c 'list 'preserve-null)) = null
+```
