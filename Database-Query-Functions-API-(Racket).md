@@ -130,3 +130,20 @@ Source: https://docs.racket-lang.org/db/query-api.html
   connection : connection?
   stmt : (or/c string? virtual-statement?)
 ```
+
+## Transactions 
+
+### start-transaction
+```
+(start-transaction c
+  [ #:isolation isolation-level	 	 	 	 
+    #:option option]) → void?
+  c : connection?
+  isolation-level : (or/c 'serializable
+      'repeatable-read
+      'read-committed
+      'read-uncommitted
+      #f)
+	 	= #f
+  option : any/c = #f
+```
