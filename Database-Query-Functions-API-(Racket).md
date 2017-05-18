@@ -187,3 +187,26 @@ Source: https://docs.racket-lang.org/db/query-api.html
       #f) = #f
   option : any/c = #f
 ```
+
+## Database Catalog Information
+
+### list-tables
+```
+(list-tables c [#:schema schema]) → (listof string?)
+  c : connection?
+  schema : (or/c 'search-or-current 'search 'current)
+    = 'search-or-current
+```
+
+### table-exists?
+```
+(table-exists? c
+  table-name	 	 	 	 
+  [ #:schema schema	 	 	 	 
+    #:case-sensitive? case-sensitive?]) → boolean?
+  c : connection?
+  table-name : string?
+  schema : (or/c 'search-or-current 'search 'current)
+    = 'search-or-current
+  case-sensitive? : any/c = #f
+```
