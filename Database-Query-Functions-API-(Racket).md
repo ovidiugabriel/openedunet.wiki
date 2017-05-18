@@ -143,7 +143,47 @@ Source: https://docs.racket-lang.org/db/query-api.html
       'repeatable-read
       'read-committed
       'read-uncommitted
-      #f)
-	 	= #f
+      #f) = #f
+  option : any/c = #f
+```
+
+### commit-transaction
+```
+(commit-transaction c) → void?
+  c : connection?
+```
+
+### rollback-transaction
+```
+(rollback-transaction c) → void?
+  c : connection?
+```
+
+### in-transaction?
+
+```
+(in-transaction? c) → boolean?
+  c : connection?
+```
+
+### needs-rollback?
+```
+(needs-rollback? c) → boolean?
+  c : connection?
+```
+
+### call-with-transaction
+```
+(call-with-transaction c
+  proc	 	 	 	 
+  [ #:isolation isolation-level	 	 	 	 
+    #:option option]) →	any
+  c : connection?
+  proc : (-> any)
+  isolation-level : (or/c 'serializable
+      'repeatable-read
+      'read-committed
+      'read-uncommitted
+      #f) = #f
   option : any/c = #f
 ```
