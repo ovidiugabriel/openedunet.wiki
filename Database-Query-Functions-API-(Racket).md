@@ -120,6 +120,11 @@ query_value_named(connection, field, stmt[, arg ...]) → variant
   stmt : statement?
   arg : any/c
 ```
+
+```php
+query(connection, stmt[, arg ...]) → variant
+```
+
 ### group-rows
 
 ```
