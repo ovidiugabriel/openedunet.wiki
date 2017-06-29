@@ -149,7 +149,7 @@ Extracts the value of the **field** after running the `query` command on a `data
 ```php
 string db_value(string field, string query)
 string db_value(string field, string query, Database database)
-// query_value(database, query [, arg ...])
+// query_value_named(database, field, query [, arg ...]) → variant
 ```
 
 | {{{field}}} | The name of the field to be extracted from query execution output result |
