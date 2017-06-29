@@ -55,7 +55,7 @@ while ($statement->fetch()) {
 ```php
 $db = Database::instance();
 $db->query("sql");
-// query_exec($db, "sql" [, args ...])
+// query($db, "sql" [, args ...])
 ```
 
 === db_row ( ) ===
