@@ -86,8 +86,8 @@ And the output will be:
 Or you can use [SCSS](http://sass-lang.com/guide) instead; Here is a compiler for SCSS written in PHP: [scssphp](http://leafo.net/scssphp/)
 
 Other CSS preprocessors:
-* LESS
+* [LESS](http://lesscss.org/) (full name is 'less css')
 * SCSS (already mentioned)
-* Sass
-* Stylus
-* PostCSS
+* Sass (just a pythonic syntax for SCSS)
+* [Stylus](http://stylus-lang.com/)
+* [PostCSS](http://postcss.org/)
