@@ -12,7 +12,7 @@ Source: https://docs.racket-lang.org/db/query-api.html
 ```
 Executes a SQL statement for effect.
 ```php
-query(connection, stmt[, arg ...]) → void
+query(connection, stmt[, arg ...]) → variant
 ```
 
 ### query-rows
