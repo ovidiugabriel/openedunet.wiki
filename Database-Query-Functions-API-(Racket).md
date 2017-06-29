@@ -10,15 +10,23 @@ Source: https://docs.racket-lang.org/db/query-api.html
   stmt : statement?
   arg : any/c
 ```
+Executes a SQL statement for effect.
+```php
+query_exec(connection, stmt[, arg ...]) → void
+```
 
 ### query-rows
 
+Executes a SQL query, which must produce rows, and returns the list of rows (as vectors) from the query.
 ```
 (query-rows connection	 	 	 	 
   stmt	 	 	 	 
   arg ...
   [ #:group groupings	 	 	 	 
     #:group-mode group-mode]) → (listof vector?)
+```
+```php
+query_rows(connection, stmt[, arg ...]) → list<vector>
 ```
 
 ### query-list
@@ -29,6 +37,10 @@ Source: https://docs.racket-lang.org/db/query-api.html
   stmt : statement?
   arg : any/c
 ```
+Executes a SQL query, which must produce rows of exactly one column, and returns the list of values from the query.
+```php
+query_list(connection, stmt[, arg ...]) → list
+```
 
 ### query-row
 
@@ -37,6 +49,10 @@ Source: https://docs.racket-lang.org/db/query-api.html
   connection : connection?
   stmt : statement?
   arg : any/c
+```
+Executes a SQL query, which must produce exactly one row, and returns its (single) row result as a vector.
+```php
+query_row(connection, stmt[, args ...]) → vector
 ```
 
 ### query-maybe-row
@@ -55,6 +71,16 @@ Source: https://docs.racket-lang.org/db/query-api.html
   stmt : statement?
   arg : any/c
 ```
+Executes a SQL query, which must produce exactly one row of exactly one column, and returns its single value result.
+```php
+query_value(connection, stmt[, arg ...]) → variant
+// Compared to deprecated db_value() this does not get the field name as parameter
+// so when stmt will select multiple fields, the first field will be returned
+//
+// deprecated: db_value(field, stmt, connection)
+query_value_named(connection, field, stmt[, arg ...]) → variant
+```
+
 ### query-maybe-value
 
 ```
