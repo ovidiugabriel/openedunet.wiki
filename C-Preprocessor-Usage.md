@@ -84,3 +84,10 @@ And the output will be:
 ```
 
 Or you can use [SCSS](http://sass-lang.com/guide) instead; Here is a compiler for SCSS written in PHP: [scssphp](http://leafo.net/scssphp/)
+
+Other CSS preprocessors:
+* LESS
+* SCSS (already mentioned)
+* Sass
+* Stylus
+* PostCSS
