@@ -238,9 +238,3 @@ string db_escape_string( variant value, string type, ... )
 It automatically calls {{{$db->real_escape_string( )}}}.
 
 {{{GetSQLValueString()}}} is deprecated. {{{db_escape_string()}}} shall be called instead.
-
-=== is_guid ( ) ===
-
-{{{
-bool is_guid(string)
-}}}
