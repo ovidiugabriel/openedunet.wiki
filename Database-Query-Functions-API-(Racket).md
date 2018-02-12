@@ -12,7 +12,7 @@ Source: https://docs.racket-lang.org/db/query-api.html
 ```
 Executes a SQL statement for effect.
 ```php
-query(connection, stmt[, arg ...]) → variant
+query(connection, stmt[, arg ...]) → void
 ```
 
 ### query-rows
@@ -63,6 +63,12 @@ query_row(connection, stmt[, args ...]) → vector
   stmt : statement?
   arg : any/c
 ```
+
+```php
+query_maybe_row(connection, stmt[, arg ...]) → null<vector>
+```
+In Racket API, the result of `(query-maybe-row)` is not-nullable.
+
 ### query-value
 
 ```
@@ -81,6 +87,8 @@ query_value(connection, stmt[, arg ...]) → variant
 query_value_named(connection, field, stmt[, arg ...]) → variant
 ```
 
+In Racket API, the result of `(query_value)` is not-nullable.
+
 ### query-maybe-value
 
 ```
@@ -88,6 +96,10 @@ query_value_named(connection, field, stmt[, arg ...]) → variant
   connection : connection?
   stmt : statement?
   arg : any/c
+```
+
+```php
+query_maybe_value(connection, stmt[, arg ...]) → null<variant>
 ```
 
 ### in-query
@@ -162,6 +174,11 @@ query(connection, stmt[, arg ...]) → variant
   stmt : (or/c string? virtual-statement?)
 ```
 
+```php
+prepare(connection, stmt) -> prepared_statement
+```
+
+
 ## Transactions 
 
 ### start-transaction
@@ -229,6 +246,10 @@ query(connection, stmt[, arg ...]) → variant
     = 'search-or-current
 ```
 
+```php
+list_tables(connection) → list<string>
+```
+
 ### table-exists?
 ```
 (table-exists? c
@@ -240,4 +261,8 @@ query(connection, stmt[, arg ...]) → variant
   schema : (or/c 'search-or-current 'search 'current)
     = 'search-or-current
   case-sensitive? : any/c = #f
+```
+
+```php
+table_exists(table_name) → boolean
 ```
