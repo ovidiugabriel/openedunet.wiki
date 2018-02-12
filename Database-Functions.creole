@@ -4,7 +4,7 @@ Important Notes:
 * CI DOES ESCAPE the variables you pass by when using the {{{$this->db->query()}}} method. But ONLY when you pass the variables as binds 
 * Always use **insert** and **update** functions instead of query because values are automatically escaped, producing safer queries. 
 * Although Active Record will try its best to properly quote any field and table names that you feed it, note that it is NOT designed to work with arbitrary user input. **DO NOT feed it with unsanitized user data.** 
-* In comparison: {{{db_column(q, field)}}} and {{{db_value(field, q)}}} please not the difference of parameters order, this must be fixed ASAP! 
+* In comparison: {{{db_column(q, field)}}} and {{{db_value(field, q)}}} please not the difference of parameters order, this must be fixed ASAP! {{{(query[, field]) }}} is preferred
 
 This is the functional style, later added functions were introduced for Pharen-Racket compatibility 
 Read: https://docs.racket-lang.org/db/query-api.html ; For object oriented style please see: [[Database Class|Database-Class]]
@@ -151,6 +151,9 @@ string db_value(string field, string query)
 string db_value(string field, string query, Database database)
 // query_value_named(database, field, query [, arg ...]) → variant
 ```
+
+FIXME: {{{$db->value(query[, field])}}} or {{{db_value($db, query[, field])}}} is preferred. 
+In this case, if there is only one column in the result, it will be returned, if many columns throws exception.
 
 | {{{field}}} | The name of the field to be extracted from query execution output result |
 | {{{query}}} | The **query** command to be executed on the database server |
