@@ -1,13 +1,13 @@
 Important Notes:
 * {{{mysqli::real_escape_string()}}} to be used inside {{{GetSQLValueString() }}}
-* Avertizare: Extensia php-mysql este dezaprobată începând cu PHP 5.5.0 și va fi eliminată în viitor. În locul ei trebuie utilizate extensiile MySQLi sau PDO_MySQL, ADODb, etc. 
+* WARNING: php-mysql  is deprecated starting with PHP 5.5.0 and it will be removed soon. Instead, use: MySQLi sau PDO_MySQL, ADODb, etc.
 * CI DOES ESCAPE the variables you pass by when using the {{{$this->db->query()}}} method. But ONLY when you pass the variables as binds 
 * Always use **insert** and **update** functions instead of query because values are automatically escaped, producing safer queries. 
 * Although Active Record will try its best to properly quote any field and table names that you feed it, note that it is NOT designed to work with arbitrary user input. **DO NOT feed it with unsanitized user data.** 
 * In comparison: {{{db_column(q, field)}}} and {{{db_value(field, q)}}} please not the difference of parameters order, this must be fixed ASAP! {{{(query[, field]) }}} is preferred
 
-This is the functional style, later added functions were introduced for Pharen-Racket compatibility 
-Read: https://docs.racket-lang.org/db/query-api.html ; For object oriented style please see: [[Database Class|Database-Class]]
+This is the functional style, later added functions were introduced for [[Pharen-Racket|https://github.com/ovidiugabriel/pharen-racket]] compatibility 
+Read: [[Database Query Functions API (Racket)|Database-Query-Functions-API-(Racket)]]; For object oriented style please see: [[Database Class|Database-Class]]
 
 
 === load_database ( ) ===
@@ -63,7 +63,8 @@ $db->query("sql");
 Extract a record row from the given **query** output result executed on a **database** connection.
 
 ```haxe
-db_row(query:String, ?database:Database):Null<StringMap>
+db_row(query: String, ?database: Database): Null<StringMap>
+$db->row(query)
 // query_list(database, query [, args ...])
 ```
 
@@ -76,7 +77,8 @@ db_row(query:String, ?database:Database):Null<StringMap>
 Creates an object of given **type** from the output result of the given **query** executed on a **database** connection. 
 
 ```haxe
-db_row_object(type:String, query:String, ?database:Database):Null<Dynamic>
+db_row_object(type: String, query: String, ?database: Database): Null<Dynamic>
+$db->row_object(type, query)
 ```
 
 | {{{type}}} | the name of the **type** used to create the returned object |
@@ -87,7 +89,8 @@ db_row_object(type:String, query:String, ?database:Database):Null<Dynamic>
 === db_row_num ( ) ===
 
 ```haxe
-db_row_num(fields:list, query:String, database:Database):Null<list>
+db_row_num(fields: list, query: String, database: Database): Null<list>
+$db->row_num(fields, query)
 ```
 
 | {{{fields}}} | ... |
@@ -98,7 +101,8 @@ db_row_num(fields:list, query:String, database:Database):Null<list>
 === db_result ( ) ===
 
 ```haxe
-db_result(query:String, ?database:Database):Null<list>
+db_result(query: String, ?database: Database): Null<list>
+$db->result(query)
 // query_rows(database, query [, args ...])
 ```
 
@@ -113,7 +117,8 @@ Racket has {{{query-rows}}} but that returns a list of vectors instead of a list
 === db_result_objects ( ) ===
 
 ```haxe
-db_result_objects(type:String, query:String, ?database:Database):list<type>
+db_result_objects(type: String, query: String, ?database: Database): list<type>
+$db->result_objects(type, query)
 ```
 
 | {{{type}}} | ... |
@@ -131,10 +136,11 @@ std::vector<T> db_result_objects(const std::string& query)
 
 === db_result_func ( ) ===
 
-{{{
+```cpp
 nulltype db_result_func(string query, callable func)
 nulltype db_result_func(string query, callable func, Database database)
-}}}
+$db->result_func(query, func)
+```
 
 | {{{query}}} | ... |
 | {{{func}}} | ... |
@@ -146,9 +152,10 @@ nulltype db_result_func(string query, callable func, Database database)
 
 Extracts the value of the **field** after running the `query` command on a `database` connection.
 
-```php
+```cpp
 string db_value(string field, string query)
 string db_value(string field, string query, Database database)
+$db->value(field, query)
 // query_value_named(database, field, query [, arg ...]) → variant
 ```
 
@@ -162,12 +169,12 @@ In this case, if there is only one column in the result, it will be returned, if
 
 === db_value_object ( ) ===
 
-{{{
-
+```cpp
 nullable object db_value_object(string type, string field, string query)
 nullable object db_value_object(string type, string field, string query, 
     Database database)
-}}}
+$db->value_object(type, field)
+```
 
 | {{{type}}} | ... |
 | {{{field}}} | ... |
@@ -176,11 +183,11 @@ nullable object db_value_object(string type, string field, string query,
 
 === db_column ( ) ===
 
-{{{
-
+```cpp
 list<string> db_column(string query, string field)
 list<string> db_column(string query, string field, Database database)
-}}}
+$db->column(query, field)
+```
 
 TODO: Add type parameter. (Or conversion callback).
 
@@ -191,12 +198,12 @@ TODO: Add type parameter. (Or conversion callback).
 
 === db_result_assoc ( ) ===
 
-{{{
-
+```cpp
 dictionary<string, dictionary> db_result_assoc(string query, string field)
 dictionary<string, dictionary> db_result_assoc(string query, string field,
     Database database)
-}}}
+$db->result_assoc(query, field)
+```
 
 | {{{query}}} | ... |
 | {{{field}}} | ... |
@@ -205,11 +212,12 @@ dictionary<string, dictionary> db_result_assoc(string query, string field,
 
 === db_result_assoc_func ( ) ===
 
-{{{
+```cpp
 nulltype db_result_assoc_func(string query, string field, callable func)
 nulltype db_result_assoc_func(string query, string field, callable func,
     Database database)
-}}}
+$db->result_assoc(query, field, func)
+```
 
 | {{{query}}} | ... |
 | {{{field}}} | ... |
@@ -219,11 +227,12 @@ nulltype db_result_assoc_func(string query, string field, callable func,
 
 === db_column_assoc ( ) ===
 
-{{{
+```cpp
 list db_column_assoc(string query, string keyfield, string field)
 list db_column_assoc(string query, string keyfield, string field,
     Database database)
-}}}
+$db->column_assoc(query, keyfield, field)
+```
 
 === GetSQLValueString ( ) / db_escape_string ( ) ===
 
@@ -232,6 +241,7 @@ Executes proper escaping for the given input **value** and **type**.
 {{{
 string GetSQLValueString( variant value, string type, ... )
 string db_escape_string( variant value, string type, ... )
+$db->escape_string(value, type, ...)
 }}}
 
 | {{{value}}} | ... |
