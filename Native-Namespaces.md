@@ -30,8 +30,8 @@ While using Haxe, it is not possible to import PHP native namespaces. For this r
 // ClassLoader.hx
 extern class ClassLoader {
     public function new();
-    static public function _import(name:String, ?callback:Dynamic):Void;
-    static public function createInstance(name:String):Dynamic;
+    static public function _import(name : String, ?callback : Dynamic) : Void;
+    static public function createInstance(name : String) : Dynamic;
 }
 ```
 
