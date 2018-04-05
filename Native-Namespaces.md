@@ -6,6 +6,8 @@ Let definition of **test.anamespace.Klass** be in file **test/anamespace/Klass.p
 namespace test\anamespace;
 
 class Klass {
+    public function __construct() {
+    }
 }
 
 ```
