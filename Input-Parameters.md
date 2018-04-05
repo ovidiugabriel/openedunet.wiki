@@ -1,3 +1,5 @@
+## Design Goals
+
 The **Parameters** module must satisfy the following design goals:
 * have **the same interface to access input parameters** for all kind of applications: 
   * native applications
@@ -9,23 +11,26 @@ The **Parameters** module must satisfy the following design goals:
 * allows  to use a cross-platform technology to recompile the same code and use it on any platform;
 * works to get parameters in environments where you don't have **GET** / **POST** methods or **cookies**, and you cannot make calls to get such input;
 
+## Solved Problem
+
 For example, `php.Web.getParams()` works only on the PHP web target. Not only that `php.Web` class is not working for other technologies than PHP, but it is not even working for CLI (Command Line Interface) PHP scripts.
 
+## Interface
 
-| Doc Pseudo-Type | Strong Type                 | Function            |
-|-----------------|-----------------------------|---------------------|
-| `list`          | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | `getArguments()` |
-| `dict`          | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | `getParameters()`   |
+| Documentation Pseudo-Type | Strong Type                 | Function            |
+|---------------------------|-----------------------------|---------------------|
+| `list`                    | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | <del>`getArguments()`</del> |
+| `dict`                    | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | <del>`getParameters()`</del>   |
 
 Conversion is done using a helper similar to `Arr::toAssoc()` (see: https://fuelphp.com/docs/classes/arr.html)
 
 ```php
-ArrayObject Console::getParameters();
-SplFixedArray Console::getArguments();
+// ArrayObject Console::getParameters();
+// SplFixedArray Console::getArguments();
 ```
 Basically we have two different functions, based on the return type. 
-* `getArguments()` - used to get a list of **positional arguments**
-* `getParameters()` - used to get  a collection of **named parameters**
+* <del>`getArguments()`</del> - used to get a list of **positional arguments**
+* <del>`getParameters()`</del> - used to get  a collection of **named parameters**
 
 
 ###### Console Constructor
@@ -34,16 +39,16 @@ Basically we have two different functions, based on the return type.
 Console::Console([string shortopts[, array longopts]]) /* Constructor */
 ```
 
-###### Console::getParameters()
+###### <del> Console::getParameters() </del>
 
 ```php
-ArrayObject Console::getParameters()
+// ArrayObject Console::getParameters()
 ```
 
-###### Console::getArguments()
+###### <del> Console::getArguments() </del>
 
 ```php
-SplFixedArray Console::getArguments()
+// SplFixedArray Console::getArguments()
 ```
 
 ###### Console::argsToAssoc()
@@ -53,7 +58,7 @@ ArrayObject Console::argsToAssoc(SplFixedArray args) [static]
 
 ###### Console::run()
 ```php
-int Console::run([callable $main = 'main'[, string argv0]])
+int Console::run([callable main = 'main'[, string argv0]])
 ```
 ##### Capabilities
 
