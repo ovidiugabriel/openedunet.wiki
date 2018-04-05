@@ -2,6 +2,7 @@ In plain vanilla PHP you usually have the following:
 
 Let definition of **test.anamespace.Klass** be in file **test/anamespace/Klass.php**:
 ```php
+// file: test/anamespace/Klass.php
 namespace test\anamespace;
 
 class Klass {
@@ -21,7 +22,7 @@ $k = new Klass();
 
 ### In Haxe code
 
-While using Haxe, it is not possible to import PHP native namespaces. For this reason you can use BareboneMVC dispatcher to load desired class and also create an alias for it.
+While using Haxe, it is not possible to import PHP native namespaces. For this reason you can use BareboneMVC dispatcher to load desired class and also create an alias for it. (By default BareboneMVC is using Haxe namespace loading mechanics).
 
 ```haxe
 // ClassLoader.hx
@@ -47,7 +48,7 @@ Here the class **test.anamespace.Klass** is loaded using a static initialization
 import test.anamespace.Klass;
 
 class Main {
-    private static var loader:ClassLoader = {
+    private static var loader : ClassLoader = {
         ClassLoader._import('test.anamespace.Klass', function() {
             if (!untyped __php__('class_exists("Klass")')) {
                 // Create Klass as an alias for test.anamespace.Klass
