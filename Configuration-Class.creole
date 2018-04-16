@@ -29,18 +29,18 @@ Config(schema:String)
 === Reading Values ===
 
 ```haxe
-Config::get(name:String, ?noThrow:Bool, ?defaultValue:Dynamic):Dynamic
+Config::get(name : String, ?noThrow : Bool, ?defaultValue : Dynamic) : Dynamic
 [static]
 
 // Config::get(string name[, boolean noThrow = false]) [static, throws]
 // Config::get(string name, true) [static, nothrow]
 // Config::get(string name, true, variant defaultValue) [static, nothrow]
 
-Config::getBoolean(name:String):Bool [static]
-Config::getInteger(name:String):Int [static]
-Config::getString(name:String):String [static]
-Config::getFloat(name:String):Float [static]
-Config::getObject(name:String, type:String):Object [static]
+Config::getBoolean(name : String) : Bool [static]
+Config::getInteger(name : String) : Int [static]
+Config::getString(name : String) : String [static]
+Config::getFloat(name : String) : Float [static]
+Config::getObject(name : String, type : String) : Object [static]
 ```
 
 | {{{name}}} | the name of the key you need to read |
@@ -67,13 +67,13 @@ http://ro1.php.net/manual/en/class.serializable.php
 
 Old version:
 ```haxe
-Config::set(name:String, type:KeyType, ?value:Dynamic):Void [static]
+Config::set(name : String, type : KeyType, ?value : Dynamic) : Void [static]
 ```
 
 New version:
 
 ```haxe
-Config::set(name:String, value:Dynamic, ?type:KeyType):Void [static]
+Config::set(name : String, value : Dynamic, ?type : KeyType) : Void [static]
 ```
 
 If the second parameter is an instance of KeyType, the old version is called. 
@@ -114,11 +114,11 @@ Config::TYPE_OBJECT_JSON = 'json'
 The following methods are preferred especially when interfacing with a strong-typed language.
 
 ```haxe
-Config::setBoolean(name:String, value:Bool):Void [static]
-Config::setInteger(name:String, value:Int):Void [static]
-Config::setString(name:String, value:String):Void [static]
-Config::setFloat(name:String, value:Float):Void [static]
-Config::setObject(name:String, value:Object):Void [static]
+Config::setBoolean(name : String, value : Bool) : Void [static]
+Config::setInteger(name : String, value : Int) : Void [static]
+Config::setString(name : String, value : String) : Void [static]
+Config::setFloat(name : String, value : Float) : Void [static]
+Config::setObject(name : String, value : Object) : Void [static]
 ```
 
 === Multiple Writes at Once ===
@@ -130,13 +130,13 @@ Set mupliple keys at once ... TODO: single insert.
 To generate an input for the well known **parse_ini_string()** function, or for **Smarty::configLoad()**.
 
 ```haxe
-Config::export(schema:String, sections:Array<String>):String [static]
+Config::export(schema : String, sections : Array<String>) : String [static]
 ```
 
 === Restore Default Key Values  ===
 
 ```haxe
-Config::restoreDefault(name:String):Void [static]
+Config::restoreDefault(name : String) : Void [static]
 ```
 
 == Caching ==
