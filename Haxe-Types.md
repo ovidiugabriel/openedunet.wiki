@@ -128,9 +128,11 @@ class NativeObject {
 ```haxe
 class Test {
     @:extern
-    inline static var CONTANT_NAME = value;
+    inline static var CONSTANT_NAME = value;
 }
 ```
+
+If `@:extern` is ommited, CONSTANT_NAME won't be generated in the target code but it will be replaced with `value`.
 
 ## Enums you may be used with
 
