@@ -1,1 +1,1 @@
-* http://robertolanuza.tripod.com/fsm/fsm.htm
+* [Finite State Machine Editor and C-code generator](http://robertolanuza.tripod.com/fsm/fsm.htm)
