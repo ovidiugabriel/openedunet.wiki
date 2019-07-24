@@ -46,3 +46,8 @@ Examples at:
 | 14 | `convert(datetime, '20:10:25:300', 14)` | hh:mm:ss:mmm(24h)  |
 | 20 | `convert(datetime, '2016-10-23 20:44:11',20)` | yyyy-mm-dd hh:mm:ss(24h)  |
 | 21 | `convert(datetime, '2016-10-23 20:44:11.500', 21)` | yyyy-mm-dd hh:mm:ss.mm  |
+
+For Oracle use: `TO_DATE` and `TO_CHAR` functions
+
+* https://www.techonthenet.com/oracle/functions/to_date.php
+* http://www.sqlines.com/oracle-to-sql-server/to_char_datetime
