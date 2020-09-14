@@ -4,8 +4,11 @@ We are using the C preprocessor (CPP for short) to process JavaScript files.
 
 The command used is:
 
-```
+```bash
 gcc -E -P -xc filename.in.js > filename.js
+
+# or simply
+cpp -P  filename.in.js > filename.js
 ```
 
 The GCC preprocessor can also be invoked using `cpp` command.
