@@ -21,7 +21,7 @@ Let's say we have a file called **debug_test.in.js**
 #include "debug_config.in.js"
 
 #if DEBUG
-    console.log('Debug is on');
+console.log('Debug is on');
 #endif
 ```
 
@@ -29,7 +29,14 @@ And configuration file is **debug_config.in.js**
 ```cpp
 #define DEBUG  0
 ```
-Running the preprocessor we will have an empty **debug_config.js**
+Running the preprocessor we will have an empty **debug_test.js**
+
+You can define flags in the build script so you will have:
+
+```bash
+DEFINES=-DDEBUG
+cpp -P $1 $DEFINES > $2
+```
 
 ## C preprocessor for CoffeeScript
 
