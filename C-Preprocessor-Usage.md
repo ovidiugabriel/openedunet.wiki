@@ -6,12 +6,13 @@ The command used is:
 
 ```bash
 gcc -E -P -xc filename.in.js > filename.js
-
-# or simply
-cpp -P  filename.in.js > filename.js
 ```
 
 The GCC preprocessor can also be invoked using `cpp` command.
+
+```bash
+cpp -P  filename.in.js > filename.js
+```
 
 Here it is an example:
 
