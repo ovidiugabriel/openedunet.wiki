@@ -72,10 +72,10 @@ And in this case there is no need for any workarounds.
 
 ```css
 
-#define TRANSITION(a, b, c) \
+#define TRANSITION(a, b, c)    \
     -webkit-transition: a b c; \
-    -moz-transition: a b c; \
-    -o-transition: a b c; \
+    -moz-transition: a b c;    \
+    -o-transition: a b c;      \
     transition: a b c
 
 .left-column, .expand-left {
