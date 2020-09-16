@@ -22,7 +22,7 @@ https://docs.hhvm.com/hack/collections/interfaces
 https://docs.hhvm.com/hack/collections/interfaces#core-interfaces
   * [**Traversable**](https://docs.hhvm.com/hack/reference/interface/HH.Traversable/)
   * [**KeyedTraversable**](https://docs.hhvm.com/hack/reference/interface/HH.KeyedTraversable/)
-  * Container
+  * [Container](https://docs.hhvm.com/hack/reference/interface/HH.Container/)
   * [**KeyedContainer**](https://docs.hhvm.com/hack/reference/interface/HH.KeyedContainer/)
   * Indexish
   * IteratorAggregate
