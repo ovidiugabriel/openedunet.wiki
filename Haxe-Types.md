@@ -6,37 +6,37 @@
 
 ### associativeArrayOfHash( )
 ```haxe
-associativeArrayOfHash(hash : haxe.ds.StringMap<Dynamic>) : NativeArray
+php.Lib.associativeArrayOfHash(hash : haxe.ds.StringMap<Dynamic>) : php.NativeArray
 ```
 This acts as a **getter**, reading the value of the `array` inside `haxe.ds.StringMap<Dynamic>`.
 
 ### hashOfAssociativeArray( )
 ```haxe
-hashOfAssociativeArray<T>(arr : NativeArray) : Map<String,T>
+php.Lib.hashOfAssociativeArray<T>(arr : php.NativeArray) : Map<String,T>
 ```
 This acts as a **setter**, writing the value of the `array` inside `haxe.ds.StringMap<T>`.
 
 ### objectOfAssociativeArray( )
 ```haxe
-objectOfAssociativeArray(arr : NativeArray) : Dynamic
+php.Lib.objectOfAssociativeArray(arr : php.NativeArray) : Dynamic
 ```
 This acts as a **factory**, creating a new `_hx_anonymous` instance.
 
 ### associativeArrayOfObject( )
 ```haxe
-associativeArrayOfObject(ob : Dynamic) : NativeArray
+php.Lib.associativeArrayOfObject(ob : Dynamic) : php.NativeArray
 ```
 This actually **casts** any object to an `array`.
 
 ### toPhpArray( )
 ```haxe
-toPhpArray(a : Array<Dynamic>) : NativeArray
+php.Lib.toPhpArray(a : Array<Dynamic>) : php.NativeArray
 ```
 This acts as a **getter**, reading the value of `array` inside a `_hx_array`
 
 ### toHaxeArray( )
 ```haxe
-toHaxeArray(a : NativeArray) : Array<Dynamic>
+php.Lib.toHaxeArray(a : php.NativeArray) : Array<Dynamic>
 ```
 This acts as a **factory**, creating a new `_hx_array` instance.
 
