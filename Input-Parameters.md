@@ -17,10 +17,10 @@ For example, `php.Web.getParams()` works only on the PHP web target. Not only th
 
 ## Interface
 
-| Documentation Pseudo-Type | Strong Type                 | Function            |
-|---------------------------|-----------------------------|---------------------|
-| `list`                    | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php)             | <del>`getArguments()`</del> |
-| `dict`                    | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)               | <del>`getParameters()`</del>   |
+| Documentation Pseudo-Type | Strong Type                 | Function            | Haxe class
+|---------------------------|-----------------------------|---------------------|-------------
+| `list`                    | [SplFixedArray](http://php.net/manual/en/class.splfixedarray.php) | <del>`getArguments()`</del>  | [Array<String>](https://api.haxe.org/Array.html)
+| `dict`                    | [ArrayObject](http://php.net/manual/en/class.arrayobject.php)     | <del>`getParameters()`</del> | [StringMap<String>](https://api.haxe.org/haxe/ds/StringMap.html)
 
 Conversion is done using a helper similar to `Arr::toAssoc()` (see: https://fuelphp.com/docs/classes/arr.html)
 
