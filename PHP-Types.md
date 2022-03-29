@@ -17,6 +17,11 @@ SplType
 
 ```
 
+### Enums
+
+* [UnitEnum](https://www.php.net/manual/en/class.unitenum.php)
+* [BackedEnum](https://www.php.net/manual/en/class.backedenum.php)
+
 ### SPL Data structures
 
 * [SplDoublyLinkedList](https://secure.php.net/manual/en/class.spldoublylinkedlist.php)
