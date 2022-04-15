@@ -17,10 +17,6 @@ SplType
 
 ```
 
-### Enums
-
-* [UnitEnum](https://www.php.net/manual/en/class.unitenum.php)
-* [BackedEnum](https://www.php.net/manual/en/class.backedenum.php)
 
 ### SPL Data structures
 
@@ -42,9 +38,21 @@ SplType
 * [SeekableIterator](https://secure.php.net/manual/en/class.seekableiterator.php)
 
 ### Predefined Interfaces and classes
+
+* [Traversable](https://www.php.net/manual/en/class.traversable.php)
 * [Iterator](https://secure.php.net/manual/en/class.iterator.php)
-* [Serializable](https://secure.php.net/manual/en/class.serializable.php)
+* [IteratorAggregate](https://www.php.net/manual/en/class.iteratoraggregate.php)
+* [Throwable](https://www.php.net/manual/en/class.throwable.php)
 * [ArrayAccess](https://secure.php.net/manual/en/class.arrayaccess.php)
+* [Serializable](https://secure.php.net/manual/en/class.serializable.php)
+* [Closure](https://www.php.net/manual/en/class.closure.php)
+* [Generator](https://www.php.net/manual/en/class.generator.php)
+* [Fiber](https://www.php.net/manual/en/class.fiber.php)
+* [WeakReference](https://www.php.net/manual/en/class.weakreference.php)
+* [WeakMap](https://www.php.net/manual/en/class.weakmap.php)
+* [Stringable](https://www.php.net/manual/en/class.stringable.php)
+* [UnitEnum](https://www.php.net/manual/en/class.unitenum.php)
+* [BackedEnum](https://www.php.net/manual/en/class.backedenum.php)
 
 ### SPL Miscellaneous Classes and Interfaces
 
