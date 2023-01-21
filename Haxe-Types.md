@@ -134,6 +134,14 @@ class Test {
 
 ~~If `@:extern` is ommited, CONSTANT_NAME won't be generated in the target code but it will be replaced with `value`.~~
 
+In haxe 4 I will use:
+
+```haxe
+extern abstract FetchMode(Int) {
+    static final ADODB_FETCH_DEFAULT : FetchMode;
+}
+```
+
 ## Enums you may be used with
 
 ```haxe
